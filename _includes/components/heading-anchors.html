@@ -1,0 +1,7 @@
+{%- comment -%}
+  Add a permalink to each heading with an id in include.html.
+  Build tables of contents from the original content before calling this
+  include, so the anchor markup is not copied into their entries.
+  Headings with the `no_anchor` class are skipped.
+{%- endcomment -%}
+{%- include vendor/anchor_headings.html html=include.html anchorClass="chulapa-header-link ml-2 chulapaDateSocial" anchorTitle="Permalink" anchorBody='<span class="sr-only">Permalink to %heading%</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i>' -%}

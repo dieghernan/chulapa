@@ -153,6 +153,20 @@ Since v2.2.0, the in-page, sidebar and kramdown TOCs highlight the current
 visible section with JavaScript, while preserving the sidebar's Tab order.
 Their links also work without JavaScript.
 
+Each article heading with an ID shows a link icon you can copy to share that
+section. In the development version, the theme adds these links when the site
+is built, so they also work without JavaScript; v2.3.0 and earlier add them
+with JavaScript. To omit the link from one heading, place this attribute
+immediately below it:
+
+```markdown
+## Further reading
+{:.no_anchor}
+```
+
+Combine it with `.no_toc` as `{:.no_toc .no_anchor}` to also omit the heading
+from the tables of contents.
+
 - `h_min` and `h_max`: Minimum and maximum heading level to be included in the
   table of contents. **min: 2, max: 4**.
 

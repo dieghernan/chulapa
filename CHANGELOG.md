@@ -4,6 +4,10 @@
 
 -   Embed Spotify tracks, albums and playlists using the `snippets/spotify.html` include, with a direct link for feed readers.
 
+### Changed
+
+-   Generate heading permalinks when the site is built instead of with JavaScript, so they work without scripts. Each link names its section for screen readers, and headings with the `no_anchor` class are skipped (#234).
+
 ### Fixed
 
 -   Keep commas within tag and category labels and give similar labels distinct, keyboard-operable links from clouds and article badges.
@@ -44,7 +48,7 @@
 
 -   Align the footnote separator with the article and give notes the same side padding as blockquotes. Reduce the list indentation and the space between notes.
 
-- Media and Pear loads the corresponding fonts.
+-   Apply the intended body fonts in the Media (Source Serif 4) and Pear (Source Sans 3) skins, which previously fell back to system fonts.
 
 ## v2.3.0 (2026-11-20)
 

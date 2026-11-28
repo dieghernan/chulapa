@@ -56,7 +56,7 @@ test("empty maincontent still initializes tooltips", () => {
   assert.equal(run({ querySelectorAll() { return []; } }).tooltipCalls, 1);
 });
 
-test("maincontent retains heading permalinks and code copy buttons", () => {
+test("maincontent leaves build-time heading permalinks alone and adds code copy buttons", () => {
   const heading = element("h2");
   heading.id = "example";
   const code = element("code");
@@ -66,8 +66,8 @@ test("maincontent retains heading permalinks and code copy buttons", () => {
     querySelectorAll(selector) { return selector === "pre" ? [pre] : [heading]; }
   });
   assert.equal(result.tooltipCalls, 1);
-  assert.equal(heading.children[0].href, "#example");
-  assert.equal(heading.children[0].children[0].innerHTML, "Permalink");
+  assert.deepEqual(heading.children, []);
+  assert.deepEqual(result.logs, []);
   assert.equal(code.attributes.id, "clipboard_code0");
   assert.equal(pre.children[0].id, "clipboard_btn0");
   assert.equal(pre.children[0].attributes["aria-label"], "Copy code to clipboard");

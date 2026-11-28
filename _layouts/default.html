@@ -47,7 +47,7 @@ header_in_content: true
 			 </nav>
 			  {% endif %}
 			{% unless is_feed %}<div class="e-content">{% endunless %}
-			{{- content -}}
+			{%- include components/heading-anchors.html html=content -%}
 			{% unless is_feed %}</div>{% endunless %}
 			{%- unless is_feed -%}
 			  {%- if page.citation and page.citation != empty -%}
