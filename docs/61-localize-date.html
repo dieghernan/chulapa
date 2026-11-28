@@ -35,7 +35,7 @@
         "inLanguage": "en-US",
         "headline": "Display an article date in another language",
         "image": "https://dieghernan.github.io/chulapa/assets/img/site/banner-docs.png",
-        "datePublished": "2026-11-28T22:56:05+01:00",
+        "datePublished": "2026-11-28T23:22:01+01:00",
         "author": {"@id": "https://dieghernan.github.io/chulapa/#author"},
         "publisher": {
           "@type": "Person",
@@ -320,8 +320,10 @@ names. For an article dated <code class="language-plaintext highlighter-rouge">2
 <strong>viernes 14, febrero 2020</strong>. The format controls order and punctuation; the
 translation does not rearrange them or capitalize the names.</p>
 <p>For another supported language, replace <code class="language-plaintext highlighter-rouge">es-ES</code> with <code class="language-plaintext highlighter-rouge">fr</code>, <code class="language-plaintext highlighter-rouge">de</code> or <code class="language-plaintext highlighter-rouge">it</code>.
-An unsupported language retains lowercase English names; it does not fetch a
-translation service.</p><h2 id="use-the-site-language-when-appropriate">Use the site language when appropriate<a href="#use-the-site-language-when-appropriate" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Use the site language when appropriate</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
+An unsupported language retains the English names; it does not fetch a
+translation service. In the development version, English names keep the case
+of the formatted date and German names are capitalized. v2.3.0 and earlier show
+every name in lowercase.</p><h2 id="use-the-site-language-when-appropriate">Use the site language when appropriate<a href="#use-the-site-language-when-appropriate" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Use the site language when appropriate</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>To follow the site’s existing language setting, omit the <code class="language-plaintext highlighter-rouge">lang</code> parameter:</p>
 <div class="language-liquid highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="cp">{%</span><span class="w"> </span><span class="nt">assign</span><span class="w"> </span><span class="nv">formatted_date</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nv">page</span><span class="p">.</span><span class="nv">date</span><span class="w"> </span><span class="p">|</span><span class="w"> </span><span class="nf">date</span><span class="p">:</span><span class="w"> </span><span class="s2">"%A %d, %B %Y"</span><span class="w"> </span><span class="cp">%}</span>
 <span class="cp">{%</span><span class="w"> </span><span class="nt">include</span><span class="w"> </span>snippets/datetranslate.html<span class="w"> </span><span class="na">date</span><span class="o">=</span><span class="nv">formatted_date</span><span class="w"> </span><span class="cp">%}</span>
@@ -366,7 +368,7 @@ of assuming that every page has <code class="language-plaintext highlighter-roug
            <div class="col-lg-8 offset-lg-2">
              <hr>
                <h2>Related documentation</h2>
-             <nav class="card-group" aria-label="related-articles"><div class="card  border chulapa-related">
+             <nav class="card-group" aria-label="Related articles"><div class="card  border chulapa-related">
        <div class="card-body">
          <p class="card-title chulapa-headingfont">
             <a href="https://dieghernan.github.io/chulapa/docs/markdown-cheatsheet" class="chulapa-text-body-color">
