@@ -68,7 +68,7 @@ Dir.mktmpdir('chulapa-default-content-') do |source|
       thumbnail = card.at_css('a.chulapa-card-img')
       if image
         raise "Wrong thumbnail for #{title}" unless thumbnail && thumbnail['style'] == "background-image: url('https://example.com#{config['baseurl']}/#{image}')"
-        raise "Invalid thumbnail link for #{title}" unless thumbnail['aria-label'] == title && thumbnail['href'] == card.at_css('a.u-url')['href']
+        raise "Invalid thumbnail link for #{title}" unless thumbnail['aria-hidden'] == 'true' && thumbnail['tabindex'] == '-1' && !thumbnail.key?('aria-label') && thumbnail['href'] == card.at_css('a.u-url')['href'] && card.at_css('a.u-url').text.strip == title
       else
         raise "Unexpected image column for #{title}" if thumbnail
       end

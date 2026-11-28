@@ -1,13 +1,3 @@
-{% if page.show_bottomnavs -%}
-{% include components/navbeforeafter.html -%}
-{% endif -%}
-{% if page.show_categories -%}
-{% include components/categories.html -%}
-{% endif -%}
-{% if page.show_tags -%}
-{% include components/tags.html -%}
-{% endif -%}
-
 {% assign series_example = site.docs | where: "url", "/docs/14-site-details" | first %}
 {% include snippets/bootstrapdemo.html series_example=series_example series_id="site-content" %}
 

@@ -1,4 +1,4 @@
-{%- assign dateloc = include.date | downcase -%}
+{%- assign dateloc = include.date -%}
 {%- assign langlocale = include.lang | default: site.locale  | default: "en" | downcase | slice: 0,2 -%}
 {%- assign supported = "es,fr,de,it" | split: "," -%}
 
@@ -9,9 +9,9 @@
   {%- endif -%}
 {%- endfor -%}
 
-{%- if finallang == "en" -%}
-  {%- assign dateloc = dateloc -%}
-{%- else -%}
+{%- unless finallang == "en" -%}
+  {%- comment -%} Match the English names in lowercase. {%- endcomment -%}
+  {%- assign dateloc = dateloc | downcase -%}
   {%- assign en-days = 'monday,tuesday,wednesday,thursday,friday,saturday,sunday' 
                         | split:',' -%}
   {%- assign en-months = 'january,february,march,april,may,june,july,august,september,october,november,december' | split:',' -%}
@@ -27,9 +27,9 @@
 					  | split:',' -%}
   {%- endif -%}
   {%- if finallang == "de" -%}
-    {%- assign days = 'montag,dienstag,mittwoch,donnerstag,freitag,samstag,sonntag' 
+    {%- assign days = 'Montag,Dienstag,Mittwoch,Donnerstag,Freitag,Samstag,Sonntag' 
                       | split:',' -%}
-    {%- assign months = 'januar,februar,märz,april,mai,juni,juli,august,september,oktober,november,dezember' 
+    {%- assign months = 'Januar,Februar,März,April,Mai,Juni,Juli,August,September,Oktober,November,Dezember' 
 					  | split:',' -%}
   {%- endif -%}
   {%- if finallang == "it" -%}
@@ -50,5 +50,5 @@
                         replace: en-months[i], months[i] | 
                         replace: sm, sml | replace: sd, sdl  -%}
   {%- endfor -%}
-{%- endif -%}
+{%- endunless -%}
 {{ dateloc }}

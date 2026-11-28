@@ -5,7 +5,7 @@
 	<div class="row g-0">
 		{%- assign card_image = post.og_image | default: post.header_img | default: false -%}
 		{% if card_image -%}
-		<a href="{{- post.url | absolute_url -}}" aria-label="{{ post.title | default: 'Read article' | markdownify | strip_html | strip | escape_once }}" class="col-sm-1 chulapa-min-h-10 chulapa-card-img chulapa-overlay-img chulapa-gradient"
+		<a href="{{- post.url | absolute_url -}}" aria-hidden="true" tabindex="-1" class="col-sm-1 chulapa-min-h-10 chulapa-card-img chulapa-overlay-img chulapa-gradient"
 		   style="background-image: url('{{- card_image | absolute_url -}}')">
 		</a>
 		{%- endif %}

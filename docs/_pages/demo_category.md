@@ -1,5 +1,5 @@
 ---
-layout: cloudcategory2
+layout: cloudcategory
 title: Navigate categories
 subtitle: 'Categories from <code>demo</code> collection only'
 header_type: hero
@@ -18,7 +18,7 @@ jump to its group, then open one of the listed demos.
 Actual selection for this demo:
 
 ```yaml
-layout: cloudcategory2
+layout: cloudcategory
 permalink: /demo/category
 include_collection: demo
 ```
@@ -26,4 +26,3 @@ include_collection: demo
 For your site, use [Add tag and category indexes](../docs/63-tag-category-clouds).
 Options and compatibility aliases are in the [layout reference](../docs/04-layouts#cloud-tags-and-categories).
 The [complete page source](https://github.com/dieghernan/chulapa/blob/main/docs/_pages/demo_category.md) includes its header and breadcrumb settings.
-This demo uses the `cloudcategory2` compatibility alias of `cloudcategory`.

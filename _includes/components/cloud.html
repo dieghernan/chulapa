@@ -63,7 +63,7 @@
     {%- assign cloud_legacy_ids = cloud_legacy_ids | push: cloud_legacy_id -%}
   {%- endunless -%}
 {%- endif -%}
-<div class="d-flex  align-items-center border-bottom border-chulapa mt-5">
+<div class="d-flex  align-items-center border-bottom mt-5">
   <h2 class="h5 my-0"><i class="{{ cloud_icon }} mr-1" aria-hidden="true"></i>{{- sorted_tags[i] | escape -}} </h2>
   <div class="badge rounded-pill chulapa-pill-bg-{{ cloud_color }} ml-2">{{sorted_count_tags[i]}}</div>
 </div>

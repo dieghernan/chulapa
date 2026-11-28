@@ -10,6 +10,12 @@
 
 ### Fixed
 
+-   Remove entry thumbnails in tag and category clouds, archives, simple lists and card indexes from the Tab order and the accessibility tree, so each entry has a single link through its title (#235).
+
+-   Name the related and random article navigation "Related articles" and "Random articles" for screen readers (#235).
+
+-   Keep the case of English dates and capitalize German weekday and month names in `snippets/datetranslate.html` (#235).
+
 -   Keep commas within tag and category labels and give similar labels distinct, keyboard-operable links from clouds and article badges.
 
 -   Keep callout titles and body text readable against their tinted backgrounds across skin palettes.

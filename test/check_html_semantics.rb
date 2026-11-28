@@ -86,7 +86,9 @@ Dir.mktmpdir("chulapa-html-semantics-") do |source|
           end
           document.css("a.chulapa-overlay-img").each do |link|
             heading = document.css("h2, h3, h4").find { |node| node.at_css("a")&.[]("href") == link["href"] || node.parent["href"] == link["href"] }
-            raise "Thumbnail name differs from rendered Markdown title: #{context}" unless heading && link["aria-label"] == heading.text.strip && link["aria-label"] == "Entry & notes"
+            raise "Thumbnail link lacks a titled entry: #{context}" unless heading && heading.text.strip == "Entry & notes"
+            # The title link is the entry's single named destination (#235).
+            raise "Thumbnail duplicates the title link: #{context}" unless link["aria-hidden"] == "true" && link["tabindex"] == "-1" && !link.key?("aria-label")
           end
           raise "Simple-list heading level: #{context}" if name == "simplelist" && !document.at_css("article h2.h6")
           document.css("[data-toggle='dropdown']").each do |trigger|

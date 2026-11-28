@@ -19,7 +19,7 @@
 
 {%- for year in postsInYear -%}
 <section id="{{ year.name | default: "NA" }}" class="mt-2 chulapa-archive">
-	<h2 class="border-bottom border-chulapa">{{ year.name | default: "NA" }}</h2>
+	<h2 class="border-bottom">{{ year.name | default: "NA" }}</h2>
 	{%- assign postsInMonth = year.items | group_by_exp: 'post', 'post.date | date: "%B"' -%}
 	{%- for month in postsInMonth  -%}
 	{%- assign dateformat = month.name -%}
@@ -44,7 +44,7 @@
         </p>
 			</article>
 			{%- if document.header_img  or document.og_image  -%}
-			<a href="{{- document.url | absolute_url -}}" aria-label="{{ document.title | default: 'Read article' | markdownify | strip_html | strip | escape_once }}" class="col-2 ml-2 btn chulapa-overlay-img chulapa-gradient" style="background-image: url('{{ document.og_image | default: document.header_img | absolute_url }}')"></a>
+			<a href="{{- document.url | absolute_url -}}" aria-hidden="true" tabindex="-1" class="col-2 ml-2 btn chulapa-overlay-img chulapa-gradient" style="background-image: url('{{ document.og_image | default: document.header_img | absolute_url }}')"></a>
 			{%- endif -%}
 		</div>
 	</div>

@@ -861,8 +861,10 @@ Reference for `snippets/datetranslate.html`. For editing and publishing, use
 | `lang` | Optional language code. Defaults to site `locale`, then `en`; a page-level locale is not read automatically. Only the first two lowercase characters are used. |
 
 Supported translations are French (`fr`), Spanish (`es`), German (`de`) and
-Italian (`it`). English is the default/fallback. The input is lowercased before
-month/weekday replacements; unsupported languages keep lowercase English names.
+Italian (`it`). English is the default/fallback. In the development version, English and
+unsupported languages keep the input unchanged, and German capitalizes weekday
+and month names. Translated names otherwise use lowercase. In v2.3.0 and
+earlier, all output is lowercase.
 Order and punctuation come from the input format, not a locale-specific pattern.
 Format specifiers: [Liquid date filter](https://shopify.github.io/liquid/filters/date/).
 

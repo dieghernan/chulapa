@@ -29,7 +29,7 @@ fixtures = {
   "derived" => {"layout" => "derived"},
   "own-entry" => {"layout" => "minimal"}
 }
-localized_months = {"localized" => "ene", "localized-landing" => "gen", "unsupported-locale" => "jan"}
+localized_months = {"localized" => "ene", "localized-landing" => "gen", "unsupported-locale" => "Jan"}
 
 Dir.mktmpdir("chulapa-microformats-") do |source|
   %w[_layouts _includes].each { |dir| FileUtils.cp_r(File.join(root, dir), source) }
@@ -78,7 +78,7 @@ Dir.mktmpdir("chulapa-microformats-") do |source|
           check(doc.at_css("time.dt-published").text == "01 #{month} 2024", "Localized publication date: #{name}")
           check(doc.at_css("time.dt-updated").text == "01 #{month} 2025", "Localized update date: #{name}")
         elsif name == "published"
-          month = baseurl.empty? ? "jan" : "ene"
+          month = baseurl.empty? ? "Jan" : "ene"
           check(doc.at_css("time.dt-published").text == "01 #{month} 2024", "Date did not inherit the site locale")
         end
       end

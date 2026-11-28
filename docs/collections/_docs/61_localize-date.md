@@ -41,8 +41,10 @@ names. For an article dated `2020-02-14`, this example displays
 translation does not rearrange them or capitalize the names.
 
 For another supported language, replace `es-ES` with `fr`, `de` or `it`.
-An unsupported language retains lowercase English names; it does not fetch a
-translation service.
+An unsupported language retains the English names; it does not fetch a
+translation service. In the development version, English names keep the case
+of the formatted date and German names are capitalized. v2.3.0 and earlier show
+every name in lowercase.
 
 ## Use the site language when appropriate
 

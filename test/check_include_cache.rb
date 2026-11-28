@@ -68,7 +68,7 @@ Dir.mktmpdir("chulapa-cache-") do |source|
         raise "Entries disappeared on cache hits" unless cloud.css(".h-entry").size == 2
         raise "Collection badge variant leaked" unless cloud.css(".p-category").size == (index == 0 ? 2 : 0)
         raise "Markdown title changed" unless cloud.css(".h6 strong").map(&:text) == %w[one one]
-        expected_date = baseurl.empty? ? "enero 01, 2024" : "january 01, 2024"
+        expected_date = baseurl.empty? ? "enero 01, 2024" : "January 01, 2024"
         expected_readtime = baseurl.empty? ? "2’" : "4’"
         raise "Translated date changed" unless cloud.css("time").all? { |time| time.text == expected_date }
         raise "Reading time changed" unless cloud.css(".small").all? { |small| small.text.include?(expected_readtime) }

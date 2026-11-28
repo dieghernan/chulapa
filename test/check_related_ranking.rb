@@ -135,7 +135,7 @@ puts "Real Jekyll zero/one/two-candidate recommendations passed."
       built_site = Jekyll::Site.new(config)
       built_site.process
       html = Nokogiri::HTML(File.read(File.join(source, "_site/self.html")))
-      %w[related-articles random\ -articles].each do |label|
+      ["Related articles", "Random articles"].each do |label|
         panel = html.at_css("nav[aria-label='#{label}']")
         raise "Missing candidate panel" unless panel && panel.css(".card-title a").size == 1
         expected_footer = visibility == false ? 0 : 1
