@@ -75,7 +75,10 @@ fixtures.each do |name, skin, navigation|
     raise "Invalid comments HTML5: #{name}: #{comments_doc.errors.join("\n")}" unless comments_doc.errors.empty?
     raise "Cactus missing on enabled page: #{name}" unless enabled.include?("latest.cactus.chat/cactus.js") && enabled.include?("latest.cactus.chat/style.css")
     cards = Nokogiri::HTML(File.read(File.join(output, name, "cards.html")))
-    raise "Card image link lacks name: #{name}" unless cards.at_css(".chulapa-card-img")["aria-label"] == "Example project"
+    image_link = cards.at_css(".chulapa-card-img")
+    # The card title is the single named link; the image repeats it (#235).
+    raise "Card image link duplicates the title: #{name}" unless image_link["aria-hidden"] == "true" && image_link["tabindex"] == "-1" && !image_link.key?("aria-label")
+    raise "Card title link lacks name: #{name}" unless cards.at_css(".chulapa-border-card-index a.u-url").text.strip == "Example project"
     puts "Built and checked #{name}"
   end
 end

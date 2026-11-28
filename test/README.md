@@ -212,7 +212,7 @@ bundle exec ruby test/build_accessibility_fixtures.rb "$env:TEMP/chulapa-accessi
 ```
 
 The builder checks font URLs, Cactus resource gating, generated comments HTML5
-and card link names. The
+and that card images do not repeat the title link. The
 browser runner additionally requires Playwright and axe-core. Install them in
 a temporary directory so they are not theme dependencies:
 
