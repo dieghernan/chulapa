@@ -26,7 +26,7 @@
         "inLanguage": "en-US",
         "headline": "Connect Algolia search and upload its index",
         "image": "https://dieghernan.github.io/chulapa/assets/img/site/banner-docs.png",
-        "datePublished": "2026-11-28T01:19:18+01:00",
+        "datePublished": "2026-11-28T22:17:33+01:00",
         "author": {"@id": "https://dieghernan.github.io/chulapa/#author"},
         "publisher": {
           "@type": "Person",
@@ -274,16 +274,14 @@
 			<ul class="nav flex-column" id="sidetoc"><li class="nav-item nav d-block"><a href="#configure-browser-search" class="nav-link">Configure browser search</a></li><li class="nav-item nav d-block"><a href="#upload-the-index" class="nav-link">Upload the index</a></li><li class="nav-item nav d-block"><a href="#publish-and-verify" class="nav-link">Publish and verify</a></li></ul>
 		</nav>   
 	</div>
-			<div class="e-content">
-<p>Use this guide if you already have an Algolia application/index and maintain
+			<div class="e-content"><p>Use this guide if you already have an Algolia application/index and maintain
 your site’s Jekyll build workflow. Have the application ID, index name, public
 search-only key and separate indexing key ready. For a simpler search without
 an account or index-upload workflow, use <a href="./12-fusejs-search">Fuse.js</a>.</p>
 <p class="alert alert-warning p-3 mx-2 mb-3"><strong>Compatibility:</strong> the theme’s <code class="language-plaintext highlighter-rouge">jekyll-algolia</code> indexing plugin is deprecated
 and no longer maintained by Algolia. Check its compatibility with your build
 before adopting it; keep an existing working setup while testing changes.</p>
-<p>To choose a different provider, see <a href="../docs#search">search options in the documentation index</a>.</p>
-<h2 id="configure-browser-search">Configure browser search</h2>
+<p>To choose a different provider, see <a href="../docs#search">search options in the documentation index</a>.</p><h2 id="configure-browser-search">Configure browser search<a href="#configure-browser-search" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Configure browser search</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>In <code class="language-plaintext highlighter-rouge">_config.yml</code>, edit the existing mappings, or add each once if absent.
 Replace the three example values with your account’s values:</p>
 <div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="na">search</span><span class="pi">:</span>
@@ -313,8 +311,7 @@ if absent, create <code class="language-plaintext highlighter-rouge">search.md</
 </code></pre></div></div>
 <p>Match <code class="language-plaintext highlighter-rouge">permalink</code> to <code class="language-plaintext highlighter-rouge">search.landing_page</code> without adding <code class="language-plaintext highlighter-rouge">baseurl</code>. Keep only
 one output page at that address. Selecting Algolia does not create the page or
-upload an index.</p>
-<h2 id="upload-the-index">Upload the index</h2>
+upload an index.</p><h2 id="upload-the-index">Upload the index<a href="#upload-the-index" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Upload the index</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>In the site’s <code class="language-plaintext highlighter-rouge">Gemfile</code>, add this gem inside the existing <code class="language-plaintext highlighter-rouge">:jekyll_plugins</code>
 group if it is missing; preserve the other gems. If the group does not exist,
 add the complete block:</p>
@@ -362,8 +359,7 @@ adapt its branch triggers, Ruby version and <code class="language-plaintext high
 uses <code class="language-plaintext highlighter-rouge">docs</code>, while a site at the repository root uses <code class="language-plaintext highlighter-rouge">.</code>. Add the
 <code class="language-plaintext highlighter-rouge">ALGOLIA_API_KEY</code> repository secret before running it. Installing the theme
 does not copy or enable this workflow. Choose this action or the upload step
-above rather than running both upload methods.</p>
-<h2 id="publish-and-verify">Publish and verify</h2>
+above rather than running both upload methods.</p><h2 id="publish-and-verify">Publish and verify<a href="#publish-and-verify" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Publish and verify</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Commit to the publishing branch. Confirm that the publishing workflow and index
 upload both succeed. In Algolia, verify that the expected index contains records
 and that excluded content is absent. Open the published search page, search for

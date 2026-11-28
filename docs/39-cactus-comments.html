@@ -26,7 +26,7 @@
         "inLanguage": "en-US",
         "headline": "Connect Cactus comments",
         "image": "https://dieghernan.github.io/chulapa/assets/img/site/banner-docs.png",
-        "datePublished": "2026-11-28T01:19:18+01:00",
+        "datePublished": "2026-11-28T22:17:33+01:00",
         "author": {"@id": "https://dieghernan.github.io/chulapa/#author"},
         "publisher": {
           "@type": "Person",
@@ -274,8 +274,7 @@
 			<ul class="nav flex-column" id="sidetoc"><li class="nav-item nav d-block"><a href="#select-cactus" class="nav-link">Select Cactus</a></li><li class="nav-item nav d-block"><a href="#correct-the-conversation-identifier" class="nav-link">Correct the conversation identifier</a></li><li class="nav-item nav d-block"><a href="#enable-one-post" class="nav-link">Enable one post</a></li><li class="nav-item nav d-block"><a href="#verify-the-discussion" class="nav-link">Verify the discussion</a></li></ul>
 		</nav>   
 	</div>
-			<div class="e-content">
-<p>Use this guide after registering your site with <a href="https://cactus.chat/">Cactus</a>.
+			<div class="e-content"><p>Use this guide after registering your site with <a href="https://cactus.chat/">Cactus</a>.
 Have its registered site name ready. This adapter uses the Cactus-hosted Matrix
 service; there is no theme setting for selecting an arbitrary Matrix homeserver.</p>
 <p class="alert alert-warning p-3 mx-2 mb-3"><strong>Version and migration:</strong> in v2.2.0, the adapter
@@ -283,16 +282,14 @@ URL-encodes page paths and encodes underscores as <code class="language-plaintex
 <a href="https://cactus.chat/docs/client/introduction/">client requirements</a> that exclude
 <code class="language-plaintext highlighter-rouge">/</code> and <code class="language-plaintext highlighter-rouge">_</code>. This fix is absent from v2.1.0; use the local correction below on
 that release. Before upgrading an existing integration, record its current IDs
-and verify thread matching; the new mapping does not move old conversations.</p>
-<h2 id="select-cactus">Select Cactus</h2>
+and verify thread matching; the new mapping does not move old conversations.</p><h2 id="select-cactus">Select Cactus<a href="#select-cactus" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Select Cactus</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>In <code class="language-plaintext highlighter-rouge">_config.yml</code>, edit the existing <code class="language-plaintext highlighter-rouge">comments</code> section, or add it once if absent.
 Replace the example site name and preserve unrelated settings:</p>
 <div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="na">comments</span><span class="pi">:</span>
   <span class="na">provider</span><span class="pi">:</span> <span class="s">cactus</span>
   <span class="na">cactus_shortname</span><span class="pi">:</span> <span class="s2">"</span><span class="s">YOUR_REGISTERED_SITE_NAME"</span>
 </code></pre></div></div>
-<p>Keep the theme’s Cactus integration; do not add another embed to the post.</p>
-<h2 id="correct-the-conversation-identifier">Correct the conversation identifier</h2>
+<p>Keep the theme’s Cactus integration; do not add another embed to the post.</p><h2 id="correct-the-conversation-identifier">Correct the conversation identifier<a href="#correct-the-conversation-identifier" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Correct the conversation identifier</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>On v2.1.0, copy <code class="language-plaintext highlighter-rouge">_includes/components/cactus.html</code> from your installed theme version into
 the same path in your repository. The <a href="https://github.com/dieghernan/chulapa/blob/main/_includes/components/cactus.html">development source</a>
 shows the file’s structure. Preserve the rest of the file and replace only its
@@ -311,16 +308,14 @@ A local adapter already using this exact mapping needs no second encoding step.<
 the IDs used by your existing integration and check their matching before
 publishing this override. If they differ, arrange migration with the provider
 or retain the existing valid mapping in your local adapter. Changing the theme’s
-identifier does not move Matrix conversations automatically.</p>
-<h2 id="enable-one-post">Enable one post</h2>
+identifier does not move Matrix conversations automatically.</p><h2 id="enable-one-post">Enable one post<a href="#enable-one-post" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Enable one post</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Open an existing post using <code class="language-plaintext highlighter-rouge">layout: default</code>. Add or update this value between
 its existing <code class="language-plaintext highlighter-rouge">---</code> lines, preserving the title, date, layout and other settings:</p>
 <div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="na">show_comments</span><span class="pi">:</span> <span class="kc">true</span>
 </code></pre></div></div>
 <p>Selecting a provider alone does not enable comments on the page. Save all changes
 on the publishing branch, wait for <strong>Actions</strong> to succeed and open the article
-on your public website.</p>
-<h2 id="verify-the-discussion">Verify the discussion</h2>
+on your public website.</p><h2 id="verify-the-discussion">Verify the discussion<a href="#verify-the-discussion" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Verify the discussion</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Scroll below the article and check that the comment interface loads. If
 appropriate, submit a test comment through the provider’s interface and verify
 that it belongs to this article. Check an existing thread when upgrading;

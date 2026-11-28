@@ -26,7 +26,7 @@
         "inLanguage": "en-US",
         "headline": "Enable Google Analytics 4",
         "image": "https://dieghernan.github.io/chulapa/assets/img/site/banner-docs.png",
-        "datePublished": "2026-11-28T01:19:18+01:00",
+        "datePublished": "2026-11-28T22:17:33+01:00",
         "author": {"@id": "https://dieghernan.github.io/chulapa/#author"},
         "publisher": {
           "@type": "Person",
@@ -274,12 +274,10 @@
 			<ul class="nav flex-column" id="sidetoc"><li class="nav-item nav d-block"><a href="#set-the-measurement-id" class="nav-link">Set the measurement ID</a></li><li class="nav-item nav d-block"><a href="#publish-and-check" class="nav-link">Publish and check</a></li></ul>
 		</nav>   
 	</div>
-			<div class="e-content">
-<p>Use this guide when your site is published and you have a Google Analytics 4
+			<div class="e-content"><p>Use this guide when your site is published and you have a Google Analytics 4
 property with a web data stream for it. In <a href="https://analytics.google.com/">Google Analytics</a>,
 open <strong>Admin &gt; Data streams</strong>, select that web stream and copy its
-<strong>Measurement ID</strong>, starting with <code class="language-plaintext highlighter-rouge">G-</code>.</p>
-<h2 id="set-the-measurement-id">Set the measurement ID</h2>
+<strong>Measurement ID</strong>, starting with <code class="language-plaintext highlighter-rouge">G-</code>.</p><h2 id="set-the-measurement-id">Set the measurement ID<a href="#set-the-measurement-id" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Set the measurement ID</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>In your repository’s <strong>Code</strong> tab, open <code class="language-plaintext highlighter-rouge">_config.yml</code> and click the pencil.
 Edit the existing <code class="language-plaintext highlighter-rouge">gtag_id</code> entry, or add it once if absent:</p>
 <div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="na">gtag_id</span><span class="pi">:</span> <span class="s">G-XXXXXXXXXX</span>
@@ -289,8 +287,7 @@ Leave <code class="language-plaintext highlighter-rouge">analytics_id</code> emp
 Do not paste an additional Google tag into your custom includes; the theme adds
 it from this setting. Remove a manually inserted duplicate of the same tracker.</p>
 <p>If you want only Google Analytics, leave <code class="language-plaintext highlighter-rouge">goatcounter</code> empty. The two integrations
-are independent; configuring both loads both services.</p>
-<h2 id="publish-and-check">Publish and check</h2>
+are independent; configuring both loads both services.</p><h2 id="publish-and-check">Publish and check<a href="#publish-and-check" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Publish and check</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Use <a href="./42-unpublished-changes">the publishing checklist</a> to open the updated site.
 Visit a page and check the <strong>Realtime</strong> report in the matching Analytics property.
 Allow time for reporting and check that you copied the ID from the intended stream.</p>

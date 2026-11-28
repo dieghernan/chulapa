@@ -35,7 +35,7 @@
         "inLanguage": "en-US",
         "headline": "Fix a YAML configuration error",
         "image": "https://dieghernan.github.io/chulapa/assets/img/site/banner-docs.png",
-        "datePublished": "2026-11-28T01:19:18+01:00",
+        "datePublished": "2026-11-28T22:17:33+01:00",
         "author": {"@id": "https://dieghernan.github.io/chulapa/#author"},
         "publisher": {
           "@type": "Person",
@@ -302,14 +302,12 @@
 </div>
 </div>
 <p>Use this guide when your publishing run or local preview reports a YAML error,
-especially after editing <code class="language-plaintext highlighter-rouge">_config.yml</code> or a post’s settings block.</p>
-<h2 id="locate-the-failed-edit">Locate the failed edit</h2>
+especially after editing <code class="language-plaintext highlighter-rouge">_config.yml</code> or a post’s settings block.</p><h2 id="locate-the-failed-edit">Locate the failed edit<a href="#locate-the-failed-edit" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Locate the failed edit</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Open the failed run in <strong>Actions</strong>, then its failed build step. Note the filename
 and line mentioned in the error. Compare that area and the preceding lines with
 your last commit; a missing quote can make the parser report a later line.</p>
 <p>For a local setup, run <code class="language-plaintext highlighter-rouge">bundle exec jekyll build</code> in your site directory to see
-the error. You do not need a local installation just to read the Actions log.</p>
-<h2 id="correct-the-formatting">Correct the formatting</h2>
+the error. You do not need a local installation just to read the Actions log.</p><h2 id="correct-the-formatting">Correct the formatting<a href="#correct-the-formatting" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Correct the formatting</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Edit the existing file rather than replacing it with a full sample configuration.
 Use spaces for indentation, keeping sibling settings aligned. Complete any
 unclosed quotes and remove duplicate top-level sections by merging their entries.</p>
@@ -326,8 +324,7 @@ second <code class="language-plaintext highlighter-rouge">chulapa-skin</code> ma
 <p>A <a href="https://www.yamllint.com/">YAML checker</a> can help locate formatting mistakes.
 A syntax pass alone does not prove the configuration is correct: check duplicate
 keys and compare skin names, provider identifiers and field locations with
-<a href="./02-config">Global settings</a> and <a href="./03-theming">Theming</a>.</p>
-<h2 id="rebuild-and-verify">Rebuild and verify</h2>
+<a href="./02-config">Global settings</a> and <a href="./03-theming">Theming</a>.</p><h2 id="rebuild-and-verify">Rebuild and verify<a href="#rebuild-and-verify" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Rebuild and verify</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Commit the correction to the publishing branch and check the next <strong>Actions</strong>
 run. For a local preview, restart Jekyll after changing <code class="language-plaintext highlighter-rouge">_config.yml</code>. Once the
 build and deployment succeed, check the changed setting on the public website.

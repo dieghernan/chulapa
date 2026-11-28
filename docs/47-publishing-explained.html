@@ -35,7 +35,7 @@
         "inLanguage": "en-US",
         "headline": "How publishing fits together",
         "image": "https://dieghernan.github.io/chulapa/assets/img/site/banner-docs.png",
-        "datePublished": "2026-11-28T01:19:18+01:00",
+        "datePublished": "2026-11-28T22:17:33+01:00",
         "author": {"@id": "https://dieghernan.github.io/chulapa/#author"},
         "publisher": {
           "@type": "Person",
@@ -304,23 +304,20 @@
 <p>A saved file and a published web page are different things. The repository holds
 the source; a build turns it into a website; a hosting service makes the result
 available to visitors. This distinction explains why an edit can be visible on
-GitHub before it appears on your site.</p>
-<h2 id="the-parts-and-their-roles">The parts and their roles</h2>
+GitHub before it appears on your site.</p><h2 id="the-parts-and-their-roles">The parts and their roles<a href="#the-parts-and-their-roles" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to The parts and their roles</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>GitHub stores the files in a repository. Jekyll turns the content and settings
 into web pages. <span class="chulapa">Chulapa</span> supplies their design and
 supported features. GitHub Pages hosts the finished website.</p>
 <p>With the starter template, GitHub Actions runs the publishing workflow when
 changes reach its publishing branch. Actions runs the build and deployment;
 it is not the theme or the place where readers visit the finished pages.
-Other Jekyll sites can use different build and hosting services.</p>
-<h2 id="why-saving-does-not-always-change-the-website">Why saving does not always change the website</h2>
+Other Jekyll sites can use different build and hosting services.</p><h2 id="why-saving-does-not-always-change-the-website">Why saving does not always change the website<a href="#why-saving-does-not-always-change-the-website" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Why saving does not always change the website</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>A commit records an edit in a branch. The public site reflects a successfully
 published build, which can take time and can fail. An edit on a separate branch
 or a pull-request preview does not by itself replace the public website.</p>
 <p>The Markdown filename is also not necessarily the public page address. Jekyll’s
 permalink settings and a site’s repository path can affect that address.
-Preserving those settings matters when migrating an established site.</p>
-<h2 id="local-preview-and-browser-editing">Local preview and browser editing</h2>
+Preserving those settings matters when migrating an established site.</p><h2 id="local-preview-and-browser-editing">Local preview and browser editing<a href="#local-preview-and-browser-editing" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Local preview and browser editing</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>A local preview runs on your own computer. It can help you check a change, but
 it does not publish that change for visitors. The starter’s browser-based path
 uses GitHub’s editor and Actions instead, so a first publication does not require

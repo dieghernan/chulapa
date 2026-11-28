@@ -26,7 +26,7 @@
         "inLanguage": "en-US",
         "headline": "Connect an existing self-hosted Cusdis service",
         "image": "https://dieghernan.github.io/chulapa/assets/img/site/banner-docs.png",
-        "datePublished": "2026-11-28T01:19:18+01:00",
+        "datePublished": "2026-11-28T22:17:33+01:00",
         "author": {"@id": "https://dieghernan.github.io/chulapa/#author"},
         "publisher": {
           "@type": "Person",
@@ -274,14 +274,12 @@
 			<ul class="nav flex-column" id="sidetoc"><li class="nav-item nav d-block"><a href="#connect-the-host" class="nav-link">Connect the host</a></li><li class="nav-item nav d-block"><a href="#enable-one-post" class="nav-link">Enable one post</a></li><li class="nav-item nav d-block"><a href="#verify-the-connection" class="nav-link">Verify the connection</a></li></ul>
 		</nav>   
 	</div>
-			<div class="e-content">
-<p>Use this guide only if you already operate a working self-hosted Cusdis service
+			<div class="e-content"><p>Use this guide only if you already operate a working self-hosted Cusdis service
 and have its host URL and application ID.</p>
 <p class="alert alert-warning p-3 mx-2 mb-3"><strong>Compatibility:</strong> <a href="https://github.com/djyde/cusdis">Cusdis</a> is deprecated and
 archived; its original hosted service is unavailable. This guide connects an
 existing deployment, not a new hosted account. For another supported provider,
-see <a href="./13-giscus-comments">giscus</a> or <a href="./02-config#comments">the comments reference</a>.</p>
-<h2 id="connect-the-host">Connect the host</h2>
+see <a href="./13-giscus-comments">giscus</a> or <a href="./02-config#comments">the comments reference</a>.</p><h2 id="connect-the-host">Connect the host<a href="#connect-the-host" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Connect the host</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>In <code class="language-plaintext highlighter-rouge">_config.yml</code>, edit the existing <code class="language-plaintext highlighter-rouge">comments</code> section, or add it once if absent.
 Replace the example URL and ID with values from your service’s embed code:</p>
 <div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="na">comments</span><span class="pi">:</span>
@@ -291,16 +289,14 @@ Replace the example URL and ID with values from your service’s embed code:</p>
 </code></pre></div></div>
 <p>Use the host’s HTTPS base URL, not a script URL. Preserve unrelated settings.
 Keep your existing application ID and page addresses when reconnecting old
-threads. Do not add a second Cusdis embed script; the theme supplies its adapter.</p>
-<h2 id="enable-one-post">Enable one post</h2>
+threads. Do not add a second Cusdis embed script; the theme supplies its adapter.</p><h2 id="enable-one-post">Enable one post<a href="#enable-one-post" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Enable one post</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Open an existing post using <code class="language-plaintext highlighter-rouge">layout: default</code>. Add or update this value between
 its existing <code class="language-plaintext highlighter-rouge">---</code> lines, preserving the title, date, layout and other settings:</p>
 <div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="na">show_comments</span><span class="pi">:</span> <span class="kc">true</span>
 </code></pre></div></div>
 <p>Selecting a provider alone does not enable comments on the page. Save all changes
 on the publishing branch, wait for <strong>Actions</strong> to succeed and open the article
-on your public website.</p>
-<h2 id="verify-the-connection">Verify the connection</h2>
+on your public website.</p><h2 id="verify-the-connection">Verify the connection<a href="#verify-the-connection" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Verify the connection</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Check that the comment interface loads from your host below the article. If
 appropriate, submit a test comment and verify it in your service. Check existing
 threads too; the theme supplies page identifiers automatically, so a change of

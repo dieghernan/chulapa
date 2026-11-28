@@ -26,7 +26,7 @@
         "inLanguage": "en-US",
         "headline": "Components for Markdown",
         "image": "https://dieghernan.github.io/chulapa/assets/img/site/banner-docs.png",
-        "datePublished": "2026-11-28T01:19:18+01:00",
+        "datePublished": "2026-11-28T22:17:33+01:00",
         "author": {"@id": "https://dieghernan.github.io/chulapa/#author"},
         "publisher": {
           "@type": "Person",
@@ -274,12 +274,10 @@
 			<ul class="nav flex-column" id="sidetoc"><li class="nav-item nav d-block"><a href="#alert" class="nav-link">Alert</a></li><li class="nav-item nav d-block"><a href="#callouts" class="nav-link">Callouts</a></li><li class="nav-item nav d-block"><a href="#image-caption" class="nav-link">Image caption</a></li><li class="nav-item nav d-block"><a href="#gallery" class="nav-link">Gallery</a></li><li class="nav-item nav d-block"><a href="#slideshow" class="nav-link">Slideshow</a></li><li class="nav-item nav d-block"><a href="#diagram" class="nav-link">Diagram</a></li><li class="nav-item nav d-block"><a href="#video" class="nav-link">Video</a></li></ul>
 		</nav>   
 	</div>
-			<div class="e-content">
-<p>Add these examples to the body of a Markdown post or page, below the settings
+			<div class="e-content"><p>Add these examples to the body of a Markdown post or page, below the settings
 block. Follow each guide for setup and version requirements.</p>
 <p><a href="#alert">Alert</a> · <a href="#callouts">Callouts</a> · <a href="#image-caption">Image caption</a> · <a href="#gallery">Gallery</a> ·
-<a href="#slideshow">Slideshow</a> · <a href="#diagram">Diagram</a> · <a href="#video">Video</a></p>
-<h2 id="alert">Alert</h2>
+<a href="#slideshow">Slideshow</a> · <a href="#diagram">Diagram</a> · <a href="#video">Video</a></p><h2 id="alert">Alert<a href="#alert" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Alert</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <div role="note" class="alert alert-info p-3 mx-2 mb-3">
  <p><strong>Note:</strong> Keep a copy of your draft before changing its permalink.</p>
  <p>You can include a second paragraph or a list.</p>
@@ -290,8 +288,7 @@ block. Follow each guide for setup and version requirements.</p>
 You can include a second paragraph or a list.
 <span class="nt">&lt;/div&gt;</span>
 </code></pre></div></div>
-<p><a href="./49-add-alert">Add a callout or a one-paragraph alert</a>.</p>
-<h2 id="callouts">Callouts</h2>
+<p><a href="./49-add-alert">Add a callout or a one-paragraph alert</a>.</p><h2 id="callouts">Callouts<a href="#callouts" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Callouts</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Callouts are available in v2.3.0. Use one class to select the
 title, Font Awesome icon and skin color.</p>
 <div role="note" aria-label="Note" class="callout-note">
@@ -313,8 +310,7 @@ title, Font Awesome icon and skin color.</p>
 Keep a copy of your draft before changing its permalink.
 <span class="nt">&lt;/div&gt;</span>
 </code></pre></div></div>
-<p><a href="./49-add-alert#use-a-callout">Choose a callout type and accessible label</a>.</p>
-<h2 id="image-caption">Image caption</h2>
+<p><a href="./49-add-alert#use-a-callout">Choose a callout type and accessible label</a>.</p><h2 id="image-caption">Image caption<a href="#image-caption" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Image caption</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p><img src="/chulapa/assets/img/site/chulapa-madrid-hd.webp" alt="The Plaza de España Metro entrance in Madrid" /></p>
 <p class="caption">Plaza de España, Madrid.</p>
 <div class="language-liquid highlighter-rouge"><div class="highlight"><pre class="highlight"><code>![The Plaza de España Metro entrance in Madrid](<span class="cp">{{</span><span class="w"> </span><span class="s1">'/assets/img/site/chulapa-madrid-hd.webp'</span><span class="w"> </span><span class="p">|</span><span class="w"> </span><span class="nf">relative_url</span><span class="w"> </span><span class="cp">}}</span>)
@@ -322,8 +318,7 @@ Keep a copy of your draft before changing its permalink.
 Plaza de España, Madrid.
 {: .caption}
 </code></pre></div></div>
-<p>Replace the path, alternative text and caption with your own. <a href="./50-add-caption">Add an image caption</a>.</p>
-<h2 id="gallery">Gallery</h2>
+<p>Replace the path, alternative text and caption with your own. <a href="./50-add-caption">Add an image caption</a>.</p><h2 id="gallery">Gallery<a href="#gallery" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Gallery</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <div class="chulapa-masonry m-2"><div itemscope="" itemtype="https://schema.org/ImageObject">
   <img loading="lazy" class="chulapa-masonry-brick" src="https://dieghernan.github.io/chulapa/assets/img/gallery/alberto-restifo-BS5kXq5jRL8-unsplash.jpg" alt="Masonry Item #1" itemprop="contentUrl" />
  </div><div itemscope="" itemtype="https://schema.org/ImageObject">
@@ -333,8 +328,7 @@ Plaza de España, Madrid.
  </div></div>
 <div class="language-liquid highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="cp">{%</span><span class="w"> </span><span class="nt">include_cached</span><span class="w"> </span>snippets/masonry.html<span class="w"> </span><span class="na">internal</span><span class="o">=</span><span class="s2">"gallery"</span><span class="w"> </span><span class="na">index_sort</span><span class="o">=</span><span class="s2">"basename"</span><span class="w"> </span><span class="na">index_sort_asc</span><span class="o">=</span><span class="kc">true</span><span class="w"> </span><span class="na">index_items</span><span class="o">=</span><span class="mi">3</span><span class="w"> </span><span class="cp">%}</span>
 </code></pre></div></div>
-<p><a href="./29-add-gallery">Set up the <code class="language-plaintext highlighter-rouge">gallery</code> image group</a>. This example shows its first three images.</p>
-<h2 id="slideshow">Slideshow</h2>
+<p><a href="./29-add-gallery">Set up the <code class="language-plaintext highlighter-rouge">gallery</code> image group</a>. This example shows its first three images.</p><h2 id="slideshow">Slideshow<a href="#slideshow" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Slideshow</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <div id="Carousel25578" class="carousel slide" data-chulapa-carousel="true" role="region" aria-roledescription="carousel" aria-label="Images" data-interval="0">
  <ol class="carousel-indicators">
 	 <li class="active"><button type="button" data-target="#Carousel25578" data-slide-to="0" aria-label="Show image 1" aria-current="true"></button></li>
@@ -363,8 +357,7 @@ Plaza de España, Madrid.
 <script type="module" src="/chulapa/assets/js/chulapa_carousel.js"></script>
 <div class="language-liquid highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="cp">{%</span><span class="w"> </span><span class="nt">include_cached</span><span class="w"> </span>snippets/carousel.html<span class="w"> </span><span class="na">internal</span><span class="o">=</span><span class="s2">"gallery"</span><span class="w"> </span><span class="na">index_sort</span><span class="o">=</span><span class="s2">"basename"</span><span class="w"> </span><span class="na">index_sort_asc</span><span class="o">=</span><span class="kc">true</span><span class="w"> </span><span class="na">index_items</span><span class="o">=</span><span class="mi">3</span><span class="w"> </span><span class="na">interval</span><span class="o">=</span><span class="mi">0</span><span class="w"> </span><span class="na">controls</span><span class="o">=</span><span class="kc">true</span><span class="w"> </span><span class="na">indicators</span><span class="o">=</span><span class="kc">true</span><span class="w"> </span><span class="cp">%}</span>
 </code></pre></div></div>
-<p>Use the same image group as the gallery. <a href="./30-add-carousel">Add a manual slideshow</a>.</p>
-<h2 id="diagram">Diagram</h2><pre><code class="language-mermaid">flowchart LR
+<p>Use the same image group as the gallery. <a href="./30-add-carousel">Add a manual slideshow</a>.</p><h2 id="diagram">Diagram<a href="#diagram" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Diagram</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2><pre><code class="language-mermaid">flowchart LR
   accTitle: Publishing workflow
   accDescr: Write and publish an article.
   A[Write] --&gt; B[Publish]
@@ -377,8 +370,7 @@ Plaza de España, Madrid.
   A[Write] --&gt; B[Publish]</span>
 <span class="p">```</span>
 </code></pre></div></div>
-<p><a href="./33-add-diagram">Add a Mermaid diagram</a>.</p>
-<h2 id="video">Video</h2>
+<p><a href="./33-add-diagram">Add a Mermaid diagram</a>.</p><h2 id="video">Video<a href="#video" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Video</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <!-- Thanks to alfurka,groupboard -->
 <!-- Based on https://github.com/alfurka/jekyll-embed-youtube-lazy-load -->
 <div itemscope="" itemtype="https://schema.org/VideoObject" itemid="https://www.youtube-nocookie.com/embed/1hXYuWTWVww#video">

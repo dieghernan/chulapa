@@ -35,7 +35,7 @@
         "inLanguage": "en-US",
         "headline": "Display an article date in another language",
         "image": "https://dieghernan.github.io/chulapa/assets/img/site/banner-docs.png",
-        "datePublished": "2026-11-28T01:19:18+01:00",
+        "datePublished": "2026-11-28T22:17:33+01:00",
         "author": {"@id": "https://dieghernan.github.io/chulapa/#author"},
         "publisher": {
           "@type": "Person",
@@ -309,8 +309,7 @@ weekday names into Spanish, French, German or Italian. English is the fallback.<
 translate the article or replace every date elsewhere on the website.</p>
 <p>In the development version, the dates shown by <code class="language-plaintext highlighter-rouge">show_date</code> follow the page’s
 <code class="language-plaintext highlighter-rouge">locale</code> when set. Otherwise they use the site locale. The manual include below
-uses its own <code class="language-plaintext highlighter-rouge">lang</code> parameter or the site locale.</p>
-<h2 id="insert-the-date">Insert the date</h2>
+uses its own <code class="language-plaintext highlighter-rouge">lang</code> parameter or the site locale.</p><h2 id="insert-the-date">Insert the date<a href="#insert-the-date" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Insert the date</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Open the article’s <code class="language-plaintext highlighter-rouge">.md</code> file. Below its front matter (the settings between the
 <code class="language-plaintext highlighter-rouge">---</code> lines), insert this complete example, outside any code fence:</p>
 <div class="language-liquid highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="cp">{%</span><span class="w"> </span><span class="nt">assign</span><span class="w"> </span><span class="nv">formatted_date</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nv">page</span><span class="p">.</span><span class="nv">date</span><span class="w"> </span><span class="p">|</span><span class="w"> </span><span class="nf">date</span><span class="p">:</span><span class="w"> </span><span class="s2">"%A %d, %B %Y"</span><span class="w"> </span><span class="cp">%}</span>
@@ -322,8 +321,7 @@ names. For an article dated <code class="language-plaintext highlighter-rouge">2
 translation does not rearrange them or capitalize the names.</p>
 <p>For another supported language, replace <code class="language-plaintext highlighter-rouge">es-ES</code> with <code class="language-plaintext highlighter-rouge">fr</code>, <code class="language-plaintext highlighter-rouge">de</code> or <code class="language-plaintext highlighter-rouge">it</code>.
 An unsupported language retains lowercase English names; it does not fetch a
-translation service.</p>
-<h2 id="use-the-site-language-when-appropriate">Use the site language when appropriate</h2>
+translation service.</p><h2 id="use-the-site-language-when-appropriate">Use the site language when appropriate<a href="#use-the-site-language-when-appropriate" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Use the site language when appropriate</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>To follow the site’s existing language setting, omit the <code class="language-plaintext highlighter-rouge">lang</code> parameter:</p>
 <div class="language-liquid highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="cp">{%</span><span class="w"> </span><span class="nt">assign</span><span class="w"> </span><span class="nv">formatted_date</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nv">page</span><span class="p">.</span><span class="nv">date</span><span class="w"> </span><span class="p">|</span><span class="w"> </span><span class="nf">date</span><span class="p">:</span><span class="w"> </span><span class="s2">"%A %d, %B %Y"</span><span class="w"> </span><span class="cp">%}</span>
 <span class="cp">{%</span><span class="w"> </span><span class="nt">include</span><span class="w"> </span>snippets/datetranslate.html<span class="w"> </span><span class="na">date</span><span class="o">=</span><span class="nv">formatted_date</span><span class="w"> </span><span class="cp">%}</span>
@@ -334,8 +332,7 @@ parameter for an article that needs a different date language.</p>
 <p>Changing site <code class="language-plaintext highlighter-rouge">locale</code> also changes language metadata; it is not a switch that
 translates the whole interface. Keep it accurate for your website. Snippet
 parameters and supported-language behavior are in the
-<a href="./04-layouts#localization-of-dates">date reference</a>.</p>
-<h2 id="publish-and-check">Publish and check</h2>
+<a href="./04-layouts#localization-of-dates">date reference</a>.</p><h2 id="publish-and-check">Publish and check<a href="#publish-and-check" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Publish and check</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Commit to the publishing branch, wait for <strong>Actions</strong> to succeed and open the
 published article. Check the date against the article’s actual date, including
 month/weekday names, order and punctuation. For a local preview, restart Jekyll

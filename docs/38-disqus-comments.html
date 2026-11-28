@@ -26,7 +26,7 @@
         "inLanguage": "en-US",
         "headline": "Connect Disqus comments",
         "image": "https://dieghernan.github.io/chulapa/assets/img/site/banner-docs.png",
-        "datePublished": "2026-11-28T01:19:18+01:00",
+        "datePublished": "2026-11-28T22:17:33+01:00",
         "author": {"@id": "https://dieghernan.github.io/chulapa/#author"},
         "publisher": {
           "@type": "Person",
@@ -274,27 +274,23 @@
 			<ul class="nav flex-column" id="sidetoc"><li class="nav-item nav d-block"><a href="#select-disqus" class="nav-link">Select Disqus</a></li><li class="nav-item nav d-block"><a href="#enable-one-post" class="nav-link">Enable one post</a></li><li class="nav-item nav d-block"><a href="#verify-the-discussion" class="nav-link">Verify the discussion</a></li></ul>
 		</nav>   
 	</div>
-			<div class="e-content">
-<p>Use this guide if you already have a site registered with <a href="https://disqus.com/">Disqus</a>.
+			<div class="e-content"><p>Use this guide if you already have a site registered with <a href="https://disqus.com/">Disqus</a>.
 Have its <strong>shortname</strong> ready: the identifier in
-<code class="language-plaintext highlighter-rouge">https://YOUR_SHORTNAME.disqus.com/admin/</code>, not the site’s display name.</p>
-<h2 id="select-disqus">Select Disqus</h2>
+<code class="language-plaintext highlighter-rouge">https://YOUR_SHORTNAME.disqus.com/admin/</code>, not the site’s display name.</p><h2 id="select-disqus">Select Disqus<a href="#select-disqus" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Select Disqus</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>In <code class="language-plaintext highlighter-rouge">_config.yml</code>, edit the existing <code class="language-plaintext highlighter-rouge">comments</code> section, or add it once if absent.
 Replace the example shortname and preserve unrelated settings:</p>
 <div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="na">comments</span><span class="pi">:</span>
   <span class="na">provider</span><span class="pi">:</span> <span class="s">disqus</span>
   <span class="na">disqus_shortname</span><span class="pi">:</span> <span class="s2">"</span><span class="s">YOUR_SHORTNAME"</span>
 </code></pre></div></div>
-<p>Do not paste a second embed script into your post; the theme supplies it.</p>
-<h2 id="enable-one-post">Enable one post</h2>
+<p>Do not paste a second embed script into your post; the theme supplies it.</p><h2 id="enable-one-post">Enable one post<a href="#enable-one-post" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Enable one post</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Open an existing post using <code class="language-plaintext highlighter-rouge">layout: default</code>. Add or update this value between
 its existing <code class="language-plaintext highlighter-rouge">---</code> lines, preserving the title, date, layout and other settings:</p>
 <div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="na">show_comments</span><span class="pi">:</span> <span class="kc">true</span>
 </code></pre></div></div>
 <p>Selecting a provider alone does not enable comments on the page. Save all changes
 on the publishing branch, wait for <strong>Actions</strong> to succeed and open the article
-on your public website.</p>
-<h2 id="verify-the-discussion">Verify the discussion</h2>
+on your public website.</p><h2 id="verify-the-discussion">Verify the discussion<a href="#verify-the-discussion" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Verify the discussion</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Scroll below the published article and check that the Disqus interface loads.
 If appropriate, post a test comment and confirm it is associated with that
 article in your Disqus administration panel.</p>

@@ -35,7 +35,7 @@
         "inLanguage": "en-US",
         "headline": "Find changes missing from your website",
         "image": "https://dieghernan.github.io/chulapa/assets/img/site/banner-docs.png",
-        "datePublished": "2026-11-28T01:19:18+01:00",
+        "datePublished": "2026-11-28T22:17:33+01:00",
         "author": {"@id": "https://dieghernan.github.io/chulapa/#author"},
         "publisher": {
           "@type": "Person",
@@ -303,16 +303,14 @@
 </div>
 <p>Use this guide when you have edited your site’s files but the public website
 still shows old content or a new article is missing. Keep the existing setup
-while checking the steps below.</p>
-<h2 id="check-the-saved-edit-and-branch">Check the saved edit and branch</h2>
+while checking the steps below.</p><h2 id="check-the-saved-edit-and-branch">Check the saved edit and branch<a href="#check-the-saved-edit-and-branch" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Check the saved edit and branch</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>In the repository’s <strong>Code</strong> tab, open the edited file. Confirm that your change
 is saved in a commit, not only in the editor. Check the branch selector: the
 starter publishes from <code class="language-plaintext highlighter-rouge">main</code> or <code class="language-plaintext highlighter-rouge">master</code>. For another setup, check the publishing
 workflow or <strong>Settings &gt; Pages</strong> for its source.</p>
 <p>If your edit is on a separate branch or an unmerged pull request, use your
 normal review/merge process to place it on the publishing branch. A preview
-site and the public website can show different commits.</p>
-<h2 id="check-the-publishing-run">Check the publishing run</h2>
+site and the public website can show different commits.</p><h2 id="check-the-publishing-run">Check the publishing run<a href="#check-the-publishing-run" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Check the publishing run</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Open <strong>Actions</strong> and find the publishing run for that commit and branch. Wait
 for it to finish. If it fails, open the failed step and read the first relevant
 error; do not change unrelated settings to try to fix it.</p>
@@ -322,15 +320,13 @@ Jekyll site to Pages</strong>, click <strong>Run workflow</strong>, choose your 
 and confirm with <strong>Run workflow</strong>. Enable workflows first if GitHub asks you to.</p>
 <p>For a <code class="language-plaintext highlighter-rouge">_config.yml</code> syntax error, follow <a href="./43-yaml-errors">Fix a YAML configuration error</a>.
 For missing plugins or theme dependencies, use your
-<a href="./01-install">installation method</a> or the <a href="./07-migration#common-migration-problems">migration checks</a>.</p>
-<h2 id="check-the-right-website">Check the right website</h2>
+<a href="./01-install">installation method</a> or the <a href="./07-migration#common-migration-problems">migration checks</a>.</p><h2 id="check-the-right-website">Check the right website<a href="#check-the-right-website" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Check the right website</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Open the website address in <strong>Settings &gt; Pages</strong>, then refresh the affected
 page. Check that you are visiting the public site rather than GitHub’s file
 preview or another deployment. For a project site, retain its repository path.
 If the build succeeded but publication failed, inspect the deployment step too.</p>
 <p>For a local preview, restart Jekyll after changing <code class="language-plaintext highlighter-rouge">_config.yml</code>. A successful
-local build alone does not publish those files to GitHub Pages.</p>
-<h2 id="check-a-missing-post">Check a missing post</h2>
+local build alone does not publish those files to GitHub Pages.</p><h2 id="check-a-missing-post">Check a missing post<a href="#check-a-missing-post" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Check a missing post</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Verify the file is in <code class="language-plaintext highlighter-rouge">_posts/</code> and named <code class="language-plaintext highlighter-rouge">YYYY-MM-DD-title.md</code>, with a real,
 non-future date. Check any explicit <code class="language-plaintext highlighter-rouge">date</code> or <code class="language-plaintext highlighter-rouge">published: false</code> in its settings
 as well. Normal builds omit future-dated and unpublished posts.</p>

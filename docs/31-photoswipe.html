@@ -35,7 +35,7 @@
         "inLanguage": "en-US",
         "headline": "Enable PhotoSwipe on a gallery",
         "image": "https://dieghernan.github.io/chulapa/assets/img/site/banner-docs.png",
-        "datePublished": "2026-11-28T01:19:18+01:00",
+        "datePublished": "2026-11-28T22:17:33+01:00",
         "author": {"@id": "https://dieghernan.github.io/chulapa/#author"},
         "publisher": {
           "@type": "Person",
@@ -304,8 +304,7 @@
 <p>Use this guide for an existing <a href="./29-add-gallery">gallery</a> or
 <a href="./30-add-carousel">carousel</a>.</p>
 <p class="alert alert-info p-3 mx-2 mb-3"><strong>Version requirement:</strong> PhotoSwipe is available in v2.2.0 and later. It is
-absent from the v2.1.0 gem or a remote theme pinned to that release.</p>
-<h2 id="enable-the-viewer">Enable the viewer</h2>
+absent from the v2.1.0 gem or a remote theme pinned to that release.</p><h2 id="enable-the-viewer">Enable the viewer<a href="#enable-the-viewer" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Enable the viewer</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>In the Markdown body of your page, find its existing gallery include and add
 <code class="language-plaintext highlighter-rouge">photoswipe=true</code>, preserving the other parameters. For example:</p>
 <div class="language-liquid highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="cp">{%</span><span class="w"> </span><span class="nt">include_cached</span><span class="w"> </span>snippets/masonry.html<span class="w"> </span><span class="na">internal</span><span class="o">=</span><span class="s2">"gallery"</span><span class="w"> </span><span class="na">photoswipe</span><span class="o">=</span><span class="kc">true</span><span class="w"> </span><span class="cp">%}</span>
@@ -315,8 +314,7 @@ absent from the v2.1.0 gem or a remote theme pinned to that release.</p>
 </code></pre></div></div>
 <p>Use the boolean <code class="language-plaintext highlighter-rouge">true</code> without quotes. This is an include parameter, not a page
 or site YAML setting. If your site has a Content Security Policy, allow scripts
-and styles from <code class="language-plaintext highlighter-rouge">https://cdn.jsdelivr.net</code>.</p>
-<h2 id="publish-and-check">Publish and check</h2>
+and styles from <code class="language-plaintext highlighter-rouge">https://cdn.jsdelivr.net</code>.</p><h2 id="publish-and-check">Publish and check<a href="#publish-and-check" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Publish and check</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Use <a href="./42-unpublished-changes">the publishing checklist</a> to open
 the updated site.</p>
 <p>Open an image, try the viewer’s controls and press Escape to close it. Check that

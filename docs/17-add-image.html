@@ -35,7 +35,7 @@
         "inLanguage": "en-US",
         "headline": "Add an image to a post or page",
         "image": "https://dieghernan.github.io/chulapa/assets/img/site/banner-docs.png",
-        "datePublished": "2026-11-28T01:19:18+01:00",
+        "datePublished": "2026-11-28T22:17:33+01:00",
         "author": {"@id": "https://dieghernan.github.io/chulapa/#author"},
         "publisher": {
           "@type": "Person",
@@ -303,8 +303,7 @@
 </div>
 <p>Use this guide when you already have a post or page to edit in a published site.
 For several images, use the <a href="./29-add-gallery">gallery guide</a>
-or <a href="./30-add-carousel">slideshow guide</a> instead.</p>
-<h2 id="upload-the-file">Upload the file</h2>
+or <a href="./30-add-carousel">slideshow guide</a> instead.</p><h2 id="upload-the-file">Upload the file<a href="#upload-the-file" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Upload the file</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Resize a large photograph before uploading it so visitors do not have to download
 the full original. In your repository’s <strong>Code</strong> tab, open <code class="language-plaintext highlighter-rouge">assets/img/</code>, choose
 <strong>Add file &gt; Upload files</strong>, select your image and save with <strong>Commit changes</strong>
@@ -312,8 +311,7 @@ on your publishing branch. If that folder does not exist, use GitHub’s upload
 page to drag a local <code class="language-plaintext highlighter-rouge">assets</code> folder containing <code class="language-plaintext highlighter-rouge">img/river.jpg</code> into the repository
 root. Preserve any existing files.</p>
 <p>Use a simple filename such as <code class="language-plaintext highlighter-rouge">river.jpg</code>, without spaces. Keep the exact spelling,
-including uppercase and lowercase letters.</p>
-<h2 id="insert-it-into-the-content">Insert it into the content</h2>
+including uppercase and lowercase letters.</p><h2 id="insert-it-into-the-content">Insert it into the content<a href="#insert-it-into-the-content" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Insert it into the content</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Open the post or page file and click the pencil. In the article text, below the
 settings block between <code class="language-plaintext highlighter-rouge">---</code> lines, insert:</p>
 <div class="language-liquid highlighter-rouge"><div class="highlight"><pre class="highlight"><code>![A riverside path beneath green trees](<span class="cp">{{</span><span class="w"> </span><span class="s1">'/assets/img/river.jpg'</span><span class="w"> </span><span class="p">|</span><span class="w"> </span><span class="nf">relative_url</span><span class="w"> </span><span class="cp">}}</span>)
@@ -322,8 +320,7 @@ settings block between <code class="language-plaintext highlighter-rouge">---</c
 the site’s repository path when needed. Do not add that prefix yourself.
 Replace the text in square brackets with a useful description of your image;
 readers who cannot see the photograph use that description.</p>
-<p>Save the post or page with <strong>Commit changes</strong> on the same publishing branch.</p>
-<h2 id="publish-and-check">Publish and check</h2>
+<p>Save the post or page with <strong>Commit changes</strong> on the same publishing branch.</p><h2 id="publish-and-check">Publish and check<a href="#publish-and-check" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Publish and check</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Wait for the latest run in <strong>Actions</strong> to succeed. Open the published article
 from your website, rather than relying on GitHub’s file preview. Check that the
 image loads and fits the content on a narrow screen.</p>

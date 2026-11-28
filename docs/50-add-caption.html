@@ -35,7 +35,7 @@
         "inLanguage": "en-US",
         "headline": "Add a caption below an image",
         "image": "https://dieghernan.github.io/chulapa/assets/img/site/banner-docs.png",
-        "datePublished": "2026-11-28T01:19:18+01:00",
+        "datePublished": "2026-11-28T22:17:33+01:00",
         "author": {"@id": "https://dieghernan.github.io/chulapa/#author"},
         "publisher": {
           "@type": "Person",
@@ -303,8 +303,7 @@
 </div>
 <p>Use this guide for an existing Markdown post or page with an uploaded image.
 For uploading and checking the path, follow <a href="./17-add-image">Add an image</a> first.
-The example uses the sample site’s kramdown Markdown parser.</p>
-<h2 id="add-the-caption-paragraph">Add the caption paragraph</h2>
+The example uses the sample site’s kramdown Markdown parser.</p><h2 id="add-the-caption-paragraph">Add the caption paragraph<a href="#add-the-caption-paragraph" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Add the caption paragraph</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Below the settings block at the top of the article, use your image followed by
 a separate paragraph and its attribute line:</p>
 <div class="language-liquid highlighter-rouge"><div class="highlight"><pre class="highlight"><code>![A riverside path beneath green trees](<span class="cp">{{</span><span class="w"> </span><span class="s1">'/assets/img/river.jpg'</span><span class="w"> </span><span class="p">|</span><span class="w"> </span><span class="nf">relative_url</span><span class="w"> </span><span class="cp">}}</span>)
@@ -315,8 +314,7 @@ The riverside path in spring.
 <p>Replace the path with your uploaded file and both descriptions with text about
 your photograph. Keep <code class="language-plaintext highlighter-rouge">relative_url</code> for a repository-based site. The caption is
 visible to readers; it does not replace the alternative text in square brackets.
-Keep a blank line before the caption and no blank line between it and <code class="language-plaintext highlighter-rouge">{: .caption}</code>.</p>
-<h2 id="publish-and-verify">Publish and verify</h2>
+Keep a blank line before the caption and no blank line between it and <code class="language-plaintext highlighter-rouge">{: .caption}</code>.</p><h2 id="publish-and-verify">Publish and verify<a href="#publish-and-verify" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Publish and verify</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Commit on the publishing branch, wait for <strong>Actions</strong> to succeed and open the
 article on your website. Check that the image loads and that the caption appears
 below it with caption styling. Check it on a narrow screen.</p>

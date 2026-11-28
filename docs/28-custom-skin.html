@@ -35,7 +35,7 @@
         "inLanguage": "en-US",
         "headline": "Adapt a Sass skin",
         "image": "https://dieghernan.github.io/chulapa/assets/img/site/banner-docs.png",
-        "datePublished": "2026-11-28T01:19:18+01:00",
+        "datePublished": "2026-11-28T22:17:33+01:00",
         "author": {"@id": "https://dieghernan.github.io/chulapa/#author"},
         "publisher": {
           "@type": "Person",
@@ -303,8 +303,7 @@
 </div>
 <p>Use this guide when you already work with Sass/SCSS and have an existing Jekyll
 site. Work in a branch or save a backup. For a built-in design, use
-<a href="./22-choose-skin">Choose a skin</a>; for one value, use <a href="./23-change-color">Change a color</a>.</p>
-<h2 id="preview-the-assignments">Preview the assignments</h2>
+<a href="./22-choose-skin">Choose a skin</a>; for one value, use <a href="./23-change-color">Change a color</a>.</p><h2 id="preview-the-assignments">Preview the assignments<a href="#preview-the-assignments" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Preview the assignments</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Use the optional Codeply sandbox to preview assignments before applying them
 to your site. It requires working with Sass/SCSS; you can also apply the example
 directly and use your existing local Jekyll preview.</p>
@@ -312,8 +311,7 @@ directly and use your existing local Jekyll preview.</p>
   <a class="btn btn-lg btn-primary mx-1" href="https://www.codeply.com/p/qhEml875ge" role="button">Go to the Codeply sandbox</a>
 </div>
 <p>The sandbox example includes <strong>INDEX</strong> and <strong>CLASSICNAVBARDEMO</strong> sections in
-the <strong>HTML</strong> panel for comparing navbar styles.</p>
-<h3 id="step-by-step-example">Step-by-step example</h3>
+the <strong>HTML</strong> panel for comparing navbar styles.</p><h3 id="step-by-step-example">Step-by-step example<a href="#step-by-step-example" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Step-by-step example</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h3>
 <p>For example, the <a href="https://themesguide.github.io/top-hat/dist/sunset/">Sunset theme</a>
 by TopHat uses the following font import and palette assignments in <code class="language-plaintext highlighter-rouge">theme.scss</code>:</p>
 <div class="language-scss highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="cm">/*! Tophat `Sunset` Bootstrap 4.3.1 theme */</span>
@@ -333,15 +331,13 @@ by TopHat uses the following font import and palette assignments in <code class=
 
 <span class="c1">// Add custom Sass rules here.</span>
 
-</code></pre></div></div>
-<h4 id="1-in-the-sandbox">1. In the sandbox</h4>
+</code></pre></div></div><h4 id="1-in-the-sandbox">1. In the sandbox<a href="#1-in-the-sandbox" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to 1. In the sandbox</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h4>
 <ol>
  <li>Open the sandbox and paste the font import and variable assignments above
 its existing imports in the <strong>CSS</strong> panel.</li>
  <li>Run the sandbox to preview Markdown and Bootstrap components.</li>
  <li>Modify until you are happy with your configuration.</li>
-</ol>
-<h4 id="step-2">2. On your<code> _config.yml</code></h4>
+</ol><h4 id="step-2">2. On your<code> _config.yml</code><a href="#step-2" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to 2. On your _config.yml</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h4>
 <p>Translate that code as follows:</p>
 <div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="na">googlefonts</span><span class="pi">:</span>
  <span class="pi">-</span> <span class="na">url</span><span class="pi">:</span> <span class="s2">"</span><span class="s">https://fonts.googleapis.com/css?family=Voltaire:200,300,400,700"</span>
@@ -362,15 +358,13 @@ its existing imports in the <strong>CSS</strong> panel.</li>
 skin. The example above reproduces its palette and heading font through
 <code class="language-plaintext highlighter-rouge">vars</code>; it does not copy all of the skin’s CSS rules. Remove <code class="language-plaintext highlighter-rouge">$</code> and <code class="language-plaintext highlighter-rouge">;</code> when
 translating assignments, quote hex colors and leave a space after <code class="language-plaintext highlighter-rouge">:</code>.</p>
-<p><strong>Alternatively</strong>, save your SCSS variables in <code class="language-plaintext highlighter-rouge">_sass/skins/THEMENAME.scss</code>, then set <code class="language-plaintext highlighter-rouge">skin: THEMENAME</code> inside <code class="language-plaintext highlighter-rouge">chulapa-skin</code> in <code class="language-plaintext highlighter-rouge">_config.yml</code>. Use <code class="language-plaintext highlighter-rouge">!default</code> for customizable skin variables. Autothemer fills undefined colors; omit a color from your skin if you want autothemer to derive it. Do not add a Bootstrap import: the theme imports Bootstrap after loading the skin. See the <a href="https://github.com/dieghernan/chulapa/blob/main/_sass/skins/sunset.scss">Sunset skin source</a>. To contribute a skin, open a pull request.</p>
-<h3 id="using-autothemer-on-codeply">Using autothemer on Codeply</h3>
+<p><strong>Alternatively</strong>, save your SCSS variables in <code class="language-plaintext highlighter-rouge">_sass/skins/THEMENAME.scss</code>, then set <code class="language-plaintext highlighter-rouge">skin: THEMENAME</code> inside <code class="language-plaintext highlighter-rouge">chulapa-skin</code> in <code class="language-plaintext highlighter-rouge">_config.yml</code>. Use <code class="language-plaintext highlighter-rouge">!default</code> for customizable skin variables. Autothemer fills undefined colors; omit a color from your skin if you want autothemer to derive it. Do not add a Bootstrap import: the theme imports Bootstrap after loading the skin. See the <a href="https://github.com/dieghernan/chulapa/blob/main/_sass/skins/sunset.scss">Sunset skin source</a>. To contribute a skin, open a pull request.</p><h3 id="using-autothemer-on-codeply">Using autothemer on Codeply<a href="#using-autothemer-on-codeply" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Using autothemer on Codeply</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h3>
 <p>Autothemer is already installed in the <strong>ply</strong>. To activate it,
 uncomment the lines between <code class="language-plaintext highlighter-rouge">/* Start autothemer */</code> and <code class="language-plaintext highlighter-rouge">/* End autothemer */</code>
 in the <strong>CSS</strong> panel.</p>
 <p class="alert alert-warning p-3 mx-2 mb-3"><strong>Keep the theme’s Bootstrap import and grid enabled.</strong> Do not add another
 <code class="language-plaintext highlighter-rouge">@import "bootstrap";</code> to your skin. Setting <code class="language-plaintext highlighter-rouge">$enable-grid-classes: false</code>
-removes grid classes used by the theme and breaks its layouts.</p>
-<h2 id="publish-and-check">Publish and check</h2>
+removes grid classes used by the theme and breaks its layouts.</p><h2 id="publish-and-check">Publish and check<a href="#publish-and-check" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Publish and check</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Use <a href="./42-unpublished-changes">the publishing checklist</a> to open the updated site.
 Check the translated colors and heading font on your home page and an article,
 including menu controls, grids and text contrast on a narrow screen. If you

@@ -35,7 +35,7 @@
         "inLanguage": "en-US",
         "headline": "Point a republished article to its original URL",
         "image": "https://dieghernan.github.io/chulapa/assets/img/site/banner-docs.png",
-        "datePublished": "2026-11-28T01:19:18+01:00",
+        "datePublished": "2026-11-28T22:17:33+01:00",
         "author": {"@id": "https://dieghernan.github.io/chulapa/#author"},
         "publisher": {
           "@type": "Person",
@@ -304,8 +304,7 @@
 <p>Use this guide when you publish a copy of an article and want its metadata to
 identify the original version. You need the original article’s complete public
 URL and an existing post or page to edit. Ordinary unique articles do not need
-a custom canonical URL.</p>
-<h2 id="identify-the-original-article">Identify the original article</h2>
+a custom canonical URL.</p><h2 id="identify-the-original-article">Identify the original article<a href="#identify-the-original-article" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Identify the original article</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Open the copied article’s <code class="language-plaintext highlighter-rouge">.md</code> file. Inside its existing front matter (between
 the <code class="language-plaintext highlighter-rouge">---</code> lines), add or update <code class="language-plaintext highlighter-rouge">canonical_url</code>, replacing the example with the
 actual original article address:</p>
@@ -317,8 +316,7 @@ For an original on your own site, a path beginning with <code class="language-pl
 it resolves using your site’s <code class="language-plaintext highlighter-rouge">url</code> and <code class="language-plaintext highlighter-rouge">baseurl</code>.</p>
 <p class="alert alert-info p-3 mx-2 mb-3"><strong>This is not a redirect.</strong> Visitors still open the copy at its existing address.
 The canonical URL identifies the original in generated metadata and feed links;
-it does not move or delete the copied page.</p>
-<h2 id="exclude-the-copy-from-a-generated-sitemap-when-applicable">Exclude the copy from a generated sitemap when applicable</h2>
+it does not move or delete the copied page.</p><h2 id="exclude-the-copy-from-a-generated-sitemap-when-applicable">Exclude the copy from a generated sitemap when applicable<a href="#exclude-the-copy-from-a-generated-sitemap-when-applicable" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Exclude the copy from a generated sitemap when applicable</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>If your publishing setup uses <code class="language-plaintext highlighter-rouge">jekyll-sitemap</code>, add this to the copied article’s
 existing front matter:</p>
 <div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="na">sitemap</span><span class="pi">:</span> <span class="kc">false</span>
@@ -328,8 +326,7 @@ existing front matter:</p>
 original article in its own site’s sitemap. If you maintain a sitemap another
 way, review that setup separately; this field is a <code class="language-plaintext highlighter-rouge">jekyll-sitemap</code> control.</p>
 <p>Do not use the same canonical override on every page of a paginated series.
-Those pages are distinct destinations and should retain their own canonical URLs.</p>
-<h2 id="publish-and-verify">Publish and verify</h2>
+Those pages are distinct destinations and should retain their own canonical URLs.</p><h2 id="publish-and-verify">Publish and verify<a href="#publish-and-verify" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Publish and verify</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Commit on the publishing branch, wait for <strong>Actions</strong> to succeed and open the
 copy at its existing website address. Confirm that it still displays its content.
 View its HTML source and check that <code class="language-plaintext highlighter-rouge">&lt;link rel="canonical"&gt;</code> and <code class="language-plaintext highlighter-rouge">og:url</code> identify

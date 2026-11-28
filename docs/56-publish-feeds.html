@@ -35,7 +35,7 @@
         "inLanguage": "en-US",
         "headline": "Publish posts in the built-in feeds",
         "image": "https://dieghernan.github.io/chulapa/assets/img/site/banner-docs.png",
-        "datePublished": "2026-11-28T01:19:18+01:00",
+        "datePublished": "2026-11-28T22:17:33+01:00",
         "author": {"@id": "https://dieghernan.github.io/chulapa/#author"},
         "publisher": {
           "@type": "Person",
@@ -309,8 +309,7 @@ browser preview with recent entries and links to all three feeds.</p>
 <p>All three formats use the same entries. Atom and RSS include reading times.
 RSS provides a short description and the full article through
 <code class="language-plaintext highlighter-rouge">content:encoded</code>. JSON Feed includes the full article as HTML and uses
-plain text for titles and summaries.</p>
-<h2 id="include-your-posts">Include your posts</h2>
+plain text for titles and summaries.</p><h2 id="include-your-posts">Include your posts<a href="#include-your-posts" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Include your posts</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>In <code class="language-plaintext highlighter-rouge">_config.yml</code>, find the existing <code class="language-plaintext highlighter-rouge">defaults</code> list. For an existing scope with
 <code class="language-plaintext highlighter-rouge">path: ""</code> and <code class="language-plaintext highlighter-rouge">type: posts</code>, add <code class="language-plaintext highlighter-rouge">include_on_feed: true</code> under its <code class="language-plaintext highlighter-rouge">values</code>,
 preserving the other values. If that scope is missing, append the following
@@ -333,8 +332,7 @@ the other collection settings. Then set <code class="language-plaintext highligh
 its publication date and ordering. Jekyll 4 can infer a date when none is set;
 do not rely on that behavior across Jekyll versions. An ordinary
 standalone page outside a collection is not selected just by adding these
-settings. See the <a href="./04-layouts#advanced-page-settings">field reference</a>.</p>
-<h2 id="preserve-author-names-and-profiles">Preserve author names and profiles</h2>
+settings. See the <a href="./04-layouts#advanced-page-settings">field reference</a>.</p><h2 id="preserve-author-names-and-profiles">Preserve author names and profiles<a href="#preserve-author-names-and-profiles" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Preserve author names and profiles</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>In v2.3.0, each feed entry uses its document’s <code class="language-plaintext highlighter-rouge">author</code> mapping
 when present, otherwise the site’s <code class="language-plaintext highlighter-rouge">author</code> settings in <code class="language-plaintext highlighter-rouge">_config.yml</code>.
 RSS preserves known names as <code class="language-plaintext highlighter-rouge">dc:creator</code>; it does not invent email addresses.
@@ -347,12 +345,10 @@ Atom displays <code class="language-plaintext highlighter-rouge">Guest author</c
 profile URL when available. For other entries, Atom displays <code class="language-plaintext highlighter-rouge">Unknown author</code>
 if the site has no author name.
 Site-relative profile URLs such as <code class="language-plaintext highlighter-rouge">/about/</code> use the site’s <code class="language-plaintext highlighter-rouge">url</code> and <code class="language-plaintext highlighter-rouge">baseurl</code>.
-Hiding the author card with <code class="language-plaintext highlighter-rouge">show_author: false</code> does not remove feed authors.</p>
-<h2 id="read-excerpts-and-full-articles-in-rss">Read excerpts and full articles in RSS</h2>
+Hiding the author card with <code class="language-plaintext highlighter-rouge">show_author: false</code> does not remove feed authors.</p><h2 id="read-excerpts-and-full-articles-in-rss">Read excerpts and full articles in RSS<a href="#read-excerpts-and-full-articles-in-rss" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Read excerpts and full articles in RSS</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>In v2.3.0, RSS includes the excerpt and full article when an
 excerpt is available. If the excerpt is empty, RSS includes the full article
-once.</p>
-<h2 id="publish-and-share-the-address">Publish and share the address</h2>
+once.</p><h2 id="publish-and-share-the-address">Publish and share the address<a href="#publish-and-share-the-address" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Publish and share the address</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Commit to the publishing branch, wait for <strong>Actions</strong> to succeed and open
 <code class="language-plaintext highlighter-rouge">/atom.xml</code> on your published site, including its repository path if it has one:
 for example, <code class="language-plaintext highlighter-rouge">https://example.github.io/my-blog/atom.xml</code>. Check <code class="language-plaintext highlighter-rouge">/rss.xml</code> too.

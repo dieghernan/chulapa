@@ -26,7 +26,7 @@
         "inLanguage": "en-US",
         "headline": "Custom hooks reference",
         "image": "https://dieghernan.github.io/chulapa/assets/img/site/banner-docs.png",
-        "datePublished": "2026-11-28T01:19:18+01:00",
+        "datePublished": "2026-11-28T22:17:33+01:00",
         "author": {"@id": "https://dieghernan.github.io/chulapa/#author"},
         "publisher": {
           "@type": "Person",
@@ -274,8 +274,7 @@
 			<ul class="nav flex-column" id="sidetoc"><li class="nav-item nav d-block"><a href="#scope-and-precedence" class="nav-link">Scope and precedence</a></li><li class="nav-item nav d-block"><a href="#integration-constraints" class="nav-link">Integration constraints</a></li></ul>
 		</nav>   
 	</div>
-			<div class="e-content">
-<p>Lookup for site-wide custom files. For an editing procedure, use
+			<div class="e-content"><p>Lookup for site-wide custom files. For an editing procedure, use
 <a href="./44-custom-head">Add custom HTML to the page head</a>.</p>
 <table>
 <thead>
@@ -307,8 +306,7 @@
      <td>Compiles to <code class="language-plaintext highlighter-rouge">assets/css/custom.css</code>, loaded by the theme head.</td>
    </tr>
  </tbody>
-</table>
-<h2 id="scope-and-precedence">Scope and precedence</h2>
+</table><h2 id="scope-and-precedence">Scope and precedence<a href="#scope-and-precedence" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Scope and precedence</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Matching local files override theme files with both <code class="language-plaintext highlighter-rouge">remote_theme</code> and the gem.
 The three HTML hooks require no YAML front matter. Existing snippets in an
 individual hook remain the site’s responsibility; replacing that file replaces
@@ -326,8 +324,7 @@ missing hook to an independent layout.</p>
 </code></pre></div></div>
 <p>The HTML hooks accept HTML, including provider scripts or stylesheet links;
 plain CSS belongs in the CSS file. Script execution still depends on the
-provider, browser policy and dependency order.</p>
-<h2 id="integration-constraints">Integration constraints</h2>
+provider, browser policy and dependency order.</p><h2 id="integration-constraints">Integration constraints<a href="#integration-constraints" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Integration constraints</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Google Analytics and GoatCounter have <a href="./02-config#google-analytics">built-in settings</a>;
 a duplicate custom embed can count twice. GoatCounter is absent from v2.1.0.
 Favicons need URLs matching the site’s deployed <code class="language-plaintext highlighter-rouge">baseurl</code>; see

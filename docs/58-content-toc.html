@@ -35,7 +35,7 @@
         "inLanguage": "en-US",
         "headline": "Add a table of contents inside an article",
         "image": "https://dieghernan.github.io/chulapa/assets/img/site/banner-docs.png",
-        "datePublished": "2026-11-28T01:19:18+01:00",
+        "datePublished": "2026-11-28T22:17:33+01:00",
         "author": {"@id": "https://dieghernan.github.io/chulapa/#author"},
         "publisher": {
           "@type": "Person",
@@ -305,8 +305,7 @@
 index of heading links where you place it in the article’s text.</p>
 <p class="alert alert-info p-3 mx-2 mb-3"><strong>The two TOCs have different settings.</strong> This task uses Markdown’s <code class="language-plaintext highlighter-rouge">{:toc}</code>
 marker; the layout’s automatic TOC uses <code class="language-plaintext highlighter-rouge">show_toc</code>, <code class="language-plaintext highlighter-rouge">h_min</code> and <code class="language-plaintext highlighter-rouge">h_max</code>. Both
-exclude headings marked <code class="language-plaintext highlighter-rouge">.no_toc</code>. See the <a href="./04-layouts#options">layout options</a>.</p>
-<h2 id="insert-the-marker">Insert the marker</h2>
+exclude headings marked <code class="language-plaintext highlighter-rouge">.no_toc</code>. See the <a href="./04-layouts#options">layout options</a>.</p><h2 id="insert-the-marker">Insert the marker<a href="#insert-the-marker" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Insert the marker</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Edit the article’s <code class="language-plaintext highlighter-rouge">.md</code> file. Keep its existing front matter (the settings
 between <code class="language-plaintext highlighter-rouge">---</code> lines). In the content below it, at the position where you want
 the index to appear, add these two lines with a blank line above and below:</p>
@@ -326,8 +325,7 @@ attribute immediately below that heading:</p>
 </code></pre></div></div>
 <p>The <code class="language-plaintext highlighter-rouge">.no_toc</code> class also excludes this heading from the theme’s automatic TOC
 when <code class="language-plaintext highlighter-rouge">show_toc</code> or <code class="language-plaintext highlighter-rouge">show_sidetoc</code> is enabled. It is not an exclusion for only
-one of the two indexes.</p>
-<h2 id="limit-the-heading-levels-when-needed">Limit the heading levels when needed</h2>
+one of the two indexes.</p><h2 id="limit-the-heading-levels-when-needed">Limit the heading levels when needed<a href="#limit-the-heading-levels-when-needed" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Limit the heading levels when needed</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>To list only levels 2 through 6, edit the existing <code class="language-plaintext highlighter-rouge">kramdown</code> mapping in
 <code class="language-plaintext highlighter-rouge">_config.yml</code>, preserving its parser and other settings. Add or update
 <code class="language-plaintext highlighter-rouge">toc_levels</code>; create the mapping only if it is missing:</p>
@@ -336,8 +334,7 @@ one of the two indexes.</p>
 </code></pre></div></div>
 <p>This setting affects kramdown content indexes across the site, not just this
 article. It does not change the theme’s automatic TOC. Skip this edit if your
-current heading range already suits your articles.</p>
-<h2 id="publish-and-check">Publish and check</h2>
+current heading range already suits your articles.</p><h2 id="publish-and-check">Publish and check<a href="#publish-and-check" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Publish and check</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Commit the article and any configuration edit on the publishing branch. Wait
 for <strong>Actions</strong> to succeed, then open the published article. For a local preview,
 restart Jekyll after changing <code class="language-plaintext highlighter-rouge">_config.yml</code>.</p>

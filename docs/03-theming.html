@@ -26,7 +26,7 @@
         "inLanguage": "en-US",
         "headline": "Theming Chulapa",
         "image": "https://dieghernan.github.io/chulapa/assets/img/site/banner-docs.png",
-        "datePublished": "2026-11-28T01:19:18+01:00",
+        "datePublished": "2026-11-28T22:17:33+01:00",
         "author": {"@id": "https://dieghernan.github.io/chulapa/#author"},
         "publisher": {
           "@type": "Person",
@@ -277,15 +277,13 @@
             <nav aria-label="table-of-contents">
 			<ul class="chulapa-toc-wrapper list-group mx-3 mx-lg-5" id="toc"><li class="list-group-item font-weight-bold chulapa-toc-reset"><a href="#skins">Skins</a><ul><li class="list-group-item font-weight-bold chulapa-toc-reset"><a href="#optional-lightdark-selector">Optional light/dark selector</a></li></ul></li><li class="list-group-item font-weight-bold chulapa-toc-reset"><a href="#load-google-fonts">Load Google Fonts</a></li><li class="list-group-item font-weight-bold chulapa-toc-reset"><a href="#code-highlighting">Code highlighting</a></li><li class="list-group-item font-weight-bold chulapa-toc-reset"><a href="#autothemer">Autothemer</a></li><li class="list-group-item font-weight-bold chulapa-toc-reset"><a href="#variables">Variables</a></li></ul>
 			</nav>
-			<div class="e-content">
-<p>This page lists appearance settings. For a task, use <a href="./22-choose-skin">Choose a skin</a>,
+			<div class="e-content"><p>This page lists appearance settings. For a task, use <a href="./22-choose-skin">Choose a skin</a>,
 <a href="./23-change-color">Change a color</a>, <a href="./24-change-fonts">Change fonts</a> or
 <a href="./25-code-highlighting">Change code highlighting</a>. For relationships between
 settings, read <a href="./26-appearance-precedence">How skins and overrides interact</a>.
 For custom Sass and the Codeply sandbox, use <a href="./28-custom-skin">Adapt a Sass skin</a>.</p>
 <p>Settings belong in <code class="language-plaintext highlighter-rouge">_config.yml</code> and compile into CSS during the build. Local
-preview needs a Jekyll restart after configuration changes.</p>
-<h2 id="skins">Skins</h2>
+preview needs a Jekyll restart after configuration changes.</p><h2 id="skins">Skins<a href="#skins" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Skins</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <table>
 <thead>
    <tr>
@@ -313,8 +311,7 @@ preview needs a Jekyll restart after configuration changes.</p>
  </tbody>
 </table>
 <p>The <a href="../skins">skin catalog</a> provides the named previews. Its current-site
-preview is not a skin named <code class="language-plaintext highlighter-rouge">current</code>. Procedure: <a href="./22-choose-skin">Choose a skin</a>.</p>
-<h3 id="optional-lightdark-selector">Optional light/dark selector</h3>
+preview is not a skin named <code class="language-plaintext highlighter-rouge">current</code>. Procedure: <a href="./22-choose-skin">Choose a skin</a>.</p><h3 id="optional-lightdark-selector">Optional light/dark selector<a href="#optional-lightdark-selector" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Optional light/dark selector</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h3>
 <p>In <strong>2.2.0</strong>, a separate <code class="language-plaintext highlighter-rouge">chulapa-skin-dark</code> mapping enables a
 Light/Dark/Auto dropdown in all navigation styles. It accepts the same <code class="language-plaintext highlighter-rouge">skin</code>,
 <code class="language-plaintext highlighter-rouge">highlight</code>, <code class="language-plaintext highlighter-rouge">vars</code> and <code class="language-plaintext highlighter-rouge">autothemer</code> fields. An omitted dark <code class="language-plaintext highlighter-rouge">highlight</code> inherits
@@ -323,8 +320,7 @@ settings have independent defaults. Without this mapping, or when all its fields
 are blank, switching is disabled.
 Light is the initial default and Auto follows the device preference. The browser
 remembers the visitor’s choice. Without JavaScript, the first skin remains
-available. See <a href="./22-choose-skin#let-visitors-switch-between-light-and-dark">setup and checks</a>.</p>
-<h2 id="load-google-fonts">Load Google Fonts</h2>
+available. See <a href="./22-choose-skin#let-visitors-switch-between-light-and-dark">setup and checks</a>.</p><h2 id="load-google-fonts">Load Google Fonts<a href="#load-google-fonts" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Load Google Fonts</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <table>
 <thead>
    <tr>
@@ -348,21 +344,18 @@ available. See <a href="./22-choose-skin#let-visitors-switch-between-light-and-d
  </tbody>
 </table>
 <p>Loading a stylesheet does not apply its families. Other font providers use the
-existing custom-head hook. Procedure: <a href="./24-change-fonts">Change fonts</a>.</p>
-<h2 id="code-highlighting">Code highlighting</h2>
+existing custom-head hook. Procedure: <a href="./24-change-fonts">Change fonts</a>.</p><h2 id="code-highlighting">Code highlighting<a href="#code-highlighting" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Code highlighting</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p><code class="language-plaintext highlighter-rouge">chulapa-skin.highlight</code> selects a highlighting stylesheet; its default is
 <code class="language-plaintext highlighter-rouge">default</code>. The setting selects appearance, while Rouge performs syntax
 highlighting. <a href="./syntax-highlighting">Style specimens</a> show the available styles.
-Procedure: <a href="./25-code-highlighting">Change code highlighting</a>.</p>
-<h2 id="autothemer">Autothemer</h2>
+Procedure: <a href="./25-code-highlighting">Change code highlighting</a>.</p><h2 id="autothemer">Autothemer<a href="#autothemer" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Autothemer</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p><code class="language-plaintext highlighter-rouge">chulapa-skin.autothemer</code> enables the palette-generation step after skin and
 <code class="language-plaintext highlighter-rouge">vars</code> when set to the YAML boolean <code class="language-plaintext highlighter-rouge">true</code>; omit it or use <code class="language-plaintext highlighter-rouge">false</code> to disable
 that step. It is independent of <code class="language-plaintext highlighter-rouge">skin: auto</code>. Its default primary color is
 Bootstrap 4’s <code class="language-plaintext highlighter-rouge">#007bff</code> when not already assigned.</p>
 <p>Existing skin and <code class="language-plaintext highlighter-rouge">vars</code> assignments remain in effect. Procedure:
 <a href="./27-autothemer">Enable Autothemer</a>. Rationale:
-<a href="./26-appearance-precedence">How skins and overrides interact</a>.</p>
-<h2 id="variables">Variables</h2>
+<a href="./26-appearance-precedence">How skins and overrides interact</a>.</p><h2 id="variables">Variables<a href="#variables" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Variables</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p><code class="language-plaintext highlighter-rouge">chulapa-skin.vars</code> is a mapping of supported Bootstrap/theme Sass variable names
 to Sass expressions. Names omit the leading <code class="language-plaintext highlighter-rouge">$</code> and trailing <code class="language-plaintext highlighter-rouge">;</code>. Hex colors,
 font lists and sizes are quoted strings; switches such as <code class="language-plaintext highlighter-rouge">enable-rounded</code> are

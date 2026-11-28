@@ -35,7 +35,7 @@
         "inLanguage": "en-US",
         "headline": "Add a photo gallery",
         "image": "https://dieghernan.github.io/chulapa/assets/img/site/banner-docs.png",
-        "datePublished": "2026-11-28T01:19:18+01:00",
+        "datePublished": "2026-11-28T22:17:33+01:00",
         "author": {"@id": "https://dieghernan.github.io/chulapa/#author"},
         "publisher": {
           "@type": "Person",
@@ -306,8 +306,7 @@ already display an image. To upload a single photograph first, see
 <a href="./17-add-image">Add an image</a>.</p>
 <p class="alert alert-info p-3 mx-2 mb-3"><strong>Version requirement:</strong> this filename-order recipe requires v2.2.0 or later.
 The v2.1.0 gem and pinned remote theme do not correctly apply <code class="language-plaintext highlighter-rouge">index_sort</code>
-field, so numbered filenames alone do not guarantee this order.</p>
-<h2 id="group-the-photographs">Group the photographs</h2>
+field, so numbered filenames alone do not guarantee this order.</p><h2 id="group-the-photographs">Group the photographs<a href="#group-the-photographs" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Group the photographs</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Upload your photographs into <code class="language-plaintext highlighter-rouge">assets/img/gallery/</code> in your repository. In
 <code class="language-plaintext highlighter-rouge">_config.yml</code>, append this entry to the existing <code class="language-plaintext highlighter-rouge">defaults</code> list; keep all other
 entries. If <code class="language-plaintext highlighter-rouge">defaults</code> already exists, append only the <code class="language-plaintext highlighter-rouge">- scope</code> entry below,
@@ -318,8 +317,7 @@ not a second <code class="language-plaintext highlighter-rouge">defaults:</code>
     <span class="na">values</span><span class="pi">:</span>
       <span class="na">image_col</span><span class="pi">:</span> <span class="s">gallery</span>
 </code></pre></div></div>
-<p>Use filenames such as <code class="language-plaintext highlighter-rouge">01-coast.jpg</code> and <code class="language-plaintext highlighter-rouge">02-harbour.jpg</code> to choose an order.</p>
-<h2 id="insert-the-gallery">Insert the gallery</h2>
+<p>Use filenames such as <code class="language-plaintext highlighter-rouge">01-coast.jpg</code> and <code class="language-plaintext highlighter-rouge">02-harbour.jpg</code> to choose an order.</p><h2 id="insert-the-gallery">Insert the gallery<a href="#insert-the-gallery" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Insert the gallery</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>In the Markdown body of your post or page, add:</p>
 <div class="language-liquid highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="cp">{%</span><span class="w"> </span><span class="nt">include_cached</span><span class="w"> </span>snippets/masonry.html<span class="w"> </span><span class="na">internal</span><span class="o">=</span><span class="s2">"gallery"</span><span class="w"> </span><span class="na">index_sort</span><span class="o">=</span><span class="s2">"basename"</span><span class="w"> </span><span class="na">index_sort_asc</span><span class="o">=</span><span class="kc">true</span><span class="w"> </span><span class="cp">%}</span>
 </code></pre></div></div>
@@ -327,8 +325,7 @@ not a second <code class="language-plaintext highlighter-rouge">defaults:</code>
 call, not in the settings block at the top of the page.</p>
 <p>Gallery snippets generate generic image descriptions. For photographs that need
 individual descriptions, use <a href="./17-add-image">image markup with descriptive alternative text</a>
-and accompanying captions instead.</p>
-<h2 id="publish-and-check">Publish and check</h2>
+and accompanying captions instead.</p><h2 id="publish-and-check">Publish and check<a href="#publish-and-check" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Publish and check</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Use <a href="./42-unpublished-changes">the publishing checklist</a> to open
 the updated site.</p>
 <p>Check that every photograph appears in filename order and that the gallery fits

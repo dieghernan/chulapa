@@ -26,7 +26,7 @@
         "inLanguage": "en-US",
         "headline": "Global settings",
         "image": "https://dieghernan.github.io/chulapa/assets/img/site/banner-docs.png",
-        "datePublished": "2026-11-28T01:19:18+01:00",
+        "datePublished": "2026-11-28T22:17:33+01:00",
         "author": {"@id": "https://dieghernan.github.io/chulapa/#author"},
         "publisher": {
           "@type": "Person",
@@ -277,20 +277,17 @@
             <nav aria-label="table-of-contents">
 			<ul class="chulapa-toc-wrapper list-group mx-3 mx-lg-5" id="toc"><li class="list-group-item font-weight-bold chulapa-toc-reset"><a href="#start-with-your-site-details">Start with your site details</a></li><li class="list-group-item font-weight-bold chulapa-toc-reset"><a href="#a-site-settingsseo">A. Site settings/SEO</a><ul><li class="list-group-item font-weight-bold chulapa-toc-reset"><a href="#site-author">Site author</a></li></ul></li><li class="list-group-item font-weight-bold chulapa-toc-reset"><a href="#b-navigation">B. Navigation</a><ul><li class="list-group-item font-weight-bold chulapa-toc-reset"><a href="#navbar">Navbar</a></li><li class="list-group-item font-weight-bold chulapa-toc-reset"><a href="#footer">Footer</a></li></ul></li><li class="list-group-item font-weight-bold chulapa-toc-reset"><a href="#optional-features-and-metadata">Optional features and metadata</a><ul><li class="list-group-item font-weight-bold chulapa-toc-reset"><a href="#seo">SEO</a><ul><li class="list-group-item font-weight-bold chulapa-toc-reset"><a href="#publisher">Publisher</a></li></ul></li><li class="list-group-item font-weight-bold chulapa-toc-reset"><a href="#font-awesome">Font Awesome</a></li><li class="list-group-item font-weight-bold chulapa-toc-reset"><a href="#google-analytics">Google Analytics</a></li><li class="list-group-item font-weight-bold chulapa-toc-reset"><a href="#goatcounter-analytics">GoatCounter analytics</a><ul><li class="list-group-item font-weight-bold chulapa-toc-reset"><a href="#custom-hosting-and-troubleshooting">Custom hosting and troubleshooting</a></li></ul></li><li class="list-group-item font-weight-bold chulapa-toc-reset"><a href="#search-engines">Search engines</a></li><li class="list-group-item font-weight-bold chulapa-toc-reset"><a href="#comments">Comments</a></li></ul></li><li class="list-group-item font-weight-bold chulapa-toc-reset"><a href="#d-jekyll-defaults-and-collections">D. Jekyll defaults and collections</a></li><li class="list-group-item font-weight-bold chulapa-toc-reset"><a href="#xx-other-settings">XX. Other settings</a></li></ul>
 			</nav>
-			<div class="e-content">
-<p>For editing procedures, use <a href="./14-site-details">Change your site’s name and author</a>,
+			<div class="e-content"><p>For editing procedures, use <a href="./14-site-details">Change your site’s name and author</a>,
 <a href="./10-edit-menu">Add or change a menu link</a> or <a href="./11-edit-footer">Edit footer links</a>.
 The sections below describe site-wide options, defaults and integration settings.</p>
 <p>Switching themes? Follow the <a href="./07-migration">migration guide</a>. For a new site,
 start with <a href="./00-start">the browser tutorial</a>.</p>
 <p>Appearance fields (<code class="language-plaintext highlighter-rouge">googlefonts</code> and <code class="language-plaintext highlighter-rouge">chulapa-skin</code>) have a separate
-<a href="./03-theming">theming reference</a>.</p>
-<h2 id="start-with-your-site-details">Start with your site details</h2>
+<a href="./03-theming">theming reference</a>.</p><h2 id="start-with-your-site-details">Start with your site details<a href="#start-with-your-site-details" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Start with your site details</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Site identity uses <code class="language-plaintext highlighter-rouge">title</code>, <code class="language-plaintext highlighter-rouge">description</code>, <code class="language-plaintext highlighter-rouge">locale</code>, <code class="language-plaintext highlighter-rouge">repository</code>, <code class="language-plaintext highlighter-rouge">url</code>, <code class="language-plaintext highlighter-rouge">baseurl</code>
 and the <code class="language-plaintext highlighter-rouge">author</code> mapping. The <a href="./14-site-details">site-details how-to</a> covers editing;
 the tables below list the fields and defaults. <code class="language-plaintext highlighter-rouge">url</code> is the domain without the
-repository path; <code class="language-plaintext highlighter-rouge">baseurl</code> is that path, or <code class="language-plaintext highlighter-rouge">""</code> for a domain-root site.</p>
-<h2 id="a-site-settingsseo">A. Site settings/SEO</h2>
+repository path; <code class="language-plaintext highlighter-rouge">baseurl</code> is that path, or <code class="language-plaintext highlighter-rouge">""</code> for a domain-root site.</p><h2 id="a-site-settingsseo">A. Site settings/SEO<a href="#a-site-settingsseo" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to A. Site settings/SEO</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>These are the main site details. Advanced search and sharing settings appear
 under <a href="#optional-features-and-metadata">Optional features and metadata</a>.</p>
 <table>
@@ -358,8 +355,7 @@ under <a href="#optional-features-and-metadata">Optional features and metadata</
 fallbacks and <code class="language-plaintext highlighter-rouge">seo_title</code> overrides, see <a href="./04-layouts#seo-metadata">SEO metadata</a>
 and <a href="./04-layouts#social-locales-and-articles">Social locales and articles</a>.
 For custom builds, set <code class="language-plaintext highlighter-rouge">url</code>, <code class="language-plaintext highlighter-rouge">baseurl</code> and <code class="language-plaintext highlighter-rouge">repository</code> explicitly so page,
-image and feed addresses resolve correctly.</p>
-<h3 id="site-author">Site author</h3>
+image and feed addresses resolve correctly.</p><h3 id="site-author">Site author<a href="#site-author" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Site author</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h3>
 <p><code class="language-plaintext highlighter-rouge">author</code> supplies the site-level name, profile and social links.
 The <a href="./14-site-details">site-details how-to</a> covers changing the name.</p>
 <ul>
@@ -394,9 +390,7 @@ descriptive label. For email links, supply the plain email address.</li>
     <span class="pi">-</span> <span class="na">url</span><span class="pi">:</span> <span class="s">hello@example.org</span>
       <span class="na">icon</span><span class="pi">:</span> <span class="s">far fa-envelope</span>
       <span class="na">label</span><span class="pi">:</span> <span class="s2">"</span><span class="s">My</span><span class="nv"> </span><span class="s">personal</span><span class="nv"> </span><span class="s">email"</span>
-</code></pre></div></div>
-<h2 id="b-navigation">B. Navigation</h2>
-<h3 id="navbar">Navbar</h3>
+</code></pre></div></div><h2 id="b-navigation">B. Navigation<a href="#b-navigation" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to B. Navigation</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2><h3 id="navbar">Navbar<a href="#navbar" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Navbar</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h3>
 <p>Follow <a href="./10-edit-menu">Add or change a menu link</a> for a complete example,
 including dropdowns. Try the <a href="https://dieghernan.github.io/chulapa/demo/classic-navbar">classic navbar demo</a>.</p>
 <ul>
@@ -422,17 +416,14 @@ follows the same breakpoint as the links. <strong>md</strong>.</li>
  </li>
  <li><code class="language-plaintext highlighter-rouge">navbar.nav</code>: Menu entries use <code class="language-plaintext highlighter-rouge">title</code> and <code class="language-plaintext highlighter-rouge">url</code>. Use <code class="language-plaintext highlighter-rouge">child</code> for one level
 of dropdown links.</li>
-</ul>
-<h3 id="footer">Footer</h3>
+</ul><h3 id="footer">Footer<a href="#footer" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Footer</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h3>
 <p>Follow <a href="./11-edit-footer">Edit footer links</a> for a complete example.
 Each <code class="language-plaintext highlighter-rouge">footer.links</code> entry uses <code class="language-plaintext highlighter-rouge">label</code>, a Font Awesome <code class="language-plaintext highlighter-rouge">icon</code> and a <code class="language-plaintext highlighter-rouge">url</code>
 or plain email address. Set <code class="language-plaintext highlighter-rouge">footer.copyright</code> to supply text or HTML.
-By default, the footer shows the build year and site author name or GitHub owner.</p>
-<h2 id="optional-features-and-metadata">Optional features and metadata</h2>
+By default, the footer shows the build year and site author name or GitHub owner.</p><h2 id="optional-features-and-metadata">Optional features and metadata<a href="#optional-features-and-metadata" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Optional features and metadata</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>SEO (search engine optimization) and social metadata describe your pages to
 search engines and sharing services; they do not change your article text.
-The sections below list optional integration settings and their constraints.</p>
-<h3 id="seo">SEO</h3>
+The sections below list optional integration settings and their constraints.</p><h3 id="seo">SEO<a href="#seo" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to SEO</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h3>
 <p>The theme generates canonical URLs and structured data automatically.
 In v2.3.0, built-in article indexes also describe their lists
 and report the number of listed items. Custom lists need their own markup.
@@ -455,8 +446,7 @@ creator.</li>
 <p><strong>Check your sharing metadata</strong>: <span class="chulapa">Chulapa</span> generates Open Graph and Twitter/X card
 tags automatically. For setup and published checks, use
 <a href="./64-post-sharing">Set a post’s sharing text and images</a>. Metadata does not
-guarantee a particular preview or search result.</p>
-<h4 id="publisher">Publisher</h4>
+guarantee a particular preview or search result.</p><h4 id="publisher">Publisher<a href="#publisher" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Publisher</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h4>
 <p><code class="language-plaintext highlighter-rouge">publisher</code> identifies the site publisher in JSON-LD structured data,
 independently of article authors. Supported since v2.1.0. For a personal-blog
 editing procedure, use <a href="./60-person-publisher">Identify a personal site’s publisher</a>.</p>
@@ -504,8 +494,7 @@ editing procedure, use <a href="./60-person-publisher">Identify a personal site�
 </table>
 <p>Use a path such as <code class="language-plaintext highlighter-rouge">/assets/img/logo.png</code> for an uploaded image, or a complete
 URL for an external one. No extra plugin is needed. These settings help describe
-your site; they do not guarantee a special appearance in search results.</p>
-<h3 id="font-awesome">Font Awesome</h3>
+your site; they do not guarantee a special appearance in search results.</p><h3 id="font-awesome">Font Awesome<a href="#font-awesome" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Font Awesome</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h3>
 <p>Starting in v2.3.0, the theme loads Font Awesome Free 7
 by default. Earlier v2.2 releases default to version 6. Choose an icon from the
 <a href="https://fontawesome.com/icons">catalog</a> for your menu or footer settings.
@@ -517,8 +506,7 @@ compatibility stylesheet for older icon names.</p>
 <p>To use your own kit, set <code class="language-plaintext highlighter-rouge">fa_kit_code</code> in <code class="language-plaintext highlighter-rouge">_config.yml</code> and choose the version
 and compatibility in your kit settings. In v2.3.0, a kit replaces both hosted
 stylesheets. The legacy <code class="language-plaintext highlighter-rouge">fa5_kit_code</code> setting takes precedence if both kit
-codes are set.</p>
-<h3 id="google-analytics">Google Analytics</h3>
+codes are set.</p><h3 id="google-analytics">Google Analytics<a href="#google-analytics" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Google Analytics</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h3>
 <p>Setup: <a href="./19-google-analytics">Enable Google Analytics 4</a>.</p>
 <table>
 <thead>
@@ -539,8 +527,7 @@ codes are set.</p>
  </tbody>
 </table>
 <p>Google Analytics and GoatCounter are independent. Setting either does not disable
-the other. Custom copies of a tracker are not removed automatically.</p>
-<h3 id="goatcounter-analytics">GoatCounter analytics</h3>
+the other. Custom copies of a tracker are not removed automatically.</p><h3 id="goatcounter-analytics">GoatCounter analytics<a href="#goatcounter-analytics" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to GoatCounter analytics</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h3>
 <p><strong>Available in v2.2.0; not in the v2.1.0 release.</strong></p>
 <p>Setup: <a href="./18-goatcounter">Enable GoatCounter analytics</a>.</p>
 <table>
@@ -561,14 +548,12 @@ the other. Custom copies of a tracker are not removed automatically.</p>
 <code class="language-plaintext highlighter-rouge">JEKYLL_ENV=production</code>. No API key or extra Jekyll plugin is required.
 The counting address is external; the site’s <code class="language-plaintext highlighter-rouge">baseurl</code> is not added to it.
 This counts page views without cookies, a visible counter or custom-event configuration.
-It does not disable the Google snippets.</p>
-<h4 id="custom-hosting-and-troubleshooting">Custom hosting and troubleshooting</h4>
+It does not disable the Google snippets.</p><h4 id="custom-hosting-and-troubleshooting">Custom hosting and troubleshooting<a href="#custom-hosting-and-troubleshooting" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Custom hosting and troubleshooting</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h4>
 <p>See <a href="./18-goatcounter#publish-and-check">production builds and verification</a>
 and <a href="./18-goatcounter#if-no-visit-appears">missing visits</a> for environment,
 Content Security Policy and browser-blocker checks. The
 <a href="https://www.goatcounter.com/help/">GoatCounter documentation</a> covers the
-service’s own behavior.</p>
-<h3 id="search-engines">Search engines</h3>
+service’s own behavior.</p><h3 id="search-engines">Search engines<a href="#search-engines" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Search engines</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h3>
 <p>Create a page with <code class="language-plaintext highlighter-rouge">layout: search</code> and a <code class="language-plaintext highlighter-rouge">permalink</code> matching
 <code class="language-plaintext highlighter-rouge">search.landing_page</code> (default <code class="language-plaintext highlighter-rouge">/search</code>). Starting in the development version
 (v2.3.1), the classic and desktop <code class="language-plaintext highlighter-rouge">dual</code> navbars show the Search link when a
@@ -642,8 +627,7 @@ Setup and workflow steps: <a href="./37-algolia-search">Connect Algolia search</
 precedence over the shared <code class="language-plaintext highlighter-rouge">maxwords</code> setting when present. Without those
 provider-specific keys, the shared setting applies.</p>
 <p>With the local search providers, visitors can search while typing or press
-Enter. Clearing the field clears the results.</p>
-<h3 id="comments">Comments</h3>
+Enter. Clearing the field clears the results.</p><h3 id="comments">Comments<a href="#comments" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Comments</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h3>
 <p>Set <code class="language-plaintext highlighter-rouge">show_comments: true</code> on a page or in front matter defaults for a layout
 that displays comments. Follow the guide for your provider:
 <a href="./13-giscus-comments">giscus</a> uses GitHub Discussions, <a href="./38-disqus-comments">Disqus</a>
@@ -685,8 +669,7 @@ include <code class="language-plaintext highlighter-rouge">baseurl</code>. The v
 the local correction in the setup guide. Local <code class="language-plaintext highlighter-rouge">_includes/welcomments/</code> files override
 the theme templates. Provider-generated templates can replace the customized
 ones supplied by <span class="chulapa">Chulapa</span>. The
-<a href="./40-welcomments-comments">setup guide</a> covers reviewing those integration files.</p>
-<h2 id="d-jekyll-defaults-and-collections">D. Jekyll defaults and collections</h2>
+<a href="./40-welcomments-comments">setup guide</a> covers reviewing those integration files.</p><h2 id="d-jekyll-defaults-and-collections">D. Jekyll defaults and collections<a href="#d-jekyll-defaults-and-collections" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to D. Jekyll defaults and collections</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Use the optional <a href="./04-layouts#series-navigation">series map</a> to group published
 pages and posts into ordered reading lists. It is available from v2.3.0.</p>
 <p><strong>Advanced configuration.</strong> A collection groups content such as portfolio
@@ -704,8 +687,7 @@ the <a href="https://github.com/dieghernan/chulapa/blob/main/docs/blog/index.htm
 The template clamps the value to at least 2 and at most the total number of
 pages. First/last and previous/next controls are separate. <strong>3</strong>.</li>
 </ul>
-<p>See a sample defaults configuration <a href="https://dieghernan.github.io/chulapa/docs/04-layouts#a-note-on-defaults">here</a>.</p>
-<h2 id="xx-other-settings">XX. Other settings</h2>
+<p>See a sample defaults configuration <a href="https://dieghernan.github.io/chulapa/docs/04-layouts#a-note-on-defaults">here</a>.</p><h2 id="xx-other-settings">XX. Other settings<a href="#xx-other-settings" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to XX. Other settings</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Keep the starter settings unless you need to change how Jekyll builds your
 site. The <code class="language-plaintext highlighter-rouge">jekyll-include-cache</code> plugin is required. The sample’s demo
 collections and pagination are specific to this documentation site.</p>

@@ -35,7 +35,7 @@
         "inLanguage": "en-US",
         "headline": "Keep an auxiliary page out of search results",
         "image": "https://dieghernan.github.io/chulapa/assets/img/site/banner-docs.png",
-        "datePublished": "2026-11-28T01:19:18+01:00",
+        "datePublished": "2026-11-28T22:17:33+01:00",
         "author": {"@id": "https://dieghernan.github.io/chulapa/#author"},
         "publisher": {
           "@type": "Person",
@@ -305,8 +305,7 @@
 that should remain directly accessible without appearing in indexes. These
 settings are independent; choose the ones that match your publishing setup.</p>
 <p class="alert alert-warning p-3 mx-2 mb-3"><strong>Excluding a page is not access control.</strong> Its public URL still works. These
-settings do not make private information safe to publish.</p>
-<h2 id="edit-the-existing-page">Edit the existing page</h2>
+settings do not make private information safe to publish.</p><h2 id="edit-the-existing-page">Edit the existing page<a href="#edit-the-existing-page" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Edit the existing page</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Inside the page’s current front matter, add or update these fields while keeping
 its title, layout and permalink:</p>
 <div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="na">robots</span><span class="pi">:</span> <span class="s2">"</span><span class="s">noindex,</span><span class="nv"> </span><span class="s">follow"</span>
@@ -323,8 +322,7 @@ excludes it from the built-in Lunr, Fuse.js and Simple-Jekyll-Search indexes.</p
 for the source file and upload the updated index using the
 <a href="./37-algolia-search">Algolia guide</a>. The local-search flag is not an Algolia
 exclusion. Google Custom Search uses external indexing rather than these local
-index files. Other sitemap/index tools need their own configuration.</p>
-<h2 id="publish-and-verify">Publish and verify</h2>
+index files. Other sitemap/index tools need their own configuration.</p><h2 id="publish-and-verify">Publish and verify<a href="#publish-and-verify" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Publish and verify</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Commit on the publishing branch, wait for <strong>Actions</strong> to succeed and open the
 page directly. Check its content still loads and its HTML source contains the
 <code class="language-plaintext highlighter-rouge">noindex, follow</code> robots value. With <code class="language-plaintext highlighter-rouge">jekyll-sitemap</code>, check the page’s actual URL
@@ -339,8 +337,7 @@ is a real configuration example, not evidence of immediate removal by a crawler.
 configuration defaults, the actual search provider and the latest publishing
 run. Use the <a href="./04-layouts#search-crawler-directives">field constraints</a> and
 <a href="./42-unpublished-changes">publishing checks</a>. Do not assume tags, archives,
-error pages or pagination are automatically excluded by their layout or path.</p>
-<h2 id="text-sitemap-development">Text sitemap (development)</h2>
+error pages or pagination are automatically excluded by their layout or path.</p><h2 id="text-sitemap-development">Text sitemap (development)<a href="#text-sitemap-development" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Text sitemap (development)</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p><span class="chulapa">Chulapa</span> v2.3.0 adds
 <code class="language-plaintext highlighter-rouge">/sitemap.txt</code>, a plain-text list with one absolute URL per line. This feature
 is not included in v2.2.0. The theme supplies <code class="language-plaintext highlighter-rouge">assets/sitemap.txt</code>; its permalink

@@ -35,7 +35,7 @@
         "inLanguage": "en-US",
         "headline": "Keep a jekyll-feed subscription address",
         "image": "https://dieghernan.github.io/chulapa/assets/img/site/banner-docs.png",
-        "datePublished": "2026-11-28T01:19:18+01:00",
+        "datePublished": "2026-11-28T22:17:33+01:00",
         "author": {"@id": "https://dieghernan.github.io/chulapa/#author"},
         "publisher": {
           "@type": "Person",
@@ -303,8 +303,7 @@
 </div>
 <p>Use this guide when your existing site uses <code class="language-plaintext highlighter-rouge">jekyll-feed</code>, especially if readers
 already subscribe to <code class="language-plaintext highlighter-rouge">/feed.xml</code>. If you only need a new subscription feed, use
-<a href="./56-publish-feeds">the built-in feeds</a> without another plugin.</p>
-<h2 id="check-the-plugin-and-its-address">Check the plugin and its address</h2>
+<a href="./56-publish-feeds">the built-in feeds</a> without another plugin.</p><h2 id="check-the-plugin-and-its-address">Check the plugin and its address<a href="#check-the-plugin-and-its-address" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Check the plugin and its address</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Keep your existing <code class="language-plaintext highlighter-rouge">jekyll-feed</code> dependency and plugin entry. If it is not yet
 installed but you need it, follow its <a href="https://github.com/jekyll/jekyll-feed#installation">installation guide</a>
 for your publishing setup. Preserve the other Gemfile dependencies and
@@ -320,8 +319,7 @@ use that path as a quick replacement or assume the last generated file is stable
 collision before publishing. This guide covers coexistence at separate URLs;
 it does not provide a switch to disable the theme’s feeds. Review existing
 local overrides and the plugin’s configuration rather than inventing a YAML
-flag or simply deleting a URL readers use.</p>
-<h2 id="publish-and-verify">Publish and verify</h2>
+flag or simply deleting a URL readers use.</p><h2 id="publish-and-verify">Publish and verify<a href="#publish-and-verify" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Publish and verify</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Commit to the publishing branch and wait for <strong>Actions</strong> to succeed. Open the
 existing subscription URL on the published site, including <code class="language-plaintext highlighter-rouge">baseurl</code> for a
 project site. Add it to a feed reader, check a recent entry and follow its link.

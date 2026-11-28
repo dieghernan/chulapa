@@ -26,7 +26,7 @@
         "inLanguage": "en-US",
         "headline": "Migrating from another Jekyll theme",
         "image": "https://dieghernan.github.io/chulapa/assets/img/site/banner-docs.png",
-        "datePublished": "2026-11-28T01:19:18+01:00",
+        "datePublished": "2026-11-28T22:17:33+01:00",
         "author": {"@id": "https://dieghernan.github.io/chulapa/#author"},
         "publisher": {
           "@type": "Person",
@@ -277,14 +277,12 @@
             <nav aria-label="table-of-contents">
 			<ul class="chulapa-toc-wrapper list-group mx-3 mx-lg-5" id="toc"><li class="list-group-item font-weight-bold chulapa-toc-reset"><a href="#1-prepare-your-site">1. Prepare your site</a></li><li class="list-group-item font-weight-bold chulapa-toc-reset"><a href="#2-switch-to-a-pinned-remote-theme">2. Switch to a pinned remote theme</a></li><li class="list-group-item font-weight-bold chulapa-toc-reset"><a href="#3-adapt-layouts-and-front-matter">3. Adapt layouts and front matter</a><ul><li class="list-group-item font-weight-bold chulapa-toc-reset"><a href="#layouts-and-page-front-matter">Layouts and page front matter</a></li></ul></li><li class="list-group-item font-weight-bold chulapa-toc-reset"><a href="#4-reconnect-navigation-and-integrations">4. Reconnect navigation and integrations</a><ul><li class="list-group-item font-weight-bold chulapa-toc-reset"><a href="#site-configuration-and-integrations">Site configuration and integrations</a></li><li class="list-group-item font-weight-bold chulapa-toc-reset"><a href="#local-overrides-and-release-boundary">Local overrides and release boundary</a></li></ul></li><li class="list-group-item font-weight-bold chulapa-toc-reset"><a href="#5-preview-then-publish">5. Preview, then publish</a></li><li class="list-group-item font-weight-bold chulapa-toc-reset"><a href="#upgrade-to-v230">Upgrade to v2.3.0</a></li><li class="list-group-item font-weight-bold chulapa-toc-reset"><a href="#common-migration-problems">Common migration problems</a></li><li class="list-group-item font-weight-bold chulapa-toc-reset"><a href="#migration-checklist">Migration checklist</a></li></ul>
 			</nav>
-			<div class="e-content">
-<p>Keep your posts, pages and images. This guide assumes your site already builds
+			<div class="e-content"><p>Keep your posts, pages and images. This guide assumes your site already builds
 with Jekyll and has a <code class="language-plaintext highlighter-rouge">_config.yml</code> and <code class="language-plaintext highlighter-rouge">Gemfile</code>.</p>
 <p class="alert alert-warning p-3 mx-2 mb-3"><strong>Before switching themes:</strong> save a backup or create a migration branch. Theme-specific
 settings and layouts are not converted automatically; check the preview before publishing.</p>
 <p>Follow steps 1–5, then use the <a href="#migration-checklist">migration checklist</a>.
-For field-by-field lookup, use the <a href="#layouts-and-page-front-matter">migration mappings</a> below.</p>
-<h2 id="1-prepare-your-site">1. Prepare your site</h2>
+For field-by-field lookup, use the <a href="#layouts-and-page-front-matter">migration mappings</a> below.</p><h2 id="1-prepare-your-site">1. Prepare your site<a href="#1-prepare-your-site" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to 1. Prepare your site</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Create a migration branch or backup. Record your home page, a post, a page,
 search and feed URLs so you can check them after switching themes.
 Keep your existing <code class="language-plaintext highlighter-rouge">url</code>, <code class="language-plaintext highlighter-rouge">baseurl</code>, <code class="language-plaintext highlighter-rouge">permalink</code> and custom domain settings
@@ -296,8 +294,7 @@ theme copies outside the site source, preserving your own content and customizat
 <p>Keep useful custom layouts and includes, then adapt their parent layouts, include
 paths and CSS to the new theme. For site-wide additions, prefer the supported
 <a href="./45-custom-hooks">custom hooks reference</a>
-over copying a complete theme layout.</p>
-<h2 id="2-switch-to-a-pinned-remote-theme">2. Switch to a pinned remote theme</h2>
+over copying a complete theme layout.</p><h2 id="2-switch-to-a-pinned-remote-theme">2. Switch to a pinned remote theme<a href="#2-switch-to-a-pinned-remote-theme" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to 2. Switch to a pinned remote theme</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>In <code class="language-plaintext highlighter-rouge">_config.yml</code>, remove the old <code class="language-plaintext highlighter-rouge">theme</code> and replace any existing <code class="language-plaintext highlighter-rouge">remote_theme</code>:</p>
 <div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="na">remote_theme</span><span class="pi">:</span> <span class="s">dieghernan/chulapa@v2.3.0</span>
 </code></pre></div></div>
@@ -316,12 +313,10 @@ needed by your content or publishing workflow. The
 provides a dependency reference; merge it with your file rather than replacing it.
 Run <code class="language-plaintext highlighter-rouge">bundle install</code>.</p>
 <p class="alert alert-info p-3 mx-2 mb-3">Use the published version above for the features described here. An unpinned
-theme follows <code class="language-plaintext highlighter-rouge">main</code>. Mermaid, PhotoSwipe and GoatCounter require v2.2.0 or later.</p>
-<h2 id="3-adapt-layouts-and-front-matter">3. Adapt layouts and front matter</h2>
+theme follows <code class="language-plaintext highlighter-rouge">main</code>. Mermaid, PhotoSwipe and GoatCounter require v2.2.0 or later.</p><h2 id="3-adapt-layouts-and-front-matter">3. Adapt layouts and front matter<a href="#3-adapt-layouts-and-front-matter" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to 3. Adapt layouts and front matter</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Review <code class="language-plaintext highlighter-rouge">_config.yml</code> defaults as well as the settings between <code class="language-plaintext highlighter-rouge">---</code> lines in
 posts and pages. Explicit page values override defaults: an old <code class="language-plaintext highlighter-rouge">layout: post</code>
-will still need changing even if you set a new post default.</p>
-<h3 id="layouts-and-page-front-matter">Layouts and page front matter</h3>
+will still need changing even if you set a new post default.</p><h3 id="layouts-and-page-front-matter">Layouts and page front matter<a href="#layouts-and-page-front-matter" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Layouts and page front matter</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h3>
 <table>
 <thead>
    <tr>
@@ -370,12 +365,10 @@ will still need changing even if you set a new post default.</p>
 </table>
 <p>Keep <code class="language-plaintext highlighter-rouge">title</code>, <code class="language-plaintext highlighter-rouge">date</code>, <code class="language-plaintext highlighter-rouge">categories</code>, <code class="language-plaintext highlighter-rouge">tags</code> and existing public permalinks.
 Replace obsolete includes and classes using the
-<a href="./04-layouts#a-layouts">layout and snippet reference</a> and <a href="../demo">demos</a>.</p>
-<h2 id="4-reconnect-navigation-and-integrations">4. Reconnect navigation and integrations</h2>
+<a href="./04-layouts#a-layouts">layout and snippet reference</a> and <a href="../demo">demos</a>.</p><h2 id="4-reconnect-navigation-and-integrations">4. Reconnect navigation and integrations<a href="#4-reconnect-navigation-and-integrations" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to 4. Reconnect navigation and integrations</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Translate old settings in <code class="language-plaintext highlighter-rouge">_config.yml</code>, preserving unrelated settings,
 existing addresses and provider identifiers. In the preview, follow the
-edited menu and footer links, test search and open an old comment thread.</p>
-<h3 id="site-configuration-and-integrations">Site configuration and integrations</h3>
+edited menu and footer links, test search and open an old comment thread.</p><h3 id="site-configuration-and-integrations">Site configuration and integrations<a href="#site-configuration-and-integrations" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Site configuration and integrations</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h3>
 <table>
 <thead>
    <tr>
@@ -434,13 +427,11 @@ edited menu and footer links, test search and open an old comment thread.</p>
 </table>
 <p>For setup steps, see <a href="./12-fusejs-search">local search</a>,
 <a href="./02-config#comments">comment providers</a> and
-<a href="./57-jekyll-feed">preserving a feed URL</a>.</p>
-<h3 id="local-overrides-and-release-boundary">Local overrides and release boundary</h3>
+<a href="./57-jekyll-feed">preserving a feed URL</a>.</p><h3 id="local-overrides-and-release-boundary">Local overrides and release boundary<a href="#local-overrides-and-release-boundary" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Local overrides and release boundary</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h3>
 <p>Local layouts, includes and assets can override either installation method.
 Keep useful overrides and adapt them using <a href="./45-custom-hooks">Custom hooks</a>.
 A version pin limits available features. Mermaid, PhotoSwipe and GoatCounter
-require v2.2.0 or later.</p>
-<h2 id="5-preview-then-publish">5. Preview, then publish</h2>
+require v2.2.0 or later.</p><h2 id="5-preview-then-publish">5. Preview, then publish<a href="#5-preview-then-publish" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to 5. Preview, then publish</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Run <code class="language-plaintext highlighter-rouge">bundle exec jekyll serve</code>. Restart it after changing <code class="language-plaintext highlighter-rouge">_config.yml</code>.
 Check representative pages against the URLs you recorded, including images
 and links when your site uses a <code class="language-plaintext highlighter-rouge">baseurl</code>. Review titles, descriptions and
@@ -456,8 +447,7 @@ as a starting point. Adapt its branch and build settings to your repository.</li
 is ready, then check the publishing run in <strong>Actions</strong>.</li>
  <li>Open the address in <strong>Settings &gt; Pages</strong> and repeat the checklist’s live checks.
 Analytics may load only in production; verify it there.</li>
-</ol>
-<h2 id="upgrade-to-v230">Upgrade to v2.3.0</h2>
+</ol><h2 id="upgrade-to-v230">Upgrade to v2.3.0<a href="#upgrade-to-v230" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Upgrade to v2.3.0</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>When upgrading from v2.2.0, check these changes in v2.3.0:</p>
 <ul>
  <li><strong>Icons.</strong> Font Awesome Free 7 is the default. Set <code class="language-plaintext highlighter-rouge">fa_version: 6</code> in
@@ -474,8 +464,7 @@ module. Check the order and number of results for your usual queries. See
 If your site already serves a custom <code class="language-plaintext highlighter-rouge">/feed.json</code> or <code class="language-plaintext highlighter-rouge">/subscribe/</code>, check
 which content the build publishes at those URLs. See <a href="./56-publish-feeds">Publish posts in the
 built-in feeds</a>.</li>
-</ul>
-<h2 id="common-migration-problems">Common migration problems</h2>
+</ul><h2 id="common-migration-problems">Common migration problems<a href="#common-migration-problems" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Common migration problems</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <table>
 <thead>
    <tr>
@@ -509,8 +498,7 @@ built-in feeds</a>.</li>
      <td>Preserve the existing feed URL. Keep <code class="language-plaintext highlighter-rouge">jekyll-feed</code> for <code class="language-plaintext highlighter-rouge">/feed.xml</code> if needed; built-in feeds require dates and <code class="language-plaintext highlighter-rouge">include_on_feed: true</code>. Avoid duplicate output paths.</td>
    </tr>
  </tbody>
-</table>
-<h2 id="migration-checklist">Migration checklist</h2>
+</table><h2 id="migration-checklist">Migration checklist<a href="#migration-checklist" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Migration checklist</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <ul class="task-list">
  <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" disabled="disabled" />Save a backup or migration branch and record important URLs.</li>
  <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" disabled="disabled" />Review local layouts, includes and assets for old theme overrides.</li>

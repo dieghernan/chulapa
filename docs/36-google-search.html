@@ -26,7 +26,7 @@
         "inLanguage": "en-US",
         "headline": "Enable Google Custom Search",
         "image": "https://dieghernan.github.io/chulapa/assets/img/site/banner-docs.png",
-        "datePublished": "2026-11-28T01:19:18+01:00",
+        "datePublished": "2026-11-28T22:17:33+01:00",
         "author": {"@id": "https://dieghernan.github.io/chulapa/#author"},
         "publisher": {
           "@type": "Person",
@@ -274,14 +274,12 @@
 			<ul class="nav flex-column" id="sidetoc"><li class="nav-item nav d-block"><a href="#connect-the-engine" class="nav-link">Connect the engine</a></li><li class="nav-item nav d-block"><a href="#publish-and-verify" class="nav-link">Publish and verify</a></li></ul>
 		</nav>   
 	</div>
-			<div class="e-content">
-<p>Use this guide if you already have a Google Custom Search engine configured for
+			<div class="e-content"><p>Use this guide if you already have a Google Custom Search engine configured for
 your site’s public address. Obtain its engine ID from your
 <a href="https://programmablesearchengine.google.com/">search engine settings</a>.
 For search without a service account or external indexing, use
 <a href="./12-fusejs-search">Fuse.js</a> instead.</p>
-<p>To choose a different provider, see <a href="../docs#search">search options in the documentation index</a>.</p>
-<h2 id="connect-the-engine">Connect the engine</h2>
+<p>To choose a different provider, see <a href="../docs#search">search options in the documentation index</a>.</p><h2 id="connect-the-engine">Connect the engine<a href="#connect-the-engine" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Connect the engine</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>In <code class="language-plaintext highlighter-rouge">_config.yml</code>, edit the existing <code class="language-plaintext highlighter-rouge">search</code> section and <code class="language-plaintext highlighter-rouge">google_cse_id</code>, or add
 them once if absent. Replace the example engine ID with yours:</p>
 <div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="na">search</span><span class="pi">:</span>
@@ -299,8 +297,7 @@ its existing page; if absent, create <code class="language-plaintext highlighter
 </code></pre></div></div>
 <p>The page’s <code class="language-plaintext highlighter-rouge">permalink</code> must match <code class="language-plaintext highlighter-rouge">search.landing_page</code>. Do not add the site’s
 <code class="language-plaintext highlighter-rouge">baseurl</code> to those values, and do not create a second page at the same address.
-No extra Google embed script belongs in the page; the theme provides it.</p>
-<h2 id="publish-and-verify">Publish and verify</h2>
+No extra Google embed script belongs in the page; the theme provides it.</p><h2 id="publish-and-verify">Publish and verify<a href="#publish-and-verify" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Publish and verify</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Commit to the publishing branch, wait for <strong>Actions</strong> to succeed and open the
 published search address. Search for a distinctive title from a public page
 already indexed by Google; follow a result and check its destination.</p>

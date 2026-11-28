@@ -306,8 +306,7 @@ could use for different sites while giving each one its own look. The idea is
 still the same. You can choose a skin, change a few settings in <code class="language-plaintext highlighter-rouge">_config.yml</code>
 and make the site your own. This release adds more ways to do that, along with
 some useful fixes behind the scenes.</p>
-<p>Here are the changes I would start exploring.</p>
-<h2 id="give-each-page-the-right-introduction">Give each page the right introduction</h2>
+<p>Here are the changes I would start exploring.</p><h2 id="give-each-page-the-right-introduction">Give each page the right introduction<a href="#give-each-page-the-right-introduction" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Give each page the right introduction</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>A page title has several jobs. It introduces the content on the page, appears
 in the browser tab and helps describe a link when someone shares it. You may
 want different wording for each of those places.</p>
@@ -340,8 +339,7 @@ representative article images for structured data.</p>
 a particular search result or social preview, so check a few real pages after
 updating. The <a href="https://dieghernan.github.io/chulapa/docs/04-layouts#seo-metadata">metadata reference</a>
 and <a href="https://dieghernan.github.io/chulapa/docs/02-config">global settings</a> explain the options
-and their defaults.</p>
-<h2 id="one-theme-more-looks">One theme, more looks</h2>
+and their defaults.</p><h2 id="one-theme-more-looks">One theme, more looks<a href="#one-theme-more-looks" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to One theme, more looks</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>This release adds 13 skins, including <code class="language-plaintext highlighter-rouge">listen</code>, <code class="language-plaintext highlighter-rouge">navi</code>, <code class="language-plaintext highlighter-rouge">cyborg</code>, <code class="language-plaintext highlighter-rouge">darkly</code>,
 <code class="language-plaintext highlighter-rouge">slate</code>, <code class="language-plaintext highlighter-rouge">solar</code> and the <code class="language-plaintext highlighter-rouge">butterfly</code> variants. There are also more code
 highlighting styles, including <code class="language-plaintext highlighter-rouge">github.dark</code>, <code class="language-plaintext highlighter-rouge">nord</code>, <code class="language-plaintext highlighter-rouge">one.dark</code> and
@@ -358,8 +356,7 @@ to compare them with your own content. Skin names are case-sensitive: use the
 filename without its <code class="language-plaintext highlighter-rouge">.scss</code> extension.</p>
 <p>Titles and subtitles now support Markdown as well as HTML. A little emphasis
 or an inline code name can be written using the same syntax as the rest of
-your post.</p>
-<h2 id="give-readers-another-way-to-find-your-content">Give readers another way to find your content</h2>
+your post.</p><h2 id="give-readers-another-way-to-find-your-content">Give readers another way to find your content<a href="#give-readers-another-way-to-find-your-content" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Give readers another way to find your content</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p><span class="chulapa">Chulapa</span> now supports <strong>Fuse.js</strong> and
 <strong>Simple-Jekyll-Search</strong>, alongside the
 existing search providers. Both use an index generated during the Jekyll
@@ -381,8 +378,7 @@ a page appeared. When updating an older Lunr configuration, replace
 <code class="language-plaintext highlighter-rouge">search.lunr_maxwords</code> with <code class="language-plaintext highlighter-rouge">search.maxwords</code>. The old option still works and
 takes precedence if both are present, so remove it when migrating.</p>
 <p>See the <a href="https://dieghernan.github.io/chulapa/docs/02-config#search-engines">search configuration</a>
-for provider-specific settings and setup.</p>
-<h2 id="make-room-for-different-kinds-of-pages">Make room for different kinds of pages</h2>
+for provider-specific settings and setup.</p><h2 id="make-room-for-different-kinds-of-pages">Make room for different kinds of pages<a href="#make-room-for-different-kinds-of-pages" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Make room for different kinds of pages</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>The <code class="language-plaintext highlighter-rouge">minimal</code> layout is useful when you want to control your own content width
 and structure. In v2.1.0, it can also reuse a theme header:</p>
 <div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nn">---</span>
@@ -401,8 +397,7 @@ and <code class="language-plaintext highlighter-rouge">related_label</code> and 
 those cards. Random selection happens at build time, using the same tag-based
 candidate pool as related content; it does not select a new set on each visit.</p>
 <p>The <a href="https://dieghernan.github.io/chulapa/docs/04-layouts">layouts reference</a> covers those
-options and the other components you can enable on a page.</p>
-<h2 id="a-few-important-fixes-behind-the-scenes">A few important fixes behind the scenes</h2>
+options and the other components you can enable on a page.</p><h2 id="a-few-important-fixes-behind-the-scenes">A few important fixes behind the scenes<a href="#a-few-important-fixes-behind-the-scenes" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to A few important fixes behind the scenes</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Some of the most useful changes are the ones you should barely notice.
 Canonical URLs, breadcrumbs and feeds now preserve filenames containing
 <code class="language-plaintext highlighter-rouge">index.html</code>. Metadata avoids repeated subtitles and empty title separators,
@@ -416,8 +411,7 @@ element no longer trigger the previous JavaScript error.</p>
 have <code class="language-plaintext highlighter-rouge">fa5_kit_code</code>, it remains supported and takes precedence when both keys
 are present. Check that combination if a kit change seems to have no effect.</p>
 <p>You can find the full list, including the new skins and highlighting styles,
-in the <a href="https://github.com/dieghernan/chulapa/releases/tag/v2.1.0">v2.1.0 release notes</a>.</p>
-<h2 id="try-v210-on-your-site">Try v2.1.0 on your site</h2>
+in the <a href="https://github.com/dieghernan/chulapa/releases/tag/v2.1.0">v2.1.0 release notes</a>.</p><h2 id="try-v210-on-your-site">Try v2.1.0 on your site<a href="#try-v210-on-your-site" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Try v2.1.0 on your site</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>For a remote-theme installation, pin the release in <code class="language-plaintext highlighter-rouge">_config.yml</code>:</p>
 <div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="na">remote_theme</span><span class="pi">:</span> <span class="s">dieghernan/chulapa@v2.1.0</span>
 </code></pre></div></div>
@@ -433,8 +427,7 @@ If you use custom layouts or includes, check them alongside the theme’s
 examples. For metadata changes, inspect the generated titles, descriptions
 and canonical URLs on a few representative pages.</p>
 <p>The release was checked with Jekyll 3.10.0 and 4.4.1. That is useful coverage,
-but your own content, plugins and overrides still deserve a preview.</p>
-<h2 id="a-sneak-peek-at-whats-next">A sneak peek at what’s next</h2>
+but your own content, plugins and overrides still deserve a preview.</p><h2 id="a-sneak-peek-at-whats-next">A sneak peek at what’s next<a href="#a-sneak-peek-at-whats-next" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to A sneak peek at what’s next</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>There is already more work on the development branch: optional <strong>Mermaid
 diagrams</strong> for technical content, <strong>keyboard navigation and visible-focus
 improvements</strong>, and <strong>four small starter examples</strong> for blogs, portfolios and

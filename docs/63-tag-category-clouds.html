@@ -40,7 +40,7 @@
         "inLanguage": "en-US",
         "headline": "Add tag and category indexes for your posts",
         "image": "https://dieghernan.github.io/chulapa/assets/img/site/banner-docs.png",
-        "datePublished": "2026-11-28T01:19:18+01:00",
+        "datePublished": "2026-11-28T22:17:33+01:00",
         "author": {"@id": "https://dieghernan.github.io/chulapa/#author"},
         "publisher": {
           "@type": "Person",
@@ -324,8 +324,7 @@
 <p>Use this guide on an existing blog with tagged or categorized posts. The result
 is a Tags page and a Categories page whose grouped lists link to your articles.
 See the <a href="../demo/tags">tag demo</a> and <a href="../demo/category">category demo</a> for rendered
-examples; their collection choices differ from this post-only setup.</p>
-<h2 id="create-or-update-the-index-pages">Create or update the index pages</h2>
+examples; their collection choices differ from this post-only setup.</p><h2 id="create-or-update-the-index-pages">Create or update the index pages<a href="#create-or-update-the-index-pages" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Create or update the index pages</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>In the starter, edit <code class="language-plaintext highlighter-rouge">_pages/tags.md</code> and <code class="language-plaintext highlighter-rouge">_pages/categories.md</code>. If a page already
 exists, update its existing settings and keep unrelated front matter/content;
 do not create a second file at the same public address. For a new page, use these
@@ -352,8 +351,7 @@ Browse posts by category.
 </code></pre></div></div>
 <p>Without the starter’s <code class="language-plaintext highlighter-rouge">_pages</code> setup, create <code class="language-plaintext highlighter-rouge">tags.md</code> and <code class="language-plaintext highlighter-rouge">categories.md</code> beside
 <code class="language-plaintext highlighter-rouge">_config.yml</code> instead. Preserve existing public paths when adapting an established
-site, and use those same paths in the next step.</p>
-<h2 id="connect-the-article-badges">Connect the article badges</h2>
+site, and use those same paths in the next step.</p><h2 id="connect-the-article-badges">Connect the article badges<a href="#connect-the-article-badges" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Connect the article badges</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>In <code class="language-plaintext highlighter-rouge">_config.yml</code>, edit the existing <code class="language-plaintext highlighter-rouge">defaults</code> entry whose scope has <code class="language-plaintext highlighter-rouge">path: ""</code>
 and <code class="language-plaintext highlighter-rouge">type: posts</code>. Merge these fields into its <code class="language-plaintext highlighter-rouge">values</code>, keeping its layout,
 header and other settings. Add this complete mapping only if none exists:</p>
@@ -384,8 +382,7 @@ are not part of these collection indexes. Full scope/alias details remain in the
 <p>To hide dates for a collection’s entries in these indexes, set <code class="language-plaintext highlighter-rouge">show_date: false</code>
 on its documents or in its existing defaults. Cloud entries honor this setting
 in v2.2.0 and later; reading time remains visible. The
-v2.1.0 release does not include this fix.</p>
-<h2 id="publish-and-verify">Publish and verify</h2>
+v2.1.0 release does not include this fix.</p><h2 id="publish-and-verify">Publish and verify<a href="#publish-and-verify" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Publish and verify</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Commit the page, configuration and post edits on the publishing branch. Wait for
 <strong>Actions</strong> to succeed, then open the article. Follow its tag/category badges and
 check that they reach the matching group, that the article is listed and that
