@@ -26,7 +26,7 @@
         "inLanguage": "en-US",
         "headline": "Layouts and snippets",
         "image": "https://dieghernan.github.io/chulapa/assets/img/site/banner-docs.png",
-        "datePublished": "2026-11-29T07:55:56+01:00",
+        "datePublished": "2026-11-29T18:05:55+01:00",
         "author": {"@id": "https://dieghernan.github.io/chulapa/#author"},
         "publisher": {
           "@type": "Person",
@@ -289,7 +289,7 @@ the version beside each feature if you use a pinned release or a gem.</p><h2 id=
 <p>Set <code class="language-plaintext highlighter-rouge">layout: default</code> in page front matter or <a href="#a-note-on-defaults">site defaults</a>.</p><h5 id="options">Options<a href="#options" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Options</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h5>
 <p>Additional options you can set on the front matter or via defaults:</p>
 <p>Jekyll also accepts these settings in the same front matter block:</p>
-<table>
+<div class="table-responsive"><table>
 <thead>
    <tr>
      <th>Setting</th>
@@ -330,7 +330,7 @@ the version beside each feature if you use a pinned release or a gem.</p><h2 id=
      <td>Override the site language for this page.</td>
    </tr>
  </tbody>
-</table>
+</table></div>
 <p>Component switches such as <code class="language-plaintext highlighter-rouge">show_date</code>, <code class="language-plaintext highlighter-rouge">show_author</code>, <code class="language-plaintext highlighter-rouge">show_toc</code>,
 <code class="language-plaintext highlighter-rouge">show_comments</code> and <code class="language-plaintext highlighter-rouge">show_breadcrumb</code> are off when unset, unless your site’s
 <code class="language-plaintext highlighter-rouge">defaults</code> enables them. <code class="language-plaintext highlighter-rouge">show_header</code> is a separate opt-in for <code class="language-plaintext highlighter-rouge">minimal</code>;
@@ -442,6 +442,12 @@ immediately below it:</p>
 </code></pre></div></div>
 <p>Combine it with <code class="language-plaintext highlighter-rouge">.no_toc</code> as <code class="language-plaintext highlighter-rouge">{:.no_toc .no_anchor}</code> to also omit the heading
 from the tables of contents.</p>
+<p>In the development version, the <code class="language-plaintext highlighter-rouge">default</code> and <code class="language-plaintext highlighter-rouge">landingpage</code> layouts wrap each
+table in the content in a <code class="language-plaintext highlighter-rouge">&lt;div class="table-responsive"&gt;</code>. Tables fill the
+article column, and a table wider than the column scrolls sideways. A table
+outside the content, such as one in your own include, shrinks to its content
+and scrolls on its own. v2.3.0 and earlier display every table as a block, so
+its rows can be narrower than its box.</p>
 <ul>
  <li>
    <p><code class="language-plaintext highlighter-rouge">h_min</code> and <code class="language-plaintext highlighter-rouge">h_max</code>: Minimum and maximum heading level to be included in the
@@ -535,7 +541,7 @@ For example, add this to the front matter of a post about a journal article:</p>
 <code class="language-plaintext highlighter-rouge">García López, Ana María</code>. Both include the group author. The post’s byline
 continues to use the top-level <code class="language-plaintext highlighter-rouge">author</code>. A plain name string or a list of
 strings also works. Plain names appear as entered.</p>
-<table>
+<div class="table-responsive"><table>
 <thead>
    <tr>
      <th>Field under <code class="language-plaintext highlighter-rouge">citation</code></th>
@@ -580,7 +586,7 @@ strings also works. Plain names appear as entered.</p>
      <td>Optional journal details. BibTeX exports the issue as <code class="language-plaintext highlighter-rouge">number</code> and the page range as <code class="language-plaintext highlighter-rouge">pages</code>.</td>
    </tr>
  </tbody>
-</table>
+</table></div>
 <p>The visible reference italicizes the blog name for <code class="language-plaintext highlighter-rouge">post-weblog</code>, the page
 title for <code class="language-plaintext highlighter-rouge">webpage</code>, and the journal name and volume for <code class="language-plaintext highlighter-rouge">article-journal</code>.
 See the official <a href="https://apastyle.apa.org/style-grammar-guidelines/references/examples/blog-post-references">APA blog post examples</a>
@@ -615,7 +621,7 @@ work published elsewhere, you can offer a copyable citation on its own.</p>
 <p>Use the following fields from
 <a href="https://quarto.org/docs/authoring/create-citeable-articles.html#citation-fields">Quarto’s citation metadata</a>.
 The theme omits empty values.</p>
-<table>
+<div class="table-responsive"><table>
 <thead>
    <tr>
      <th>Field under <code class="language-plaintext highlighter-rouge">citation</code></th>
@@ -700,7 +706,7 @@ The theme omits empty values.</p>
      <td>Explicit endpoints for <code class="language-plaintext highlighter-rouge">article-journal</code>. Each overrides the corresponding endpoint from <code class="language-plaintext highlighter-rouge">page</code> in the HTML tags.</td>
    </tr>
  </tbody>
-</table>
+</table></div>
 <p>Google Scholar requires a title, the first author’s full name and a publication
 year. For work hosted on your site, use its full-text HTML URL and follow the
 <a href="https://scholar.google.com/intl/en/scholar/inclusion.html">Google Scholar inclusion guidelines</a>.</p><h3 id="landing-page">Landing page<a href="#landing-page" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Landing page</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h3>
@@ -813,7 +819,7 @@ for other content types.</p><h2 id="b-snippets">B. Snippets<a href="#b-snippets"
 <a href="./33-add-diagram">Mermaid</a> how-to guide.</p>
 <p>Pass these parameters in Liquid include calls. For defaults and constraints,
 follow the linked reference.</p>
-<table>
+<div class="table-responsive"><table>
 <thead>
    <tr>
      <th>Snippet</th>
@@ -850,7 +856,7 @@ follow the linked reference.</p>
      <td>Displays the component sampler. The skin previews pass a chapter as <code class="language-plaintext highlighter-rouge">series_example</code> and its series ID as <code class="language-plaintext highlighter-rouge">series_id</code> to show working series navigation.</td>
    </tr>
  </tbody>
-</table>
+</table></div>
 <p class="alert alert-warning p-3 mx-2 mb-3"><strong>Use unquoted booleans in snippets.</strong> Write <code class="language-plaintext highlighter-rouge">controls=true</code> or <code class="language-plaintext highlighter-rouge">random=false</code>.
 Quoted <code class="language-plaintext highlighter-rouge">"false"</code> can enable a feature; PhotoSwipe specifically requires
 <code class="language-plaintext highlighter-rouge">photoswipe=true</code>. These are include parameters, not new configuration options.</p><h3 id="series-navigation">Series navigation<a href="#series-navigation" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Series navigation</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h3>
@@ -904,7 +910,7 @@ with an integer order is used. Chapters with the same order are sorted by URL.
 Repeated IDs and orders are reported in comments in the generated HTML. The
 index works without JavaScript or additional Jekyll plugins.</p><h3 id="masonry-gallery">Masonry gallery<a href="#masonry-gallery" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Masonry gallery</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h3>
 <p>Setup: <a href="./29-add-gallery">Add a photo gallery</a>.</p>
-<table>
+<div class="table-responsive"><table>
 <thead>
    <tr>
      <th>Parameter</th>
@@ -949,7 +955,7 @@ index works without JavaScript or additional Jekyll plugins.</p><h3 id="masonry-
      <td>Boolean <code class="language-plaintext highlighter-rouge">true</code> enables the optional viewer; see <a href="#photoswipe-lightbox">PhotoSwipe</a>.</td>
    </tr>
  </tbody>
-</table>
+</table></div>
 <p class="alert alert-info p-3 mx-2 mb-3"><strong>Version constraint:</strong> applying the selected <code class="language-plaintext highlighter-rouge">index_sort</code> field to internal
 galleries and carousels is fixed in v2.2.0. It does not work
 correctly in v2.1.0; the filename-order guides require the fix.</p>
@@ -980,7 +986,7 @@ correctly in v2.1.0; the filename-order guides require the fix.</p>
  </div></div><h3 id="bootstrap-carousel">Bootstrap carousel<a href="#bootstrap-carousel" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Bootstrap carousel</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h3>
 <p>Setup: <a href="./30-add-carousel">Add a manual slideshow</a>. All <a href="#masonry-gallery">masonry parameters</a>
 also apply. Additional parameters:</p>
-<table>
+<div class="table-responsive"><table>
 <thead>
    <tr>
      <th>Parameter</th>
@@ -1005,7 +1011,7 @@ also apply. Additional parameters:</p>
      <td>Boolean <code class="language-plaintext highlighter-rouge">true</code> displays previous/next controls.</td>
    </tr>
  </tbody>
-</table>
+</table></div>
 <p>In v2.2.0, a multi-image slideshow has a play/pause icon button with an
 action-specific accessible name and a symbol fallback if Font Awesome is missing.
 Reduced-motion visitors start paused. Keyboard control use pauses cycling;
@@ -1043,64 +1049,64 @@ See <a href="./23-change-color">Change a color</a> for editing steps.</p>
   <button type="button" class="chulapa-carousel-toggle" aria-label="Pause slideshow" hidden=""><span class="chulapa-carousel-symbol" aria-hidden="true"><i class="fa fas fa-pause"></i><span class="chulapa-carousel-fallback">Ⅱ</span></span></button>
  <div class="carousel-inner" aria-live="polite" aria-atomic="false">
        <div class="carousel-item active" role="group" aria-roledescription="slide" aria-label="Image 1 of 20" itemscope="" itemtype="https://schema.org/ImageObject">
-	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/leigh-cooper-ImiT5XEi3Wk-unsplash.jpg" alt="Carousel Item #1" itemprop="contentUrl" />
+	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/quique-olivar-CRMjqDZwxS4-unsplash.jpg" alt="Carousel Item #1" itemprop="contentUrl" />
 	</div>
        <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 2 of 20" itemscope="" itemtype="https://schema.org/ImageObject">
-	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/david-monje-YwrD58FfX9g-unsplash.jpg" alt="Carousel Item #2" itemprop="contentUrl" />
+	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/alberto-restifo-BS5kXq5jRL8-unsplash.jpg" alt="Carousel Item #2" itemprop="contentUrl" />
 	</div>
        <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 3 of 20" itemscope="" itemtype="https://schema.org/ImageObject">
-	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/jose-manuel-viloria-martin-OEj-ETL9pMo-unsplash.jpg" alt="Carousel Item #3" itemprop="contentUrl" />
+	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/jose-antonio-gallego-vazquez-oTy2TfgAVAc-unsplash.jpg" alt="Carousel Item #3" itemprop="contentUrl" />
 	</div>
        <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 4 of 20" itemscope="" itemtype="https://schema.org/ImageObject">
-	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/alvaro-bernal-nlimH6wxY_I-unsplash.jpg" alt="Carousel Item #4" itemprop="contentUrl" />
+	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/david-monje-YwrD58FfX9g-unsplash.jpg" alt="Carousel Item #4" itemprop="contentUrl" />
 	</div>
        <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 5 of 20" itemscope="" itemtype="https://schema.org/ImageObject">
-	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/mindaugas-petrutis-RxEHnSDyH5I-unsplash.jpg" alt="Carousel Item #5" itemprop="contentUrl" />
+	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/florian-wehde-WBGjg0DsO_g-unsplash.jpg" alt="Carousel Item #5" itemprop="contentUrl" />
 	</div>
        <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 6 of 20" itemscope="" itemtype="https://schema.org/ImageObject">
-	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/alberto-restifo-BS5kXq5jRL8-unsplash.jpg" alt="Carousel Item #6" itemprop="contentUrl" />
+	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/fran-velasco-2OZrVix-nek-unsplash.jpg" alt="Carousel Item #6" itemprop="contentUrl" />
 	</div>
        <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 7 of 20" itemscope="" itemtype="https://schema.org/ImageObject">
-	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/fran-velasco-2OZrVix-nek-unsplash.jpg" alt="Carousel Item #7" itemprop="contentUrl" />
+	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/yellow-and-beige-high-rise-building-3254729.jpg" alt="Carousel Item #7" itemprop="contentUrl" />
 	</div>
        <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 8 of 20" itemscope="" itemtype="https://schema.org/ImageObject">
-	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/yellow-and-beige-high-rise-building-3254729.jpg" alt="Carousel Item #8" itemprop="contentUrl" />
+	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/jose-manuel-viloria-martin-OEj-ETL9pMo-unsplash.jpg" alt="Carousel Item #8" itemprop="contentUrl" />
 	</div>
        <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 9 of 20" itemscope="" itemtype="https://schema.org/ImageObject">
-	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/apartment-buildings-against-sky-258181.jpg" alt="Carousel Item #9" itemprop="contentUrl" />
+	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/tania-fernandez-zVdf2Hmrcxw-unsplash.jpg" alt="Carousel Item #9" itemprop="contentUrl" />
 	</div>
        <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 10 of 20" itemscope="" itemtype="https://schema.org/ImageObject">
-	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/paula-carrasco-R30nnrR8j_o-unsplash.jpg" alt="Carousel Item #10" itemprop="contentUrl" />
+	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/mindaugas-petrutis-RxEHnSDyH5I-unsplash.jpg" alt="Carousel Item #10" itemprop="contentUrl" />
 	</div>
        <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 11 of 20" itemscope="" itemtype="https://schema.org/ImageObject">
-	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/city-spain-dense-17658.jpg" alt="Carousel Item #11" itemprop="contentUrl" />
+	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/mario-gutierrez-dH7GC5QqO7Y-unsplash.jpg" alt="Carousel Item #11" itemprop="contentUrl" />
 	</div>
        <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 12 of 20" itemscope="" itemtype="https://schema.org/ImageObject">
-	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/quique-olivar-CRMjqDZwxS4-unsplash.jpg" alt="Carousel Item #12" itemprop="contentUrl" />
+	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/black-metal-post-with-sad-face-paint-3314301.jpg" alt="Carousel Item #12" itemprop="contentUrl" />
 	</div>
        <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 13 of 20" itemscope="" itemtype="https://schema.org/ImageObject">
-	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/alex-vasey-Zy-W7KWEyFE-unsplash.jpg" alt="Carousel Item #13" itemprop="contentUrl" />
+	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/paula-carrasco-R30nnrR8j_o-unsplash.jpg" alt="Carousel Item #13" itemprop="contentUrl" />
 	</div>
        <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 14 of 20" itemscope="" itemtype="https://schema.org/ImageObject">
 	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/patri-k5C0uJ6AIvo-unsplash.jpg" alt="Carousel Item #14" itemprop="contentUrl" />
 	</div>
        <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 15 of 20" itemscope="" itemtype="https://schema.org/ImageObject">
-	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/jose-antonio-gallego-vazquez-oTy2TfgAVAc-unsplash.jpg" alt="Carousel Item #15" itemprop="contentUrl" />
+	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/city-spain-dense-17658.jpg" alt="Carousel Item #15" itemprop="contentUrl" />
 	</div>
        <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 16 of 20" itemscope="" itemtype="https://schema.org/ImageObject">
-	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/time-lapse-photography-of-city-during-night-time-4279199.jpg" alt="Carousel Item #16" itemprop="contentUrl" />
+	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/alex-vasey-Zy-W7KWEyFE-unsplash.jpg" alt="Carousel Item #16" itemprop="contentUrl" />
 	</div>
        <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 17 of 20" itemscope="" itemtype="https://schema.org/ImageObject">
-	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/black-metal-post-with-sad-face-paint-3314301.jpg" alt="Carousel Item #17" itemprop="contentUrl" />
+	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/alvaro-bernal-nlimH6wxY_I-unsplash.jpg" alt="Carousel Item #17" itemprop="contentUrl" />
 	</div>
        <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 18 of 20" itemscope="" itemtype="https://schema.org/ImageObject">
-	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/tania-fernandez-zVdf2Hmrcxw-unsplash.jpg" alt="Carousel Item #18" itemprop="contentUrl" />
+	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/time-lapse-photography-of-city-during-night-time-4279199.jpg" alt="Carousel Item #18" itemprop="contentUrl" />
 	</div>
        <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 19 of 20" itemscope="" itemtype="https://schema.org/ImageObject">
-	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/florian-wehde-WBGjg0DsO_g-unsplash.jpg" alt="Carousel Item #19" itemprop="contentUrl" />
+	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/apartment-buildings-against-sky-258181.jpg" alt="Carousel Item #19" itemprop="contentUrl" />
 	</div>
        <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 20 of 20" itemscope="" itemtype="https://schema.org/ImageObject">
-	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/mario-gutierrez-dH7GC5QqO7Y-unsplash.jpg" alt="Carousel Item #20" itemprop="contentUrl" />
+	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/leigh-cooper-ImiT5XEi3Wk-unsplash.jpg" alt="Carousel Item #20" itemprop="contentUrl" />
 	</div></div>
   <button type="button" class="carousel-control-prev" data-target="#Carousel25578" data-slide="prev">
     <span class="carousel-control-prev-icon" aria-hidden="true"></span>
@@ -1126,7 +1132,7 @@ If loading fails, the link opens the original image. Gallery snippets use generi
 image descriptions; custom image markup needs descriptive alternative text.</p>
 <p>Live specimen: <a href="../demo/14-photoswipe">PhotoSwipe demo</a>.</p><h3 id="video-support">Video support<a href="#video-support" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Video support</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h3>
 <p>Setup: <a href="./32-embed-video">Embed a video</a>.</p>
-<table>
+<div class="table-responsive"><table>
 <thead>
    <tr>
      <th>Input</th>
@@ -1166,7 +1172,7 @@ image descriptions; custom image markup needs descriptive alternative text.</p>
      <td>Deferred YouTube preview resolution; see <a href="#deferred-lazy-loading-of-youtube-videos">preview behavior</a>.</td>
    </tr>
  </tbody>
-</table>
+</table></div>
 <p>The accessible player and play-button names derived from <code class="language-plaintext highlighter-rouge">name</code> require v2.2.0; v2.1.0 supports <code class="language-plaintext highlighter-rouge">name</code> in video metadata but does not
 use it for those accessible names.</p>
 <p>For <code class="language-plaintext highlighter-rouge">fileurl</code>, browser-supported formats include MP4, Ogg and WebM. Playback
@@ -1320,7 +1326,7 @@ Content Security Policy.</p>
 <p>Set these fields on each <code class="language-plaintext highlighter-rouge">video.html</code> or <code class="language-plaintext highlighter-rouge">youtube.html</code> include to describe
 the video to search engines. Structured video data is generated automatically
 in v2.3.0.</p>
-<table>
+<div class="table-responsive"><table>
 <thead>
    <tr>
      <th>Input</th>
@@ -1349,7 +1355,7 @@ in v2.3.0.</p>
      <td>An ISO 8601 duration, such as <code class="language-plaintext highlighter-rouge">PT1M30S</code> for 90 seconds.</td>
    </tr>
  </tbody>
-</table>
+</table></div>
 <p>Supply values on each include. The snippets omit blank inputs and use dates
 and durations as entered. <code class="language-plaintext highlighter-rouge">thumbnail_url</code> supplies metadata. For the visible
 YouTube preview, use <code class="language-plaintext highlighter-rouge">video_res</code>.</p>
@@ -1395,7 +1401,7 @@ in the <a href="../skins/chulapa#spotify-embeds">skin preview</a>.</p>
 <p class="chulapa-spotify-link"><a class="text-reset" href="https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s">Open Unknown Pleasures by Joy Division on Spotify</a></p><h3 id="localization-of-dates">Localization of dates<a href="#localization-of-dates" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Localization of dates</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h3>
 <p>Reference for <code class="language-plaintext highlighter-rouge">snippets/datetranslate.html</code>. For editing and publishing, use
 <a href="./61-localize-date">Display an article date in another language</a>.</p>
-<table>
+<div class="table-responsive"><table>
 <thead>
    <tr>
      <th>Parameter</th>
@@ -1412,7 +1418,7 @@ in the <a href="../skins/chulapa#spotify-embeds">skin preview</a>.</p>
      <td>Optional language code. Defaults to site <code class="language-plaintext highlighter-rouge">locale</code>, then <code class="language-plaintext highlighter-rouge">en</code>; a page-level locale is not read automatically. Only the first two lowercase characters are used.</td>
    </tr>
  </tbody>
-</table>
+</table></div>
 <p>Supported translations are French (<code class="language-plaintext highlighter-rouge">fr</code>), Spanish (<code class="language-plaintext highlighter-rouge">es</code>), German (<code class="language-plaintext highlighter-rouge">de</code>) and
 Italian (<code class="language-plaintext highlighter-rouge">it</code>). English is the default/fallback. In the development version, English and
 unsupported languages keep the input unchanged, and German capitalizes weekday
@@ -1492,7 +1498,7 @@ for an article in another collection, or <code class="language-plaintext highlig
 metadata on a post. This changes Open Graph only; JSON-LD retains its existing
 page classification.</p>
 <p>For <code class="language-plaintext highlighter-rouge">article</code>, the theme emits these properties when values are available:</p>
-<table>
+<div class="table-responsive"><table>
 <thead>
    <tr>
      <th>Property</th>
@@ -1521,7 +1527,7 @@ page classification.</p>
      <td>One tag per nonempty entry in page <code class="language-plaintext highlighter-rouge">tags</code>.</td>
    </tr>
  </tbody>
-</table>
+</table></div>
 <p>Dates use Jekyll’s ISO 8601 output. Author URLs may be absolute or site-relative;
 relative paths use <code class="language-plaintext highlighter-rouge">url</code> and <code class="language-plaintext highlighter-rouge">baseurl</code>. A guest author without a profile URL does
 not inherit the site author’s URL. Use a profile page that identifies the author.</p>

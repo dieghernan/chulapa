@@ -26,7 +26,7 @@
         "inLanguage": "en-US",
         "headline": "Migrating from another Jekyll theme",
         "image": "https://dieghernan.github.io/chulapa/assets/img/site/banner-docs.png",
-        "datePublished": "2026-11-29T07:55:56+01:00",
+        "datePublished": "2026-11-29T18:05:55+01:00",
         "author": {"@id": "https://dieghernan.github.io/chulapa/#author"},
         "publisher": {
           "@type": "Person",
@@ -317,7 +317,7 @@ theme follows <code class="language-plaintext highlighter-rouge">main</code>. Me
 <p>Review <code class="language-plaintext highlighter-rouge">_config.yml</code> defaults as well as the settings between <code class="language-plaintext highlighter-rouge">---</code> lines in
 posts and pages. Explicit page values override defaults: an old <code class="language-plaintext highlighter-rouge">layout: post</code>
 will still need changing even if you set a new post default.</p><h3 id="layouts-and-page-front-matter">Layouts and page front matter<a href="#layouts-and-page-front-matter" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Layouts and page front matter</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h3>
-<table>
+<div class="table-responsive"><table>
 <thead>
    <tr>
      <th>Existing setting or purpose</th>
@@ -362,14 +362,14 @@ will still need changing even if you set a new post default.</p><h3 id="layouts-
      <td>Requires a resolved date; set collection dates explicitly for Jekyll 3/4 consistency and <code class="language-plaintext highlighter-rouge">output: true</code> to publish linked collection articles. Standalone pages are not selected. <a href="./56-publish-feeds">Feed constraints</a>.</td>
    </tr>
  </tbody>
-</table>
+</table></div>
 <p>Keep <code class="language-plaintext highlighter-rouge">title</code>, <code class="language-plaintext highlighter-rouge">date</code>, <code class="language-plaintext highlighter-rouge">categories</code>, <code class="language-plaintext highlighter-rouge">tags</code> and existing public permalinks.
 Replace obsolete includes and classes using the
 <a href="./04-layouts#a-layouts">layout and snippet reference</a> and <a href="../demo">demos</a>.</p><h2 id="4-reconnect-navigation-and-integrations">4. Reconnect navigation and integrations<a href="#4-reconnect-navigation-and-integrations" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to 4. Reconnect navigation and integrations</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Translate old settings in <code class="language-plaintext highlighter-rouge">_config.yml</code>, preserving unrelated settings,
 existing addresses and provider identifiers. In the preview, follow the
 edited menu and footer links, test search and open an old comment thread.</p><h3 id="site-configuration-and-integrations">Site configuration and integrations<a href="#site-configuration-and-integrations" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Site configuration and integrations</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h3>
-<table>
+<div class="table-responsive"><table>
 <thead>
    <tr>
      <th>Purpose</th>
@@ -424,7 +424,7 @@ edited menu and footer links, test search and open an old comment thread.</p><h3
      <td>Requires v2.2.0; <a href="./02-config#goatcounter-analytics">version and production constraints</a>.</td>
    </tr>
  </tbody>
-</table>
+</table></div>
 <p>For setup steps, see <a href="./12-fusejs-search">local search</a>,
 <a href="./02-config#comments">comment providers</a> and
 <a href="./57-jekyll-feed">preserving a feed URL</a>.</p><h3 id="local-overrides-and-release-boundary">Local overrides and release boundary<a href="#local-overrides-and-release-boundary" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Local overrides and release boundary</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h3>
@@ -465,7 +465,7 @@ If your site already serves a custom <code class="language-plaintext highlighter
 which content the build publishes at those URLs. See <a href="./56-publish-feeds">Publish posts in the
 built-in feeds</a>.</li>
 </ul><h2 id="common-migration-problems">Common migration problems<a href="#common-migration-problems" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Common migration problems</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
-<table>
+<div class="table-responsive"><table>
 <thead>
    <tr>
      <th>Problem</th>
@@ -498,7 +498,7 @@ built-in feeds</a>.</li>
      <td>Preserve the existing feed URL. Keep <code class="language-plaintext highlighter-rouge">jekyll-feed</code> for <code class="language-plaintext highlighter-rouge">/feed.xml</code> if needed; built-in feeds require dates and <code class="language-plaintext highlighter-rouge">include_on_feed: true</code>. Avoid duplicate output paths.</td>
    </tr>
  </tbody>
-</table><h2 id="migration-checklist">Migration checklist<a href="#migration-checklist" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Migration checklist</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
+</table></div><h2 id="migration-checklist">Migration checklist<a href="#migration-checklist" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Migration checklist</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <ul class="task-list">
  <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" disabled="disabled" />Save a backup or migration branch and record important URLs.</li>
  <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" disabled="disabled" />Review local layouts, includes and assets for old theme overrides.</li>

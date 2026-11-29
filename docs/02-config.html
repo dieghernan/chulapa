@@ -26,7 +26,7 @@
         "inLanguage": "en-US",
         "headline": "Global settings",
         "image": "https://dieghernan.github.io/chulapa/assets/img/site/banner-docs.png",
-        "datePublished": "2026-11-29T07:55:56+01:00",
+        "datePublished": "2026-11-29T18:05:55+01:00",
         "author": {"@id": "https://dieghernan.github.io/chulapa/#author"},
         "publisher": {
           "@type": "Person",
@@ -290,7 +290,7 @@ the tables below list the fields and defaults. <code class="language-plaintext h
 repository path; <code class="language-plaintext highlighter-rouge">baseurl</code> is that path, or <code class="language-plaintext highlighter-rouge">""</code> for a domain-root site.</p><h2 id="a-site-settingsseo">A. Site settings/SEO<a href="#a-site-settingsseo" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to A. Site settings/SEO</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>These are the main site details. Advanced search and sharing settings appear
 under <a href="#optional-features-and-metadata">Optional features and metadata</a>.</p>
-<table>
+<div class="table-responsive"><table>
 <thead>
    <tr>
      <th>Setting</th>
@@ -350,7 +350,7 @@ under <a href="#optional-features-and-metadata">Optional features and metadata</
      <td>Jekyllâ€™s configured time zone</td>
    </tr>
  </tbody>
-</table>
+</table></div>
 <p>Pages can override <code class="language-plaintext highlighter-rouge">locale</code>. For social locale settings, page description
 fallbacks and <code class="language-plaintext highlighter-rouge">seo_title</code> overrides, see <a href="./04-layouts#seo-metadata">SEO metadata</a>
 and <a href="./04-layouts#social-locales-and-articles">Social locales and articles</a>.
@@ -462,7 +462,7 @@ editing procedure, use <a href="./60-person-publisher">Identify a personal siteâ
   <span class="na">name</span><span class="pi">:</span> <span class="s">Jane Doe</span>
   <span class="na">image</span><span class="pi">:</span> <span class="s">/assets/img/jane.jpg</span>
 </code></pre></div></div>
-<table>
+<div class="table-responsive"><table>
 <thead>
    <tr>
      <th>Setting</th>
@@ -491,7 +491,7 @@ editing procedure, use <a href="./60-person-publisher">Identify a personal siteâ
      <td>Personâ€™s photograph; defaults to the site author or GitHub avatar. Optional for an organization.</td>
    </tr>
  </tbody>
-</table>
+</table></div>
 <p>Use a path such as <code class="language-plaintext highlighter-rouge">/assets/img/logo.png</code> for an uploaded image, or a complete
 URL for an external one. No extra plugin is needed. These settings help describe
 your site; they do not guarantee a special appearance in search results.</p><h3 id="font-awesome">Font Awesome<a href="#font-awesome" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Font Awesome</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h3>
@@ -508,7 +508,7 @@ and compatibility in your kit settings. In v2.3.0, a kit replaces both hosted
 stylesheets. The legacy <code class="language-plaintext highlighter-rouge">fa5_kit_code</code> setting takes precedence if both kit
 codes are set.</p><h3 id="google-analytics">Google Analytics<a href="#google-analytics" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Google Analytics</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h3>
 <p>Setup: <a href="./19-google-analytics">Enable Google Analytics 4</a>.</p>
-<table>
+<div class="table-responsive"><table>
 <thead>
    <tr>
      <th>Setting</th>
@@ -525,12 +525,12 @@ codes are set.</p><h3 id="google-analytics">Google Analytics<a href="#google-ana
      <td>Legacy Universal Analytics ID, for the retired service. Leave empty for new setups. Independent of <code class="language-plaintext highlighter-rouge">gtag_id</code>; both configured values load both snippets.</td>
    </tr>
  </tbody>
-</table>
+</table></div>
 <p>Google Analytics and GoatCounter are independent. Setting either does not disable
 the other. Custom copies of a tracker are not removed automatically.</p><h3 id="goatcounter-analytics">GoatCounter analytics<a href="#goatcounter-analytics" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to GoatCounter analytics</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h3>
 <p><strong>Available in v2.2.0; not in the v2.1.0 release.</strong></p>
 <p>Setup: <a href="./18-goatcounter">Enable GoatCounter analytics</a>.</p>
-<table>
+<div class="table-responsive"><table>
 <thead>
    <tr>
      <th>Setting</th>
@@ -543,7 +543,7 @@ the other. Custom copies of a tracker are not removed automatically.</p><h3 id="
      <td>Complete HTTPS counting address, such as <code class="language-plaintext highlighter-rouge">https://YOUR-CODE.goatcounter.com/count</code> or a self-hosted <code class="language-plaintext highlighter-rouge">https://stats.example.org/count</code>. Empty or non-HTTPS values disable it.</td>
    </tr>
  </tbody>
-</table>
+</table></div>
 <p>The script is <code class="language-plaintext highlighter-rouge">https://gc.zgo.at/count.js</code> and loads only when
 <code class="language-plaintext highlighter-rouge">JEKYLL_ENV=production</code>. No API key or extra Jekyll plugin is required.
 The counting address is external; the siteâ€™s <code class="language-plaintext highlighter-rouge">baseurl</code> is not added to it.

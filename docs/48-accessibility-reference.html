@@ -26,7 +26,7 @@
         "inLanguage": "en-US",
         "headline": "Accessibility and resource-loading reference",
         "image": "https://dieghernan.github.io/chulapa/assets/img/site/banner-docs.png",
-        "datePublished": "2026-11-29T07:55:56+01:00",
+        "datePublished": "2026-11-29T18:05:55+01:00",
         "author": {"@id": "https://dieghernan.github.io/chulapa/#author"},
         "publisher": {
           "@type": "Person",
@@ -280,7 +280,7 @@
 on content, colors, integrations and local overrides. No theme setting or test
 score establishes WCAG compliance for a complete site.</p><h2 id="keyboard-navigation">Keyboard navigation<a href="#keyboard-navigation" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Keyboard navigation</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p><strong>Version:</strong> the keyboard/focus improvements below and PhotoSwipe require v2.2.0; they are not included in the v2.1.0 gem or pin.</p>
-<table>
+<div class="table-responsive"><table>
 <thead>
    <tr>
      <th>Component</th>
@@ -317,7 +317,7 @@ score establishes WCAG compliance for a complete site.</p><h2 id="keyboard-navig
      <td>Arrow-key browsing and Escape closing; focus returns to the image link. Image links remain usable if the viewer cannot load.</td>
    </tr>
  </tbody>
-</table>
+</table></div>
 <p>Without JavaScript, the floating menu exposes ordinary navigation links.
 The classic navbar’s collapsed menu and dropdowns require Bootstrap JavaScript.
 The sidebar TOC button appears when its script initializes the panel.
@@ -356,7 +356,7 @@ Mermaid (available in v2.2.0, not in the v2.1.0 gem or pin) uses
 needs a prose equivalent. Gallery snippets use generic image descriptions;
 individual informative photographs need descriptive custom image markup.
 <a href="../docs#how-to-guides">Media tasks</a> cover adding that content.</p><h2 id="resource-loading">Resource loading<a href="#resource-loading" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Resource loading</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
-<table>
+<div class="table-responsive"><table>
 <thead>
    <tr>
      <th>Integration or resource</th>
@@ -389,7 +389,7 @@ individual informative photographs need descriptive custom image markup.
      <td>Optional; configuring GA and GoatCounter enables both counters. GoatCounter requires v2.2.0 (absent from the v2.1.0 gem/pin) and has <a href="./02-config#goatcounter-analytics">production requirements</a>.</td>
    </tr>
  </tbody>
-</table>
+</table></div>
 <p>Large images, additional fonts/icons and external services affect requests and
 loading time. Demo measurements do not predict another site’s performance.</p><h2 id="pwa-and-offline-behavior">PWA and offline behavior<a href="#pwa-and-offline-behavior" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to PWA and offline behavior</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>The theme supplies no service worker, offline cache or YAML switch enabling
