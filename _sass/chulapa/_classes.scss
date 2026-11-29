@@ -106,9 +106,9 @@
 @each $type, $color, $title, $title-es, $icon in (
   (note, info, "Note", "Nota", ""),
   (tip, success, "Tip", "Consejo", ""),
-  (important, danger, "Important", "Importante", ""),
+  (important, primary, "Important", "Importante", ""),
   (warning, warning, "Warning", "Advertencia", ""),
-  (caution, primary, "Caution", "Precaución", "")
+  (caution, danger, "Caution", "Precaución", "")
 ) {
   .callout-#{$type} {
     $accent: map-get($theme-colors, $color);

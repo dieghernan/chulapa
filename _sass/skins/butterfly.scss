@@ -67,7 +67,7 @@ $skin-button-palette: (
 ) !default;
 $skin-button-body-bg: #ffffff !default;
 
-$skin-callout-borders: (note: info, important: danger, warning: warning) !default;
+$skin-callout-borders: (note: info, caution: danger, warning: warning) !default;
 
 $chulapa-authored-skin: "butterfly";
 @import "chulapa/skins/authored-contrast";

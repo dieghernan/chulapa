@@ -8,6 +8,8 @@
 
 -   Generate heading permalinks when the site is built instead of with JavaScript, so they work without scripts. Each link names its section for screen readers, and headings with the `no_anchor` class are skipped (#234).
 
+-   Use the skin's `primary` color for `callout-important` and `danger` for `callout-caution`, so the strongest warning gets the alarm color.
+
 ### Fixed
 
 -   Remove entry thumbnails in tag and category clouds, archives, simple lists and card indexes from the Tab order and the accessibility tree, so each entry has a single link through its title (#235).

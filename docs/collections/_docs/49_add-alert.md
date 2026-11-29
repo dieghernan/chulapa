@@ -60,9 +60,12 @@ the skin's border radius and rounded-corner setting.
 | --- | --- | --- | --- |
 | `callout-note` | Note | Nota | `info` |
 | `callout-tip` | Tip | Consejo | `success` |
-| `callout-important` | Important | Importante | `danger` |
+| `callout-important` | Important | Importante | `primary` |
 | `callout-warning` | Warning | Advertencia | `warning` |
-| `callout-caution` | Caution | Precaución | `primary` |
+| `callout-caution` | Caution | Precaución | `danger` |
+
+In v2.3.0, `callout-important` uses `danger` and `callout-caution` uses
+`primary`; the development version swaps them.
 
 Set `aria-label` to the label in your content's language. The visible CSS title
 follows the HTML language for English and Spanish.
