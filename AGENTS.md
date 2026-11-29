@@ -13,6 +13,11 @@ and indentation belong to Chulapa, so define them in `_sass/chulapa/_classes.scs
 without a skin-author condition. Keep any explicit skin overrides for that
 component effective.
 
+Chulapa components and classes (hero, footer, pagination, `.chulapa-*` and
+`*-chulapa` rules, and the colors Chulapa derives for them) can be fixed for
+every skin. Do not change how a third-party skin styles native Bootstrap 4
+components such as buttons, badges, cards or alerts.
+
 When a shared change affects third-party skins, inspect representative compiled
 or rendered output. Expect the intended component change and check that the
 skin's own colors, typography and overrides still take effect.

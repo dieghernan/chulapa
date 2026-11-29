@@ -170,20 +170,6 @@ $chulapa-authored-palettes: (
   @return abs(red($actual) - red($stock)) < .01 and abs(green($actual) - green($stock)) < .01 and abs(blue($actual) - blue($stock)) < .01 and abs(opacity($actual) - opacity($stock)) < .001;
 }
 
-@function chulapa-readable-color($foreground, $background, $minimum: 4.6) {
-  @if contrast-ratio($background, $foreground) >= $minimum {
-    @return $foreground;
-  }
-  $target: if(contrast-ratio($background, #000) > contrast-ratio($background, #fff), #000, #fff);
-  @for $step from 1 through 100 {
-    $candidate: mix($target, $foreground, $step * 1%);
-    @if contrast-ratio($background, $candidate) >= $minimum {
-      @return $candidate;
-    }
-  }
-  @return $target;
-}
-
 @mixin chulapa-skin-defaults {
   $navbar-chulapa-bg-color: $primary !default !global;
   $contrast: color-contrast($navbar-chulapa-bg-color, #000, #fff, 4.5);

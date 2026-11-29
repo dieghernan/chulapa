@@ -18,6 +18,8 @@
 
 -   Keep commas within tag and category labels and give similar labels distinct, keyboard-operable links from clouds and article badges.
 
+-   Give the hero header, landing page, table headers, pagination and previous/next hover states, and footer text and links at least 4.5:1 contrast in every skin. Colors that a skin or `vars` set explicitly are kept (#235).
+
 -   Keep callout titles and body text readable against their tinted backgrounds across skin palettes.
 
 -   Omit video players and structured data when the file or provider identifier is missing or the provider is unsupported.

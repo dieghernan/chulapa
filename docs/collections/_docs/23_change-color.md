@@ -67,6 +67,20 @@ outline corrections also stop applying if you change the page background.
 Autothemer fills palette defaults without importing the Auto skin’s button styles.
 No new configuration is required.
 
+### Shared component text (development)
+
+Chulapa chooses the text color of its own components to reach 4.5:1 against
+their backgrounds in every skin: the hero header without an image, the landing
+page, table headers, the hover and current states of pagination and
+previous/next links, and footer text and links. Footer text keeps its softened
+tone where it is readable and moves toward black or white only as needed.
+Bootstrap components keep each skin's own contrast settings.
+
+Colors that a skin or your `vars` set explicitly are kept. Cerulean's white hero
+text and Skeeblu's hero and footer colors therefore remain below 4.5:1. To fix
+them on your site, set `hero-chulapa-text-color` or `footer-chulapa-text-color`
+and `footer-chulapa-link-color` in `vars`.
+
 Check text contrast on your actual page, particularly when using custom `vars`,
 generated palettes, fixed white text, translucent backgrounds or hover/focus
 states. Preserving a skin's identity can require accepting a contrast limitation

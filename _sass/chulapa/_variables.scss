@@ -16,20 +16,22 @@ $navbar-chulapa-toggler-border-color: $navbar-chulapa-toggler-color !default;
 
 //Footer
 $footer-chulapa-bg-color: $navbar-chulapa-bg-color !default;
-$footer-chulapa-text-contrast: color-contrast($footer-chulapa-bg-color, $black, $white);
-$footer-chulapa-text-color: mix($footer-chulapa-text-contrast, $footer-chulapa-bg-color, 75%) !default;
-$footer-chulapa-link-color: mix($footer-chulapa-text-contrast, $footer-chulapa-bg-color, 90%) !default;
-$footer-chulapa-hover-color: mix($footer-chulapa-link-color, $footer-chulapa-bg-color, 80%) !default;
+// Shared Chulapa text colors target 4.5:1 regardless of a skin's
+// $min-contrast-ratio, which only tunes Bootstrap components.
+$footer-chulapa-text-contrast: color-contrast($footer-chulapa-bg-color, $black, $white, 4.5);
+$footer-chulapa-text-color: chulapa-readable-color(mix($footer-chulapa-text-contrast, $footer-chulapa-bg-color, 75%), $footer-chulapa-bg-color) !default;
+$footer-chulapa-link-color: chulapa-readable-color(mix($footer-chulapa-text-contrast, $footer-chulapa-bg-color, 90%), $footer-chulapa-bg-color) !default;
+$footer-chulapa-hover-color: chulapa-readable-color(mix($footer-chulapa-link-color, $footer-chulapa-bg-color, 80%), $footer-chulapa-bg-color) !default;
 $footer-chulapa-icon-color: $footer-chulapa-text-color !default;
 $footer-chulapa-icon-hover-color: mix($footer-chulapa-text-contrast, $footer-chulapa-bg-color, 50%) !default;
 
 //Hero
 $hero-chulapa-bg-color: $navbar-chulapa-bg-color !default;
-$hero-chulapa-text-color: color-contrast($hero-chulapa-bg-color, $black, $white) !default;
+$hero-chulapa-text-color: color-contrast($hero-chulapa-bg-color, $black, $white, 4.5) !default;
 
 //Landing page
 $landingpage-chulapa-bg-color: $hero-chulapa-bg-color !default;
-$landingpage-chulapa-text-color: color-contrast($landingpage-chulapa-bg-color, $black, $white) !default;
+$landingpage-chulapa-text-color: color-contrast($landingpage-chulapa-bg-color, $black, $white, 4.5) !default;
 $landingpage-card-bg: mix($landingpage-chulapa-text-color, $landingpage-chulapa-bg-color, 5%);
 
 //Misc
@@ -43,13 +45,13 @@ $pre-chulapa-bg-color: mix($white, $primary, 95%) !default;
 
 //Table
 $thead-chulapa-bg-color: $primary !default;
-$thead-chulapa-text-color: color-contrast($thead-chulapa-bg-color, $black, $white) !default;
+$thead-chulapa-text-color: color-contrast($thead-chulapa-bg-color, $black, $white, 4.5) !default;
 
 
 //Pagination
 $pagination-chulapa-text-color: $body-color !default;
 $pagination-chulapa-bg-hover-color: $primary !default;
-$pagination-chulapa-text-hover-color: color-contrast($pagination-chulapa-bg-hover-color, $black, $white) !default;
+$pagination-chulapa-text-hover-color: color-contrast($pagination-chulapa-bg-hover-color, $black, $white, 4.5) !default;
 
 
 // Chulapa Layouts

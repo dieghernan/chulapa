@@ -121,3 +121,19 @@
     color: $navbar-chulapa-active-color !important;
   }
 }
+
+// Shared Chulapa components: move a foreground toward black or white until it
+// reaches the WCAG AA ratio for normal text against the background.
+@function chulapa-readable-color($foreground, $background, $minimum: 4.6) {
+  @if contrast-ratio($background, $foreground) >= $minimum {
+    @return $foreground;
+  }
+  $target: if(contrast-ratio($background, #000) > contrast-ratio($background, #fff), #000, #fff);
+  @for $step from 1 through 100 {
+    $candidate: mix($target, $foreground, $step * 1%);
+    @if contrast-ratio($background, $candidate) >= $minimum {
+      @return $candidate;
+    }
+  }
+  @return $target;
+}

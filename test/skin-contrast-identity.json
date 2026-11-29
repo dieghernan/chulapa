@@ -2538,5 +2538,14 @@
     "twitter-dim",
     "twitter-lights-out",
     "twitter"
-  ]
+  ],
+  "sharedComponentExceptions": {
+    "cerulean/hero-title/normal": 2.76,
+    "cerulean/hero-subtitle/normal": 2.76,
+    "minty/post-nav/normal": 3.54,
+    "skeeblu/hero-title/normal": 2.38,
+    "skeeblu/hero-subtitle/normal": 2.38,
+    "skeeblu/footer-text/normal": 2.38,
+    "skeeblu/footer-link/normal": 1.3
+  }
 }
