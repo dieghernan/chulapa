@@ -46,12 +46,17 @@ img {
     border-radius: 0 !important;
 }
 
+// Layouts wrap content tables in .table-responsive, so they keep their table
+// display and fill the column. A table outside that wrapper scrolls on its own
+// and shrinks to its content, so its box matches its rows.
 table {
     @extend .table;
     @extend .table-sm;
-    @extend .table-responsive;
     color: $body-color;
     display: block;
+    width: max-content;
+    max-width: 100%;
+    overflow-x: auto;
 
     thead {
         th {
@@ -60,6 +65,18 @@ table {
             border: 0;
         }
     }
+}
+
+.table-responsive > table {
+    display: table;
+    width: 100%;
+    max-width: none;
+    overflow-x: visible;
+}
+
+// Rouge line-number tables keep their natural width inside the wrapper.
+.table-responsive > .rouge-table {
+    width: auto;
 }
 
 hr {

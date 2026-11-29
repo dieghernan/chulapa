@@ -1,0 +1,8 @@
+{%- comment -%}
+  Render a layout's content. Each table is wrapped in `.table-responsive`, so
+  it keeps its table display and fills the column while wide tables scroll
+  horizontally. Heading permalinks are then added; build tables of contents
+  from the original content before calling this include.
+{%- endcomment -%}
+{%- assign chulapa_content_html = include.html | replace: '<table', '<div class="table-responsive"><table' | replace: '</table>', '</table></div>' -%}
+{%- include components/heading-anchors.html html=chulapa_content_html -%}

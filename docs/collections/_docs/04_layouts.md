@@ -167,6 +167,13 @@ immediately below it:
 Combine it with `.no_toc` as `{:.no_toc .no_anchor}` to also omit the heading
 from the tables of contents.
 
+In the development version, the `default` and `landingpage` layouts wrap each
+table in the content in a `<div class="table-responsive">`. Tables fill the
+article column, and a table wider than the column scrolls sideways. A table
+outside the content, such as one in your own include, shrinks to its content
+and scrolls on its own. v2.3.0 and earlier display every table as a block, so
+its rows can be narrower than its box.
+
 - `h_min` and `h_max`: Minimum and maximum heading level to be included in the
   table of contents. **min: 2, max: 4**.
 
