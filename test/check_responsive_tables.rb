@@ -48,6 +48,7 @@ Dir.mktmpdir("chulapa-responsive-tables-") do |source|
     wrapped = main.css(".table-responsive > table").find { |t| t.text.include?("Wrapped") }&.parent
     raise "Existing wrapper lost: #{layout}" unless wrapped && wrapped.parent["class"] == "table-responsive"
     raise "Line-number table not wrapped: #{layout}" unless main.at_css(".table-responsive > table.rouge-table")
+    raise "Line-number code block broken by compression: #{layout}" unless main.at_css("figure.highlight > pre > code .rouge-table td.code pre")&.text == "puts 1\n" && main.at_css("figure.highlight > pre td.gutter pre.lineno")
     code = main.css("pre").map(&:text).join
     raise "Code block changed: #{layout}" unless code.include?("<table><tr><td>Code</td></tr></table>")
   end

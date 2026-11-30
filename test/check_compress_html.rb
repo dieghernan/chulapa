@@ -21,6 +21,23 @@ fixtures.each do |content, expected|
 end
 puts "HTML compression whitespace and preformatted content checks passed."
 
+# Rouge's `linenos` output nests <pre> elements inside the outer <pre><code>.
+# The whole outer block, including the markup between the inner elements, must
+# stay unchanged, and compression must resume after it.
+code = "<div class=\"highlight\"><pre class=\"highlight\"><code><table class=\"rouge-table\"><tbody><tr><td class=\"gutter gl\"><pre class=\"lineno\">1\n2\n</pre></td><td class=\"code\"><pre>puts 1\n\n  puts  2\n</pre></td></tr></tbody></table></code></pre></div>"
+nested = [
+  ["<p>a</p>\n\n#{code}\n\n<p>b  c</p>\n", "<p>a</p>\n#{code}\n<p>b  c</p>\n", [code]],
+  ["<pre>x\n\n<pre>y\n\n</pre>\n\n</pre>\n\n<pre> z\n\n</pre>\n\n<p>d</p>", "<pre>x\n\n<pre>y\n\n</pre>\n\n</pre><pre> z\n\n</pre>\n<p>d</p>\n", ["<pre>x\n\n<pre>y\n\n</pre>\n\n</pre>", "<pre> z\n\n</pre>"]],
+  ["<p>e</p>\n\n<pre>open\n\n  tail", "<p>e</p><pre>open\n\n  tail\n", ["<pre>open\n\n  tail"]]
+]
+nested.each do |content, expected, blocks|
+  output = Liquid::Template.parse(source).render!({"content" => content, "site" => {"compress_html" => {"blanklines" => true, "clippings" => "all"}}})
+  raise "Nested preformatted content changed: #{output.inspect}" unless output == expected
+  compact = Liquid::Template.parse(source).render!({"content" => content, "site" => {"compress_html" => {"clippings" => "all"}}})
+  blocks.each { |block| raise "Nested preformatted content changed with full compression: #{compact.inspect}" unless compact.include?(block) }
+end
+puts "Nested preformatted content (Rouge line numbers) checks passed."
+
 footer = "  <footer class=\"footer-chulapa text-center\">\n    <div class=\"container\">\n\n      <p>Two  words and <span>inline text</span>.</p>\n    </div>\n  </footer>"
 content = "  <main>\n    <p>Body text.</p>\n  </main>\n#{footer}\n"
 readable = Liquid::Template.parse(source).render!({"content" => content, "site" => {"compress_html" => {"blanklines" => true, "clippings" => "all"}}})

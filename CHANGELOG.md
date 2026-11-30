@@ -14,6 +14,8 @@
 
 -   Keep tables as tables so their rows fill the article column. Layouts wrap content tables in `.table-responsive` to scroll wide tables sideways, and screen readers keep announcing them as tables (#235).
 
+-   Keep code blocks with line numbers (`linenos`) intact when the HTML is compressed. The `compress` layout no longer drops the outer `<pre>` or the markup after the inner line-number blocks (#235).
+
 -   Remove entry thumbnails in tag and category clouds, archives, simple lists and card indexes from the Tab order and the accessibility tree, so each entry has a single link through its title (#235).
 
 -   Name the related and random article navigation "Related articles" and "Random articles" for screen readers (#235).
