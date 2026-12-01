@@ -60,6 +60,7 @@ output = File.expand_path(ARGV.fetch(0))
       raise "Search index lacks documents: #{titles}" unless titles.include?("Alpha article 0") && titles.include?("Accented página")
       raise "Search index keeps excluded pages: #{titles}" if titles.any? { |title| title.match?(/Hiddenword|Noindexword|\ASearch\z/) } || index.any? { |doc| doc["content"].include?("Untitledword") }
       raise "Search index keeps dates or Liquid" if index.any? { |doc| doc.key?("date") || doc["content"].include?("{{") }
+      raise "Search index lists the 404 page" if index.any? { |doc| doc["url"].end_with?("/404.html") }
       raise "Search index URLs are not relative" unless index.all? { |doc| doc["url"].start_with?("#{baseurl}/") }
       accented = index.find { |doc| doc["title"] == "Accented página" }
       raise "Search index fields are not plain text: #{accented}" unless accented["subtitle"] == "Búsqueda local" && accented["content"].start_with?("Café con leche")

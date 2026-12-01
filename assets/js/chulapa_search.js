@@ -321,14 +321,22 @@ window.ChulapaSearch = (function () {
     const container = box.querySelector("#results");
     const status = box.querySelector("[role=status]");
     if (!input || !container) return;
+    const form = box.querySelector("form");
+    // Only the search page, the form's target, keeps the query in ?q=.
+    // Elsewhere, such as a 404 page, the address stays the one the visitor
+    // followed.
+    const path = url => url.pathname.replace(/(\/index)?(\.html)?\/?$/, "");
+    const searchPage = Boolean(form) && path(new URL(form.action, window.location.href)) === path(window.location);
     let timer;
     const run = async () => {
       clearTimeout(timer);
       const query = input.value.trim();
-      const address = new URL(window.location.href);
-      if (query) address.searchParams.set("q", query);
-      else address.searchParams.delete("q");
-      window.history.replaceState(window.history.state, "", address);
+      if (searchPage) {
+        const address = new URL(window.location.href);
+        if (query) address.searchParams.set("q", query);
+        else address.searchParams.delete("q");
+        window.history.replaceState(window.history.state, "", address);
+      }
       // A single letter would match most of the site.
       if (query.length < 2) {
         container.textContent = "";
@@ -352,11 +360,11 @@ window.ChulapaSearch = (function () {
       if (!input.value) run();
       else timer = setTimeout(run, 150);
     });
-    box.querySelector("form")?.addEventListener("submit", event => {
+    form?.addEventListener("submit", event => {
       event.preventDefault();
       run();
     });
-    const query = new URLSearchParams(window.location.search).get("q");
+    const query = searchPage && new URLSearchParams(window.location.search).get("q");
     if (query) {
       input.value = query;
       run();

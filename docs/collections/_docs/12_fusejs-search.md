@@ -87,8 +87,9 @@ In the development version, MiniSearch, Fuse.js and Lunr.js share one index,
 - **Titles weigh most**, then tags and categories, then the subtitle and
   excerpt, then the text. The page shows up to 50 results, highlights the
   matching words and shows the text around them.
-- **Searches can be linked.** The page keeps the query in its address, such as
-  `/search?q=footer`, and runs it when the page opens.
+- **Searches can be linked.** The search page keeps the query in its address,
+  such as `/search?q=footer`, and runs it when the page opens. A search box on
+  another page, such as a 404 page, leaves the address unchanged.
 - **The index** holds each page's title, subtitle, excerpt (or `description`),
   tags, categories and the first `search.maxwords` words of its text. It leaves
   out dates, pages without a `title`, pages with `include_on_search: false` and

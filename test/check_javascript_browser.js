@@ -232,11 +232,18 @@ const server = http.createServer((request, response) => {
         await page.keyboard.press('Escape');
         assert.deepEqual(errors, [], `Documentation demo ${demo}, site provider ${engine}`);
       }
-      await page.goto(`http://127.0.0.1:8770${prefix}/404.html`);
+      // The 404 page searches in place but keeps the address the visitor followed,
+      // and leaves itself (robots: noindex) out of the results.
+      await page.goto(`http://127.0.0.1:8770${prefix}/404.html?q=gamma`);
+      await page.waitForTimeout(300);
+      assert.equal(await page.locator('#search').inputValue(), '');
+      assert.equal(await page.locator('#results').textContent(), '');
       await page.fill('#search', 'alpha');
       await page.press('#search', 'Enter');
       await page.waitForSelector('#results article');
       assert.ok((await page.locator('#results').textContent()).includes('Alpha article 0'));
+      assert.equal(page.url(), `http://127.0.0.1:8770${prefix}/404.html?q=gamma`);
+      assert.equal((await results('page found')).includes('404'), false);
       assert.deepEqual(errors, [], `Documentation 404 with ${engine}`);
       await page.close();
     }
