@@ -14,6 +14,8 @@
 
 -   Keep tables as tables so their rows fill the article column. Layouts wrap content tables in `.table-responsive` to scroll wide tables sideways, and screen readers keep announcing them as tables (#235).
 
+-   Leave collection documents without a `date` out of the archive unless `include_missdates` is set, and list them last in the NA group without a date. Jekyll gives these documents the build time as their date, so the archive used to show them under the current year with the build date (#235).
+
 -   Keep code blocks with line numbers (`linenos`) intact when the HTML is compressed. The `compress` layout no longer drops the outer `<pre>` or the markup after the inner line-number blocks (#235).
 
 -   Remove entry thumbnails in tag and category clouds, archives, simple lists and card indexes from the Tab order and the accessibility tree, so each entry has a single link through its title (#235).

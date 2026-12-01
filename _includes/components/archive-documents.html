@@ -1,16 +1,26 @@
+{%- comment -%}
+  Jekyll dates a collection document without a date with the build time
+  (site.time), so that date counts as none. Undated documents join only with
+  page.include_missdates, in a last group named NA.
+{%- endcomment -%}
 {%- assign alldocs = alldocs | sort: 'date' | reverse -%}
-{%- if page.include_missdates -%}
-{%- else -%}
-  {%- assign alldocs = alldocs | where_exp: "item", "item.date != nil" -%}
+{%- assign undateddocs = alldocs | where_exp: "item", "item.date == nil" -%}
+{%- assign buildtimedocs = alldocs | where_exp: "item", "item.date == site.time" -%}
+{%- assign undateddocs = undateddocs | concat: buildtimedocs -%}
+{%- assign alldocs = alldocs | where_exp: "item", "item.date != nil" | where_exp: "item", "item.date != site.time" -%}
+{%- assign postsInYear = alldocs | group_by_exp: 'post', 'post.date | date: "%Y"' -%}
+{%- if page.include_missdates and undateddocs.size > 0 -%}
+  {%- assign alldocs = alldocs | concat: undateddocs -%}
+  {%- assign undatedgroup = undateddocs | group_by_exp: 'post', 'nil' -%}
+  {%- assign postsInYear = postsInYear | concat: undatedgroup -%}
 {%- endif -%}
 
 
 {% include snippets/collection-jsonld.html documents=alldocs %}
-{%- assign postsInYear = alldocs | group_by_exp: 'post', 'post.date | date: "%Y"' -%}
 <div class="row row-cols-1 row-cols-sm-2 pt-5 mx-n1" id="years">
 {%- for year in postsInYear -%}
 	<div class="col-sm-6 chulapa-links-hover-only py-2">
-		<a href="#{{ year.name | default: "-" }}" class="d-flex justify-content-between align-items-center border-bottom ">
+		<a href="#{{ year.name | default: "NA" }}" class="d-flex justify-content-between align-items-center border-bottom ">
 {{ year.name | default: "NA" }} <span class="badge rounded-pill chulapa-pill-bg-primary">{{ year.items | size }}</span>
 		</a>
 	</div>
@@ -20,7 +30,11 @@
 {%- for year in postsInYear -%}
 <section id="{{ year.name | default: "NA" }}" class="mt-2 chulapa-archive">
 	<h2 class="border-bottom">{{ year.name | default: "NA" }}</h2>
-	{%- assign postsInMonth = year.items | group_by_exp: 'post', 'post.date | date: "%B"' -%}
+	{%- if year.name -%}
+	  {%- assign postsInMonth = year.items | group_by_exp: 'post', 'post.date | date: "%B"' -%}
+	{%- else -%}
+	  {%- assign postsInMonth = year.items | group_by_exp: 'post', 'nil' -%}
+	{%- endif -%}
 	{%- for month in postsInMonth  -%}
 	{%- assign dateformat = month.name -%}
 	{% if dateformat %}
@@ -33,7 +47,7 @@
 				<h4 class="h6 my-2"><a href="{{- document.url | absolute_url -}}" class="chulapa-text-body-color p-name u-url">{{ document.title | markdownify | remove: '<p>' | remove: '</p>' | strip_newlines | strip }}</a></h4>
 				{% include snippets/author-microformats.html author=document.author %}
 				<p class="small mb-1">
-				{% if document.date %}
+				{% if document.date and document.date != site.time %}
 				{% assign dateformat = document.date | date: "%A, %d" %}
 				  <time class="dt-published" datetime="{{- document.date | date_to_xmlschema -}}">{% include_cached snippets/datetranslate.html  date=dateformat %}</time>
 				  {% if document.last_modified_at %} <i class="fa fa-redo fa-sm" aria-hidden="true"></i>{% endif %}

@@ -429,8 +429,10 @@ Options available:
   such as `posts,demo`. Use names without leading underscores and omit spaces
   around commas. If unset, **documents from all collections are included**.
   Standalone pages are not included.
-- `include_missdates`: Set it to `true` if you want to include also those pages
-  without a date.
+- `include_missdates`: Set it to `true` to also include collection documents
+  without a `date`. They appear last, in a group named NA, without a date.
+  Jekyll gives these documents the build time as their date; the archive
+  treats that date as missing, so they are left out unless this option is set.
 
 ```yaml
 ---
