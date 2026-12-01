@@ -1,0 +1,54 @@
+---
+layout: null
+title: Example MiniSearch Search
+permalink: /demo/search_minisearch
+include_on_search: false
+breadcrumb_list:
+  - label: Home
+    url: /
+  - label: Demo
+    url: /demo
+---
+<!doctype html>
+<html lang="{{- site.locale | default: 'en-US' -}}">
+{% include head.html %}
+	<body class="d-flex flex-column">
+	{% include_cached navbar.html pageurl=page.url %}
+<header class="text-center header-chulapa"><div class="container-lg pt-4">
+        <div class="row">
+            <div class="col-lg-8 offset-lg-2">
+            <h1>{% include snippets/svg-icons.html icon="search" %} {{ page.title }}</h1>
+			</div>
+		</div>
+	</div>
+</header>
+<main class="container-lg pt-2 pb-5 flex-fill">
+    <div class="row">
+        <div class="col-lg-8 offset-lg-2 my-auto text-center">
+          {%- include search/local.html provider="minisearch" index="/assets/demo-search.json" -%}
+        </div>
+    </div>
+
+<section class="container-lg py-4 text-left" aria-label="Demo front matter">
+  <h2 class="h4">Front matter for this demo</h2>
+  <p>This demo uses custom HTML to select the provider directly. Copying its front matter alone does not configure a search page. For your site, follow the <a href="{{ '/docs/12-fusejs-search' | relative_url }}">local search setup</a>: the standard page uses <code>layout: search</code> and <code>search.provider</code> in <code>_config.yml</code>. The code below shows this demo's own front matter.</p>
+{% highlight yaml %}
+---
+layout: null
+title: Example MiniSearch Search
+permalink: /demo/search_minisearch
+include_on_search: false
+breadcrumb_list:
+  - label: Home
+    url: /
+  - label: Demo
+    url: /demo
+---
+{% endhighlight %}
+</section>
+</main>
+	{%- include_cached footer.html -%}
+	{% include components/scripts.html %}
+<script src="{{ '/assets/js/chulapa_search.js' | relative_url }}"></script>
+</body>
+</html>

@@ -16,16 +16,14 @@
 <main class="container-lg pt-2 pb-5 flex-fill">
     <div class="row">
         <div class="col-lg-8 offset-lg-2 my-auto text-center">
-            {%- if site.search.provider == "lunr" -%}
-            {%- include search/lunr.html -%}
+            {%- if site.search.provider == "minisearch" or site.search.provider == "fusejs" or site.search.provider == "lunr" -%}
+            {%- include search/local.html -%}
              {% elsif site.search.provider == "google" %}
             {%- include search/google.html -%}
             {% elsif site.search.provider == "algolia" %}
             {%- include search/algolia.html -%}
             {% elsif site.search.provider == "simplesearch" %}
             {%- include search/simplesearch.html -%}
-            {% elsif site.search.provider == "fusejs" %}
-            {%- include search/fusejs.html -%}
             {%- else -%}
             <h2 class="mt-5 pt-5 display-4"> N/A </h2>
              {%- endif -%}
@@ -34,22 +32,13 @@
 </main>
 	{%- include_cached footer.html -%}
 	{% include components/scripts.html %}
-{% if site.search.provider == "lunr" or site.search.provider == "fusejs" %}
+{% if site.search.provider == "minisearch" or site.search.provider == "fusejs" or site.search.provider == "lunr" %}
 <script src="{{ '/assets/js/chulapa_search.js' | relative_url }}"></script>
-{% endif %}
-{%- if site.search.provider == "lunr" -%}
-<script src="https://unpkg.com/lunr/lunr.min.js"></script>
-<script src="{{ '/assets/js/lunr/lunr-store.js' | absolute_url }}"></script>
-<script src="{{ '/assets/js/lunr/lunr-search.min.js' | absolute_url }}"></script>
 {% endif %}
 {%- if site.search.provider == "algolia" -%}
 <script src="https://cdn.jsdelivr.net/npm/algoliasearch@4/dist/algoliasearch-lite.umd.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/instantsearch.js@4"></script> 
 <script src="{{ '/assets/js/algolia/algolia-search.js' | absolute_url }}"></script>
-{% endif %}
-{%- if site.search.provider == "fusejs" -%}
-<script src="{{ '/assets/js/fusejs/fusejs-store.js' | absolute_url }}"></script>
-<script type="module" src="{{ '/assets/js/fusejs/fusejs-search.min.js' | absolute_url }}"></script>
 {% endif %}
 {%- if site.search.provider == "google" -%}
 <script src="{{ '/assets/js/google/google-search.js' | absolute_url }}"></script>

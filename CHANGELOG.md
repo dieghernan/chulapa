@@ -4,13 +4,26 @@
 
 -   Embed Spotify tracks, albums and playlists using the `snippets/spotify.html` include, with a direct link for feed readers.
 
+-   Add MiniSearch as a local search provider with `search.provider: minisearch`. MiniSearch and Fuse.js are the recommended local providers; Lunr.js stays available for existing sites and only receives fixes.
+
 ### Changed
+
+-   Rebuild local search on chulapa2's search backend. MiniSearch, Fuse.js and Lunr.js share one index, `/assets/search.json`, the `search/local.html` include and `assets/js/chulapa_search.js`, which loads the index and the library from jsDelivr at a fixed version, checked with SRI, the first time a visitor searches.
+    -   With MiniSearch and Fuse.js, every word must match, in any field. The word being typed also finds longer words, words of five letters or more tolerate a typo and accents are ignored. Fuse.js results and their order change.
+    -   All three weigh the title most, then tags and categories, then the subtitle and excerpt, then the text. The page shows up to 50 results, marks the matching words and shows the text around them.
+    -   The search page keeps the query in `?q=`, so searches can be linked. A failed library load shows a message.
+    -   The index leaves out pages without a `title` and pages with `robots: noindex`, as well as dates. Titles are plain text.
+    -   `search/lunr.html`, `search/fusejs.html` and the `lunr-store.js` and `fusejs-store.js` scripts remain for copied search pages and use the same index.
 
 -   Generate heading permalinks when the site is built instead of with JavaScript, so they work without scripts. Each link names its section for screen readers, and headings with the `no_anchor` class are skipped (#234).
 
 -   Use the skin's `primary` color for `callout-important` and `danger` for `callout-caution`, so the strongest warning gets the alarm color.
 
 ### Fixed
+
+-   Load Lunr.js at a fixed version (2.3.9), checked with SRI, instead of the latest unpkg release. A typed `*` or a leading space no longer returns every document, and searching for the current year no longer lists every undated document.
+
+-   Stop loading a Google Fonts stylesheet for the Fuse.js attribution, which did not use it.
 
 -   Keep tables as tables so their rows fill the article column. Layouts wrap content tables in `.table-responsive` to scroll wide tables sideways, and screen readers keep announcing them as tables (#235).
 

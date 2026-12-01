@@ -1,0 +1,17 @@
+---
+layout: null
+sitemap: false
+---
+{%- comment -%}
+  The local search index for the lunr, fusejs and minisearch providers. The
+  legacy lunr_maxwords and fusejs_maxwords settings take precedence over
+  search.maxwords. Other providers get an empty index.
+{%- endcomment -%}
+{%- assign search_provider = site.search.provider | default: '' | strip | downcase -%}
+{%- if search_provider == 'lunr' or search_provider == 'fusejs' or search_provider == 'minisearch' -%}
+{%- assign search_words_key = search_provider | append: '_maxwords' -%}
+{%- assign search_maxwords = site.search[search_words_key] | default: site.search.maxwords | default: 30 -%}
+{%- include search/documents.json maxwords=search_maxwords -%}
+{%- else -%}
+[]
+{%- endif -%}

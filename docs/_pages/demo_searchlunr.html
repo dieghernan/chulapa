@@ -26,7 +26,7 @@ breadcrumb_list:
 <main class="container-lg pt-2 pb-5 flex-fill">
     <div class="row">
         <div class="col-lg-8 offset-lg-2 my-auto text-center">
-          {%- include search/lunr.html -%}
+          {%- include search/local.html provider="lunr" index="/assets/demo-search.json" -%}
         </div>
     </div>
 
@@ -51,9 +51,6 @@ breadcrumb_list:
 	{%- include_cached footer.html -%}
 	{% include components/scripts.html %}
 <script src="{{ '/assets/js/chulapa_search.js' | relative_url }}"></script>
-<script src="https://unpkg.com/lunr/lunr.js"></script>
-<script src="{{ '/assets/demo-lunr-store.js' | absolute_url }}"></script>
-<script src="{{ '/assets/js/lunr/lunr-search.min.js' | absolute_url }}"></script>
 {% include custom/custom_bottomscripts.html %}
 </body>
 </html>

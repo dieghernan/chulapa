@@ -1121,8 +1121,9 @@ readable and minified copies.
 **If you have copied a layout or search page into your site, review it when
 updating the theme.** Your copy takes precedence and will not receive updates
 automatically. For working search-page examples, see
-[Lunr](https://github.com/dieghernan/chulapa/blob/main/docs/_pages/demo_searchlunr.html)
-or [Fuse.js](https://github.com/dieghernan/chulapa/blob/main/docs/_pages/demo_searchfusejs.html).
+[MiniSearch](https://github.com/dieghernan/chulapa/blob/main/docs/_pages/demo_searchminisearch.html),
+[Fuse.js](https://github.com/dieghernan/chulapa/blob/main/docs/_pages/demo_searchfusejs.html)
+or [Lunr](https://github.com/dieghernan/chulapa/blob/main/docs/_pages/demo_searchlunr.html).
 
 ### Generated head and footer formatting
 

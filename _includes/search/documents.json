@@ -1,0 +1,57 @@
+{%- comment -%}
+  The documents of the local search index, as a JSON array, shared by the
+  MiniSearch, Fuse.js and Lunr providers (from chulapa2's search index):
+    {% include search/documents.json maxwords=30 %}
+  It lists the Markdown and HTML pages and output collection documents with a
+  title, except those with include_on_search: false or a noindex robots value,
+  paginated copies after the first and the search page itself. Each document
+  lists its URL, title, subtitle, excerpt (or description), tags, categories,
+  the first maxwords words of its text (default 30) and its og_image or
+  header_img. Titles are plain text and dates are not indexed. Liquid tags
+  that a page has not rendered yet are left out.
+  Based on minimal-mistakes' search store: Copyright (c) 2013-2020 Michael
+  Rose and contributors, MIT License.
+{%- endcomment -%}
+{%- assign search_words = include.maxwords | default: 30 | plus: 0 -%}
+{%- capture search_liquid_tags -%}{% raw %}{%|%},{{|}}{% endraw %}{%- endcapture -%}
+{%- assign search_liquid_tags = search_liquid_tags | split: ',' -%}
+{%- assign search_docs = site.pages -%}
+{%- assign search_collections = site.collections | where: 'output', true -%}
+{%- for search_collection in search_collections -%}
+  {%- assign search_docs = search_docs | concat: search_collection.docs -%}
+{%- endfor -%}
+{%- assign search_docs = search_docs | where_exp: 'doc', 'doc.title' | where_exp: 'doc', 'doc.include_on_search != false' | where_exp: 'doc', "doc.layout != 'search'" -%}
+[
+{%- assign search_first = true -%}
+{%- assign search_paths = '' -%}
+{%- for doc in search_docs -%}
+  {%- comment -%} Pages written in Markdown or HTML; scripts, stylesheets, feeds and indexes stay out. {%- endcomment -%}
+  {%- assign search_ext = doc.path | split: '.' | last | downcase -%}
+  {%- unless search_ext == 'md' or search_ext == 'markdown' or search_ext == 'html' -%}{%- continue -%}{%- endunless -%}
+  {%- comment -%} Pages that ask search engines to skip them stay out, and paginated copies share their first page's path. {%- endcomment -%}
+  {%- if doc.robots contains 'noindex' -%}{%- continue -%}{%- endif -%}
+  {%- capture search_path_key -%}|{{ doc.path }}|{%- endcapture -%}
+  {%- if search_paths contains search_path_key -%}{%- continue -%}{%- endif -%}
+  {%- assign search_paths = search_paths | append: search_path_key -%}
+  {%- assign search_text = doc.content | markdownify -%}
+  {%- for search_tag in search_liquid_tags -%}
+    {%- assign search_tag_ends = search_tag | split: '|' -%}
+    {%- if search_text contains search_tag_ends[0] -%}
+      {%- assign search_parts = search_text | split: search_tag_ends[0] -%}
+      {%- assign search_text = search_parts | first -%}
+      {%- for search_part in search_parts offset: 1 -%}
+        {%- assign search_rest = search_part | split: search_tag_ends[1] | shift | join: search_tag_ends[1] -%}
+        {%- assign search_text = search_text | append: ' ' | append: search_rest -%}
+      {%- endfor -%}
+    {%- endif -%}
+  {%- endfor -%}
+  {%- assign search_text = search_text | strip_html | normalize_whitespace | truncatewords: search_words, '' -%}
+  {%- assign search_subtitle = doc.subtitle | markdownify | strip_html | normalize_whitespace -%}
+  {%- assign search_excerpt = doc.excerpt | default: doc.description | markdownify | strip_html | normalize_whitespace -%}
+  {%- unless search_first %},{% endunless %}{%- assign search_first = false -%}
+  {"url":{{ doc.url | relative_url | jsonify }},"title":{{ doc.title | markdownify | strip_html | normalize_whitespace | jsonify }},"subtitle":{{ search_subtitle | jsonify }},"excerpt":{{ search_excerpt | jsonify }},"tags":{{ doc.tags | default: '' | jsonify }},"categories":{{ doc.categories | default: '' | jsonify }},"content":{{ search_text | jsonify }}
+  {%- assign search_image = doc.og_image | default: doc.header_img | strip -%}
+  {%- if search_image != empty %},"img":{{ search_image | absolute_url | jsonify }}{% endif -%}
+  }
+{%- endfor %}
+]

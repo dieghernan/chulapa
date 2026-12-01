@@ -64,7 +64,7 @@ if you already use **Jekyll**. The examples follow the default branch.
 - **Icons** for menus, links and content
 - **3 different navbar styles**
 - **Atom and RSS 2.0** feeds
-- **Internal search** by **Algolia**, **Lunr**, **Fuse.js**, **Simple-Jekyll-Search** or
+- **Internal search** by **MiniSearch**, **Fuse.js**, **Lunr**, **Simple-Jekyll-Search**, **Algolia** or
   **Google Custom Search**
 - **Comments** by **Disqus**, **giscus**, **Cusdis**, **Cactus** and **Welcomments**
 - **Masonry gallery**

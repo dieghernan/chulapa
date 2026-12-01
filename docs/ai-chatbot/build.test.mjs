@@ -19,10 +19,10 @@ function fixture(context, check) {
 }
 
 test('oversized UTF-8 context fails before producing deployment artifacts', () => {
-  fixture('é'.repeat(27901), (path, run) => {
+  fixture('é'.repeat(28101), (path, run) => {
     const result = run();
     assert.notEqual(result.status, 0);
-    assert.match(result.stderr, /55802 bytes; limit is 55800/);
+    assert.match(result.stderr, /56202 bytes; limit is 56200/);
     for (const file of ['.build', 'generated-content.mjs', 'dashboard-worker.mjs']) {
       assert.equal(existsSync(join(path, file)), false);
     }
@@ -30,7 +30,7 @@ test('oversized UTF-8 context fails before producing deployment artifacts', () =
 });
 
 test('context at the budget boundary builds without truncation', () => {
-  const context = 'é'.repeat(27900);
+  const context = 'é'.repeat(28100);
   fixture(context, (path, run) => {
     writeFileSync(join(path, 'widget.js'), 'window.widgetReady = true;');
     writeFileSync(join(path, 'worker.mjs'), 'export default {};\n');

@@ -17,7 +17,7 @@ Dir.mktmpdir("chulapa-html-semantics-") do |source|
   fixtures["simplelist"] = {"layout" => "default"}
   fixtures["comments"] = {"layout" => "default"}
   fixtures["minimal"] = {"layout" => "minimal"}
-  %w[lunr google algolia simplesearch fusejs absent].each do |provider|
+  %w[lunr google algolia simplesearch fusejs minisearch absent].each do |provider|
     fixtures["search-#{provider}"] = {"layout" => "search"}
   end
   fixtures.each do |name, settings|
@@ -48,7 +48,7 @@ Dir.mktmpdir("chulapa-html-semantics-") do |source|
         "compress_html" => {"blanklines" => true, "clippings" => "all"}
       )
       # Search providers are site settings; exercise each with a separate build.
-      %w[lunr google algolia simplesearch fusejs absent].each do |provider|
+      %w[lunr google algolia simplesearch fusejs minisearch absent].each do |provider|
         config["search"] = {"provider" => provider == "absent" ? nil : provider}
         Jekyll::Site.new(config).process
         names = provider == "lunr" ? fixtures.keys.reject { |name| name.start_with?("search-") } : []
@@ -99,10 +99,10 @@ Dir.mktmpdir("chulapa-html-semantics-") do |source|
             raise "Wrong current destination: #{context}" unless link["href"].delete_suffix(".html") == "https://example.com#{baseurl}/#{name}".delete_suffix(".html")
           end
           raise "Current dropdown entry not marked: #{context}" if name == "default" && document.css(".dropdown-item[aria-current='page']").size != (navigation == "dual" ? 2 : 1)
-          if name.start_with?("search-") && %w[lunr fusejs google simplesearch].include?(provider)
+          if name.start_with?("search-") && %w[lunr fusejs minisearch google simplesearch].include?(provider)
             raise "Search landmark absent: #{context}" unless document.at_css("form[role='search']")
           end
-          if name.start_with?("search-") && %w[lunr fusejs].include?(provider)
+          if name.start_with?("search-") && %w[lunr fusejs minisearch].include?(provider)
             raise "Search status not announced: #{context}" unless document.at_css("#resultscount[role='status'][aria-live='polite'][aria-atomic='true']")
           end
           if name == "comments"

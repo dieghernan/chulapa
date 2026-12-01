@@ -1,20 +1,2 @@
-{% if site.search.show_attrib == false %}
-	{% assign show_attrib = site.search.show_attrib %}
-{% else %}
-	{% assign show_attrib = true %}
-{% endif %}
-
-{% if show_attrib %}
-<link rel="stylesheet" href="{{ '/assets/css/search-fusejs.css' | relative_url }}">
-
-{% endif %}
-
-<form role="search" class="input-group">
-    <label class="sr-only" for="search"> Search </label>
-    <input type="search" id="search" class="form-control rounded-right" placeholder="{{ site.search.label | default: "Search" }}...">
-</form>
-{% if show_attrib %}
-<p class="text-right small mt-1"> Powered by <i class="fa-solid fa-asterisk fa-lg fa-spin fuse-logo" aria-hidden="true"></i> <a href="https://www.fusejs.io/">Fuse.js</a></p>
-{% endif %}
-<div id="resultscount" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
-<div id="results" class="mt-3 text-left"></div>
+{%- comment -%} Kept for pages that include it directly; see search/local.html. {%- endcomment -%}
+{%- include search/local.html provider="fusejs" index=include.index -%}

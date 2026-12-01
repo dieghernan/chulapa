@@ -249,21 +249,25 @@ provider is configured. In v2.3.0, these modes also require `navbar.nav` or an
 enabled theme selector.
 
 The personal-blog template includes [Fuse.js](./12-fusejs-search).
-The three [local providers](./12-fusejs-search) build their index with the site and honor `include_on_search: false`. [Google Custom Search](./36-google-search)
+The [local providers](./12-fusejs-search) build their index with the site and honor `include_on_search: false`.
+We recommend MiniSearch (development version) or Fuse.js; Lunr.js only
+receives fixes. In the development version, MiniSearch, Fuse.js and Lunr.js
+also leave out pages with `robots: noindex` or without a `title`; see
+[how results match](./12-fusejs-search#how-results-match). [Google Custom Search](./36-google-search)
 requires a configured search engine and [Algolia](./37-algolia-search) requires
 an uploaded index. For crawler and sitemap settings, see
 [Keep an auxiliary page out of search](./65-search-visibility).
 
 - `search`:
-  - `provider`: Select a search provider: `lunr`, `algolia`, `google`,
-    `simplesearch`, `fusejs`.
+  - `provider`: Select a search provider: `minisearch` (development version),
+    `fusejs`, `lunr`, `simplesearch`, `algolia`, `google`.
   - `label`: Text to be displayed on the navbar when enabled. Useful for
     localization (i.e. you can set it as Búsqueda or Ricerca). **Search**.
   - `landing_page`: URL of your search page, useful for localization.
     **"/search"**.
   - `maxwords`: Maximum number of content words per indexed document for
-    `simplesearch`, `fusejs` and `lunr`. Other indexed fields are separate. **30**.
-  - `show_attrib`: Show attribution for Lunr, Fuse.js and Simple-Jekyll-Search.
+    `minisearch`, `fusejs`, `lunr` and `simplesearch`. Other indexed fields are separate. **30**.
+  - `show_attrib`: Show attribution for MiniSearch, Fuse.js, Lunr and Simple-Jekyll-Search.
     Set the YAML boolean `false` to hide it. **true**.
   - `algolia_logo`: Independently controls the Algolia logo. **Unset**; the
     sample configurations explicitly set it to `true`. Check
