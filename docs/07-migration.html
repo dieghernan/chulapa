@@ -26,7 +26,6 @@
         "inLanguage": "en-US",
         "headline": "Migrating from another Jekyll theme",
         "image": "https://dieghernan.github.io/chulapa/assets/img/site/banner-docs.png",
-        "datePublished": "2026-12-01T07:18:15+01:00",
         "author": {"@id": "https://dieghernan.github.io/chulapa/#author"},
         "publisher": {
           "@type": "Person",
@@ -359,7 +358,7 @@ will still need changing even if you set a new post default.</p><h3 id="layouts-
    <tr>
      <td>Post or collection document in built-in feeds</td>
      <td><code class="language-plaintext highlighter-rouge">include_on_feed: true</code></td>
-     <td>Requires a resolved date; set collection dates explicitly for Jekyll 3/4 consistency and <code class="language-plaintext highlighter-rouge">output: true</code> to publish linked collection articles. Standalone pages are not selected. <a href="./56-publish-feeds">Feed constraints</a>.</td>
+     <td>Requires a date; set collection dates explicitly (in the development version, an undated document needs <code class="language-plaintext highlighter-rouge">last_modified_at</code>) and <code class="language-plaintext highlighter-rouge">output: true</code> to publish linked collection articles. Standalone pages are not selected. <a href="./56-publish-feeds">Feed constraints</a>.</td>
    </tr>
  </tbody>
 </table></div>
@@ -539,23 +538,12 @@ built-in feeds</a>.</li>
              <nav class="card-group" aria-label="Related articles"><div class="card  border chulapa-related">
        <div class="card-body">
          <p class="card-title chulapa-headingfont">
-            <a href="https://dieghernan.github.io/chulapa/docs/55-check-theme-version" class="chulapa-text-body-color">
-              Check which theme version your site uses
+            <a href="https://dieghernan.github.io/chulapa/docs/20-remote-theme" class="chulapa-text-body-color">
+              Install using a remote theme
             </a>
          </p>
            <p class="card-text">
-              <small>Identify the selected release before troubleshooting or upgrading</small>
-           </p></div>
-     </div>
-     <div class="card ml-sm-1 border chulapa-related">
-       <div class="card-body">
-         <p class="card-title chulapa-headingfont">
-            <a href="https://dieghernan.github.io/chulapa/docs/46-migration-fields" class="chulapa-text-body-color">
-              Migration field mappings
-            </a>
-         </p>
-           <p class="card-text">
-              <small>Legacy patterns, supported fields and integration constraints</small>
+              <small>Add the theme to an existing Jekyll site</small>
            </p></div>
      </div>
      <div class="card ml-sm-1 border chulapa-related">
@@ -567,6 +555,17 @@ built-in feeds</a>.</li>
          </p>
            <p class="card-text">
               <small>Add the released theme to an existing Jekyll site</small>
+           </p></div>
+     </div>
+     <div class="card ml-sm-1 border chulapa-related">
+       <div class="card-body">
+         <p class="card-title chulapa-headingfont">
+            <a href="https://dieghernan.github.io/chulapa/docs/46-migration-fields" class="chulapa-text-body-color">
+              Migration field mappings
+            </a>
+         </p>
+           <p class="card-text">
+              <small>Legacy patterns, supported fields and integration constraints</small>
            </p></div>
      </div></nav>
            </div>

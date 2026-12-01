@@ -35,7 +35,6 @@
         "inLanguage": "en-US",
         "headline": "Publish posts in the built-in feeds",
         "image": "https://dieghernan.github.io/chulapa/assets/img/site/banner-docs.png",
-        "datePublished": "2026-12-01T07:18:15+01:00",
         "author": {"@id": "https://dieghernan.github.io/chulapa/#author"},
         "publisher": {
           "@type": "Person",
@@ -329,8 +328,11 @@ matter takes precedence over the default. To keep a particular post out, set
 for a collection document, first ensure its existing entry under <code class="language-plaintext highlighter-rouge">collections</code>
 in <code class="language-plaintext highlighter-rouge">_config.yml</code> has <code class="language-plaintext highlighter-rouge">output: true</code> so its article URL is published. Preserve
 the other collection settings. Then set <code class="language-plaintext highlighter-rouge">date</code> explicitly in its front matter to control
-its publication date and ordering. Jekyll 4 can infer a date when none is set;
-do not rely on that behavior across Jekyll versions. An ordinary
+its publication date and ordering. Jekyll gives a collection document without
+<code class="language-plaintext highlighter-rouge">date</code> the build time, which the feeds do not use. In the development version,
+such a document joins the feeds only when it sets <code class="language-plaintext highlighter-rouge">last_modified_at</code>, which
+becomes its feed date and its place in the order, with no publication date.
+An ordinary
 standalone page outside a collection is not selected just by adding these
 settings. See the <a href="./04-layouts#advanced-page-settings">field reference</a>.</p><h2 id="preserve-author-names-and-profiles">Preserve author names and profiles<a href="#preserve-author-names-and-profiles" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Preserve author names and profiles</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>In v2.3.0, each feed entry uses its document’s <code class="language-plaintext highlighter-rouge">author</code> mapping
