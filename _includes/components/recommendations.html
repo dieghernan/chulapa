@@ -72,7 +72,7 @@
         </div>
         {% unless document.show_date == false %}
         <div class="card-footer bg-transparent">
-          {% if document.date %}
+          {% if document.date and document.date != site.time %}
             {% assign date_format = document.date | date: "%B %d, %Y" %}
             <small>
               <i class="far fa-calendar" aria-hidden="true"></i>

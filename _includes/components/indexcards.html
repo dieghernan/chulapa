@@ -28,9 +28,12 @@
               escape_once -}}
 				</div>
 			</article>
-			{% if post.date or post.show_tags or post.show_categories %}
+			{%- comment -%} Jekyll dates an undated document with the build time. {%- endcomment -%}
+			{%- assign card_dated = false -%}
+			{%- if post.date and post.date != site.time -%}{%- assign card_dated = true -%}{%- endif -%}
+			{% if card_dated or post.show_tags or post.show_categories %}
 			<div class="border-top-0 chulapa-card-tags card-footer border-primary chulapa-bg-transparent">
-				{% if post.date -%}<p class="small text-right font-italic mb-1">
+				{% if card_dated -%}<p class="small text-right font-italic mb-1">
 {% if post.last_modified_at %}
 <i class="fa fa-redo fa-xs" aria-hidden="true"></i> {% endif %}
 <time class="dt-published" datetime="{{- post.date | date_to_xmlschema -}}">{{- post.date | date: "%d/%m/%Y"  -}}</time></p>{%- endif %}

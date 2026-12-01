@@ -6,7 +6,7 @@
                <h2 class="h6 my-2"><a href="{{- post.url | absolute_url -}}" class="chulapa-text-body-color p-name u-url">{{ post.title | markdownify | remove: '<p>' | remove: '</p>' | strip_newlines | strip }}</a></h2>
                {% include snippets/author-microformats.html author=post.author %}
                <p class="small mb-1">
-               {% if post.date %}
+               {% if post.date and post.date != site.time %}
                {% assign dateformat = post.date | date: "%A, %d, %B %Y" %}
                  <time class="dt-published" datetime="{{- post.date | date_to_xmlschema -}}">{% include_cached snippets/datetranslate.html  date=dateformat %}</time>
                  {% if post.last_modified_at %} <i class="fa fa-redo fa-sm" aria-hidden="true"></i>{% endif %}

@@ -440,6 +440,10 @@ layout: archive
 ---
 ```
 
+In the development version, card indexes, simple lists, tag and category
+clouds, and related and random cards also show no date for these documents,
+instead of the build date.
+
 #### Cloud tags and categories
 
 Use `layout: cloudtag` for tags or `layout: cloudcategory` for categories.

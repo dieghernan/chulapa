@@ -9,7 +9,7 @@
       {% include snippets/author-microformats.html author=include.document.author %}
       {%- if include.document.subtitle -%}<p class="p-summary">{{- include.document.subtitle | markdownify | remove: '<p>' | remove: '</p>' | strip_newlines | strip -}}</p> {%- endif -%}
       <div class="small">
-        {% if include.document.date and include.document.show_date != false %}
+        {% if include.document.date and include.document.date != site.time and include.document.show_date != false %}
         {% assign dateformat = include.document.date | date: "%B %d, %Y" %}
         <i class="far fa-calendar" aria-hidden="true"></i> <time class="dt-published" datetime="{{- include.document.date | date_to_xmlschema -}}">{% include_cached snippets/datetranslate.html  date=dateformat %}</time>
 {% if include.document.last_modified_at %} <i class="fa fa-redo" aria-hidden="true"></i>{% endif %} |
