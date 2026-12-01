@@ -1,0 +1,51 @@
+name: Publish gem
+
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment: release
+    permissions:
+      contents: read
+      packages: write
+      id-token: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.4'
+
+      - name: Build gem and check it matches the release tag
+        id: build
+        env:
+          TAG: ${{ github.event.release.tag_name }}
+        run: |
+          version=$(ruby -e 'puts Gem::Specification.load("chulapa-jekyll.gemspec").version')
+          if [ "v${version}" != "${TAG}" ]; then
+            echo "::error::Gemspec version ${version} does not match release tag ${TAG}"
+            exit 1
+          fi
+          gem build chulapa-jekyll.gemspec
+          echo "file=chulapa-jekyll-${version}.gem" >> "$GITHUB_OUTPUT"
+
+      - name: Configure RubyGems.org trusted publishing
+        uses: rubygems/configure-rubygems-credentials@v1
+
+      - name: Push to RubyGems.org
+        run: gem push "${{ steps.build.outputs.file }}"
+
+      - name: Push to GitHub Packages
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          OWNER: ${{ github.repository_owner }}
+        run: |
+          mkdir -p ~/.gem
+          printf -- "---\n:github: Bearer %s\n" "$GITHUB_TOKEN" > ~/.gem/credentials
+          chmod 0600 ~/.gem/credentials
+          gem push --key github --host "https://rubygems.pkg.github.com/${OWNER}" "${{ steps.build.outputs.file }}"
