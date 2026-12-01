@@ -40,17 +40,34 @@
   </ol>
   </nav>
   {% endif %}
-              {%- if page.date and page.show_date -%}
+              {%- comment -%}
+                Jekyll dates a collection document without a date with the
+                build time (Jekyll 3 leaves page.date empty). Such a document
+                shows only last_modified_at.
+              {%- endcomment -%}
+              {%- assign breadcrumb_modified_date = page.last_modified_at | default: '' | strip -%}
+              {%- assign breadcrumb_dated = false -%}
+              {%- if page.date and page.date != site.time -%}{%- assign breadcrumb_dated = true -%}{%- endif -%}
+              {%- assign breadcrumb_show_date = false -%}
+              {%- if page.show_date -%}
+                {%- if breadcrumb_dated -%}
+                  {%- assign breadcrumb_show_date = true -%}
+                {%- elsif page.collection and breadcrumb_modified_date != empty -%}
+                  {%- assign breadcrumb_show_date = true -%}
+                {%- endif -%}
+              {%- endif -%}
+              {%- if breadcrumb_show_date -%}
          {%- include snippets/page-language.html -%}
          <div class="chulapaDateSocial">
-            {%- assign breadcrumb_modified_date = page.last_modified_at | default: '' | strip -%}
             {% unless breadcrumb_modified_date == empty %}
             {%- assign dateformat1 = page.last_modified_at | date_to_string -%}
-            {%- assign dateformat2 = page.date | date_to_string -%}
             <time class="dt-updated" datetime="{{ page.last_modified_at | date_to_xmlschema }}">{% include_cached snippets/datetranslate.html date=dateformat1 lang=page_language %}</time>
             <i class="fa fa-redo fa-xs" aria-hidden="true"></i>
+            {%- if breadcrumb_dated -%}
+            {%- assign dateformat2 = page.date | date_to_string -%}
             <br>
             <time class="dt-published font-weight-light chulapa-text-line-through" datetime="{{ page.date | date_to_xmlschema }}">{% include_cached snippets/datetranslate.html date=dateformat2 lang=page_language %}</time>
+            {%- endif -%}
             {% else %}
             {%- assign dateformat = page.date | date_to_string -%}
             <time datetime="{{ page.date | date_to_xmlschema }}" class="dt-published" >{% include_cached snippets/datetranslate.html date=dateformat lang=page_language %}</time>

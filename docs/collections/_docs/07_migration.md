@@ -86,7 +86,7 @@ will still need changing even if you set a new post default.
 | `toc: true` | `show_toc: true` | [TOC options](./04-layouts#options). |
 | Page `comments: true` | `show_comments: true` | Also needs the site provider and a comment-capable layout. |
 | Page `search: false` | `include_on_search: false` | Local Lunr/Fuse/Simple-Jekyll-Search indexes only; not an Algolia exclusion or Google crawler directive. |
-| Post or collection document in built-in feeds | `include_on_feed: true` | Requires a resolved date; set collection dates explicitly for Jekyll 3/4 consistency and `output: true` to publish linked collection articles. Standalone pages are not selected. [Feed constraints](./56-publish-feeds). |
+| Post or collection document in built-in feeds | `include_on_feed: true` | Requires a date; set collection dates explicitly (in the development version, an undated document needs `last_modified_at`) and `output: true` to publish linked collection articles. Standalone pages are not selected. [Feed constraints](./56-publish-feeds). |
 
 Keep `title`, `date`, `categories`, `tags` and existing public permalinks.
 Replace obsolete includes and classes using the

@@ -106,7 +106,9 @@ project_links:
 ```
 - `show_date`: Display the publication date and the last modified date,
   if provided. In the development version, a blank `last_modified_at` displays
-  the publication date alone. The date labels use the page `locale` when set.
+  the publication date alone. A collection document without `date` displays
+  only its `last_modified_at`, or no date. The date labels use the page
+  `locale` when set.
 - `show_sociallinks`: Display sharing links for X and Bluesky. Facebook,
   WhatsApp and LinkedIn also appear at widths of 576 px and above. In the
   development version, the Bluesky link displays its name as text with Font
@@ -204,7 +206,9 @@ its rows can be narrower than its box.
   indexes. See [Search visibility](./65-search-visibility) for Algolia,
   external crawlers and sitemaps.
 - `include_on_feed`: Set the YAML boolean `true` on a dated post or collection
-  document to include it in [the built-in feeds](./56-publish-feeds).
+  document to include it in [the built-in feeds](./56-publish-feeds). In the
+  development version, a collection document without `date` is included only
+  when it sets `last_modified_at`.
   Use the [jekyll-feed guide](./57-jekyll-feed) to preserve a subscription URL.
 
 - `show_comments`: Display the comment widget when a supported
@@ -279,7 +283,7 @@ strings also works. Plain names appear as entered.
 | `type` | The visible reference defaults to `post-weblog` for Jekyll posts and `webpage` for other pages. Set `webpage` explicitly to cite a post as a standalone page. Web types and unrecognized types use `@misc` in BibTeX. `article-journal` uses `@article`. |
 | `author` | Falls back to the post author and then the site author. With no author, the visible reference starts with the title and BibTeX omits `author`. |
 | `title` | Falls back to the post title. |
-| `issued` | Falls back to the post date. Use a quoted year, year and month, or full date, such as `"2022-03"`. The visible reference uses `n.d.` if the date is unavailable. BibTeX exports the year and month when available. |
+| `issued` | Falls back to the post date. In the development version, a collection document without `date` has no fallback. Use a quoted year, year and month, or full date, such as `"2022-03"`. The visible reference uses `n.d.` if the date is unavailable. BibTeX exports the year and month when available. |
 | `id` | BibTeX key. Omit it to use the post date and slug, for example `post20261111-hillshading`. Without a date, the key starts with `post-`. Use an explicit key if two entries would otherwise share a key. |
 | `url` | Absolute HTTP(S) URL of the cited work. Falls back to the page's canonical URL. |
 | `doi` | DOI of the cited work, for example `10.1234/hills`. Set it under `citation` when migrating from a Quarto document that sets a top-level `doi`. The visible reference prefers the DOI link. BibTeX can carry both the DOI and the URL. |
@@ -430,9 +434,10 @@ Options available:
   around commas. If unset, **documents from all collections are included**.
   Standalone pages are not included.
 - `include_missdates`: Set it to `true` to also include collection documents
-  without a `date`. They appear last, in a group named NA, without a date.
-  Jekyll gives these documents the build time as their date; the archive
-  treats that date as missing, so they are left out unless this option is set.
+  without a `date`. They appear last, without a date, in a group labeled
+  "Undated" at the `#NA` anchor. Jekyll gives these documents the build time
+  as their date; the archive treats that date as missing, so they are left
+  out unless this option is set.
 
 ```yaml
 ---
@@ -440,9 +445,10 @@ layout: archive
 ---
 ```
 
-In the development version, card indexes, simple lists, tag and category
-clouds, and related and random cards also show no date for these documents,
-instead of the build date.
+In the development version, Chulapa treats that build time as no date
+everywhere: card indexes, simple lists, tag and category clouds, related and
+random cards, the page header, metadata, citations and
+[feeds](./56-publish-feeds).
 
 #### Cloud tags and categories
 
@@ -985,7 +991,7 @@ For `article`, the theme emits these properties when values are available:
 
 | Property | Source |
 | --- | --- |
-| `article:published_time` | Page `date`, including the date in a post filename. |
+| `article:published_time` | Page `date`, including the date in a post filename. In the development version, a collection document without `date` has none. |
 | `article:modified_time` | Page `last_modified_at`; no modification date is invented. |
 | `article:author` | `og_article_author`, then page `author.url`, or site `author.url` when no page author is set. |
 | `article:section` | `og_article_section`, then the first page category. |
@@ -995,7 +1001,8 @@ Dates use Jekyll's ISO 8601 output. Author URLs may be absolute or site-relative
 relative paths use `url` and `baseurl`. A guest author without a profile URL does
 not inherit the site author's URL. Use a profile page that identifies the author.
 
-JSON-LD uses a page's `date` for `datePublished`. In v2.3.0,
+JSON-LD uses a page's `date` for `datePublished`. In the development version, a
+collection document without `date` has no `datePublished`. In v2.3.0,
 `dateModified` is included only when `last_modified_at` is set; the publication
 date is no longer used as a fallback.
 

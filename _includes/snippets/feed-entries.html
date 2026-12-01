@@ -1,5 +1,28 @@
 {%- assign feed_language = site.locale | default: 'en-US' | replace: '_', '-' -%}
-{%- assign alldocs = site.documents
+{%- comment -%}
+  Jekyll dates a collection document without a date with the build time
+  (site.time). Such a document joins the feeds only with last_modified_at,
+  which then is its date. Entries are sorted by that date, newest first,
+  through "epoch|index" keys that sort as text.
+{%- endcomment -%}
+{%- assign feed_candidates = site.documents
   | where_exp: "item", "item.include_on_feed == true"
-  | where_exp: "item", "item.date != nil"
-  | sort: "date" | reverse -%}
+  | where_exp: "item", "item.date != nil" -%}
+{%- assign feed_keys = "" | split: "," -%}
+{%- for item in feed_candidates -%}
+  {%- assign feed_item_date = item.date -%}
+  {%- if item.date == site.time -%}
+    {%- assign feed_item_date = item.last_modified_at | default: '' | strip -%}
+    {%- if feed_item_date == empty -%}{%- continue -%}{%- endif -%}
+  {%- endif -%}
+  {%- assign feed_item_epoch = feed_item_date | date: "%s" | plus: 100000000000 | prepend: "000000000000" | slice: -12, 12 -%}
+  {%- assign feed_item_index = forloop.index0 | prepend: "000000" | slice: -6, 6 -%}
+  {%- assign feed_key = feed_item_epoch | append: "|" | append: feed_item_index -%}
+  {%- assign feed_keys = feed_keys | push: feed_key -%}
+{%- endfor -%}
+{%- assign feed_keys = feed_keys | sort | reverse -%}
+{%- assign alldocs = "" | split: "," -%}
+{%- for feed_key in feed_keys -%}
+  {%- assign feed_index = feed_key | split: "|" | last | plus: 0 -%}
+  {%- assign alldocs = alldocs | push: feed_candidates[feed_index] -%}
+{%- endfor -%}

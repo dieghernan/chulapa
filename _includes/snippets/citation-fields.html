@@ -31,7 +31,7 @@
   {%- assign citation_link = citation_doi | prepend: 'https://doi.org/' -%}
 {%- endif -%}
 {%- assign citation_date = page.citation.issued | strip -%}
-{%- if citation_date == empty -%}
+{%- if citation_date == empty and page.date != site.time -%}
   {%- assign citation_date = page.date | date: '%Y-%m-%d' -%}
 {%- else -%}
   {%- assign citation_date = citation_date | replace: '/', '-' -%}

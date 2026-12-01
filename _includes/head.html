@@ -157,7 +157,7 @@
     {% endif %}
     <meta property="og:type" content="{{ og_type | escape }}" >
     {% if og_type == 'article' %}
-      {% if page.date %}
+      {% if page.date and page.date != site.time %}
     <meta property="article:published_time" content="{{ page.date | date_to_xmlschema | escape }}">
       {% endif %}
       {% unless metadata_modified_date == empty %}

@@ -14,9 +14,11 @@
 
 -   Keep tables as tables so their rows fill the article column. Layouts wrap content tables in `.table-responsive` to scroll wide tables sideways, and screen readers keep announcing them as tables (#235).
 
--   Leave collection documents without a `date` out of the archive unless `include_missdates` is set, and list them last in the NA group without a date. Jekyll gives these documents the build time as their date, so the archive used to show them under the current year with the build date (#235).
+-   Leave collection documents without a `date` out of the archive unless `include_missdates` is set, and list them last in a group labeled "Undated", without a date. The group keeps its `#NA` anchor. Jekyll gives these documents the build time as their date, so the archive used to show them under the current year with the build date (#235).
 
 -   Show no date for collection documents without a `date` in card indexes, simple lists, tag and category clouds, and related and random cards, instead of the build date that Jekyll assigns to them (#235).
+
+-   Use no build date for collection documents without a `date` in the page header, `article:published_time`, JSON-LD `datePublished`, citations and feeds. With `show_date`, the header shows only `last_modified_at`. Citations use `n.d.`. Tag and category clouds and related and random cards list them after dated documents instead of first. Feeds include such a document only when it sets `last_modified_at`, which becomes its feed date and order; Atom and JSON Feed omit its publication date (#235).
 
 -   Keep code blocks with line numbers (`linenos`) intact when the HTML is compressed. The `compress` layout no longer drops the outer `<pre>` or the markup after the inner line-number blocks (#235).
 

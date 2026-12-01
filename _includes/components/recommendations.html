@@ -31,7 +31,9 @@
           {% assign sorted_docs_loop = sorted_docs_loop | concat: related_doc %}
         {% endif %}
       {% endfor %}
-      {% assign sorted_docs_loop = sorted_docs_loop | sort: 'date' | reverse %}
+      {%- comment -%} Newest first; undated documents (build time) go last. {%- endcomment -%}
+      {%- assign undated_docs_loop = sorted_docs_loop | where_exp: "item", "item.date == site.time" -%}
+      {%- assign sorted_docs_loop = sorted_docs_loop | where_exp: "item", "item.date != site.time" | sort: 'date' | reverse | concat: undated_docs_loop -%}
       {% assign sorted_docs = sorted_docs | concat: sorted_docs_loop %}
     {% endif %}
   {% endfor %}

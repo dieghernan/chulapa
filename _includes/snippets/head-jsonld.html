@@ -40,7 +40,7 @@
       {%- elsif ogimage %}
         "image": {% include snippets/jsonld-string.html value=ogimage decode_html=false %},
       {%- endif %}
-      {%- if page.date %}
+      {%- if page.date and page.date != site.time %}
         "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
       {%- endif %}
       {%- unless metadata_modified_date == empty %}

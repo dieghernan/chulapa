@@ -7,7 +7,14 @@
   {%- assign cloud_icon = 'fa fa-tag' -%}
   {%- assign cloud_kind = 'tag' -%}
 {%- endif -%}
-{% assign alldocs = alldocs | sort: 'date' | reverse %}
+{%- comment -%}
+  Newest first. Jekyll dates an undated collection document with the build
+  time, so undated documents go last instead of first.
+{%- endcomment -%}
+{%- assign cloud_undated = alldocs | where_exp: 'item', 'item.date == nil' -%}
+{%- assign cloud_buildtime = alldocs | where_exp: 'item', 'item.date == site.time' -%}
+{%- assign alldocs = alldocs | where_exp: 'item', 'item.date != nil' | where_exp: 'item', 'item.date != site.time'
+  | sort: 'date' | reverse | concat: cloud_undated | concat: cloud_buildtime -%}
 {% assign alltags = alldocs | map: include.field | compact | where_exp: 'label', 'label != empty' %}
 
 {%- assign tag_groups = alltags | group_by_exp: 'item', 'item' -%}

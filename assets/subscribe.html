@@ -23,7 +23,9 @@ sitemap: false
         {% include snippets/canonical-url.html url=entry.url canonical=entry.canonical_url %}
         <li class="border-top py-3">
           <h3 class="h5 mb-1"><a href="{{ canonical_url | escape }}">{{ entry.title | markdownify | remove: '<p>' | remove: '</p>' }}</a></h3>
-          <time datetime="{{ entry.date | date_to_xmlschema }}">{{ entry.date | date: "%Y-%m-%d" }}</time>
+          {%- assign entry_date = entry.date -%}
+          {%- if entry_date == site.time -%}{%- assign entry_date = entry.last_modified_at -%}{%- endif %}
+          <time datetime="{{ entry_date | date_to_xmlschema }}">{{ entry_date | date: "%Y-%m-%d" }}</time>
           {% if entry.excerpt %}
             <p class="mb-0">{{ entry.excerpt | markdownify | strip_html | strip | truncatewords: 32 }}</p>
           {% endif %}

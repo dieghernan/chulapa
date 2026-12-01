@@ -68,7 +68,9 @@ permalink: ./atom.xml
   <entry>
     <title type="text">{{ feed_plain_text | xml_escape }}</title>
     <link href="{{ canonical_url | xml_escape }}" rel="alternate" type="text/html" title="{{ feed_plain_text | xml_escape }}" />
+    {% if document.date != site.time -%}
     <published>{{ document.date | date_to_xmlschema }}</published>
+    {% endif -%}
     <updated>{{ document.last_modified_at | default: document.date | date_to_xmlschema }}</updated>
     <id>{{ canonical_url | xml_escape }}</id>
     <content type="html" xml:base="{{ entry_base | xml_escape }}">{{ item_html | xml_escape }}</content>

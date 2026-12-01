@@ -1,7 +1,8 @@
 {%- comment -%}
   Jekyll dates a collection document without a date with the build time
   (site.time), so that date counts as none. Undated documents join only with
-  page.include_missdates, in a last group named NA.
+  page.include_missdates, in a last group labeled "Undated" at the #NA
+  anchor, so existing links keep working.
 {%- endcomment -%}
 {%- assign alldocs = alldocs | sort: 'date' | reverse -%}
 {%- assign undateddocs = alldocs | where_exp: "item", "item.date == nil" -%}
@@ -21,7 +22,7 @@
 {%- for year in postsInYear -%}
 	<div class="col-sm-6 chulapa-links-hover-only py-2">
 		<a href="#{{ year.name | default: "NA" }}" class="d-flex justify-content-between align-items-center border-bottom ">
-{{ year.name | default: "NA" }} <span class="badge rounded-pill chulapa-pill-bg-primary">{{ year.items | size }}</span>
+{{ year.name | default: "Undated" }} <span class="badge rounded-pill chulapa-pill-bg-primary">{{ year.items | size }}</span>
 		</a>
 	</div>
 {%- endfor -%}
@@ -29,7 +30,7 @@
 
 {%- for year in postsInYear -%}
 <section id="{{ year.name | default: "NA" }}" class="mt-2 chulapa-archive">
-	<h2 class="border-bottom">{{ year.name | default: "NA" }}</h2>
+	<h2 class="border-bottom">{{ year.name | default: "Undated" }}</h2>
 	{%- if year.name -%}
 	  {%- assign postsInMonth = year.items | group_by_exp: 'post', 'post.date | date: "%B"' -%}
 	{%- else -%}

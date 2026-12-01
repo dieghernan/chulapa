@@ -20,7 +20,8 @@
   {%- endif -%}
   {%- if citation_key == empty -%}
     {%- assign citation_slug = page.slug | default: page.name | default: citation_title | default: 'entry' | slugify: 'ascii' | default: 'entry' -%}
-    {%- assign citation_post_date = page.date | date: '%Y%m%d' -%}
+    {%- assign citation_post_date = '' -%}
+    {%- if page.date != site.time -%}{%- assign citation_post_date = page.date | date: '%Y%m%d' -%}{%- endif -%}
     {%- assign citation_key = citation_post_date | prepend: 'post' | append: '-' | append: citation_slug -%}
   {%- endif -%}
   {%- capture citation_apa_authors -%}
