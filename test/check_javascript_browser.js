@@ -10,9 +10,9 @@ const scripts = new Map([
   ['https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js', require.resolve('jquery/dist/jquery.slim.min.js')],
   ['https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js', require.resolve('popper.js/dist/umd/popper.min.js')],
   ['https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.min.js', require.resolve('bootstrap/dist/js/bootstrap.min.js')],
-  ['https://unpkg.com/lunr/lunr.js', require.resolve('lunr/lunr.js')],
-  ['https://unpkg.com/lunr/lunr.min.js', require.resolve('lunr/lunr.min.js')],
-  ['https://cdn.jsdelivr.net/npm/fuse.js@7.5.0/dist/fuse.min.mjs', path.join(path.dirname(require.resolve('fuse.js')), 'fuse.min.mjs')]
+  ['https://cdn.jsdelivr.net/npm/lunr@2.3.9/lunr.min.js', require.resolve('lunr/lunr.min.js')],
+  ['https://cdn.jsdelivr.net/npm/fuse.js@7.5.0/dist/fuse.min.mjs', path.join(path.dirname(require.resolve('fuse.js')), 'fuse.min.mjs')],
+  ['https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js', path.join(path.dirname(require.resolve('minisearch')), '../umd/index.js')]
 ]);
 let current;
 async function checkClipboardTooltips(browser) {
@@ -93,7 +93,7 @@ const server = http.createServer((request, response) => {
   const pathname = decodeURIComponent(new URL(request.url, 'http://localhost').pathname).replace(/^\/project(?=\/)/, '');
   const file = path.resolve(current, '.' + pathname);
   if (!file.startsWith(current + path.sep) || !fs.existsSync(file) || !fs.statSync(file).isFile()) { response.writeHead(404); response.end(); return; }
-  const types = {'.js': 'text/javascript', '.css': 'text/css', '.html': 'text/html', '.xml': 'application/xml', '.svg': 'image/svg+xml', '.otf': 'font/otf'};
+  const types = {'.js': 'text/javascript', '.json': 'application/json', '.css': 'text/css', '.html': 'text/html', '.xml': 'application/xml', '.svg': 'image/svg+xml', '.otf': 'font/otf'};
   response.setHeader('Content-Type', types[path.extname(file)] || 'application/octet-stream');
   response.end(fs.readFileSync(file));
 });
@@ -101,20 +101,33 @@ const server = http.createServer((request, response) => {
   await new Promise(resolve => server.listen(8770, '127.0.0.1', resolve));
   const browser = await chromium.launch({headless: true, ...(process.env.CHULAPA_BROWSER_EXECUTABLE ? {executablePath: process.env.CHULAPA_BROWSER_EXECUTABLE} : {})});
   try {
-    for (const engine of ['lunr', 'fusejs']) for (const prefix of ['', '/project']) {
+    for (const engine of ['lunr', 'fusejs', 'minisearch']) for (const prefix of ['', '/project']) {
       current = path.join(fixtureRoot, `${prefix ? 'subdir' : 'root'}-${engine}`);
       const page = await browser.newPage();
       console.log(`Checking ${engine} at ${prefix || '/'}`);
       const errors = [];
       page.on('pageerror', error => errors.push(error.message));
+      // Engines are served unchanged, so their SRI hashes must match the pinned npm copies.
+      const loads = [];
+      let blockEngine = false;
       await page.route('**/*', route => {
         const url = route.request().url();
-        if (url.startsWith('http://127.0.0.1:8770')) return route.continue();
-        if (!scripts.has(url)) return route.abort();
-        let body = fs.readFileSync(scripts.get(url), 'utf8');
-        if (url.includes('/lunr.min.js')) body += '\nwindow.indexBuilds=0;const originalLunr=lunr;lunr=Object.assign(function(fn){window.indexBuilds++;return originalLunr(fn)},originalLunr);';
-        return route.fulfill({contentType: 'text/javascript', headers: {'access-control-allow-origin': '*'}, body});
+        if (url.startsWith('http://127.0.0.1:8770')) {
+          if (url.includes('/assets/search.json')) loads.push(url);
+          return route.continue();
+        }
+        const searchEngine = /\/(lunr|fuse\.js|minisearch)@/.test(url);
+        if (!scripts.has(url) || (blockEngine && searchEngine)) return route.abort();
+        if (searchEngine) loads.push(url);
+        return route.fulfill({contentType: 'text/javascript', headers: {'access-control-allow-origin': '*'}, body: fs.readFileSync(scripts.get(url))});
       });
+      const results = async query => {
+        await page.evaluate(() => { document.getElementById('resultscount').textContent = ''; });
+        await page.fill('#search', query);
+        await page.press('#search', 'Enter');
+        await page.waitForFunction(() => /found$/.test(document.getElementById('resultscount').textContent));
+        return page.locator('#results article h2').allTextContents();
+      };
       await page.goto(`http://127.0.0.1:8770${prefix}/search.html`);
       assert.deepEqual(errors, [], `Initialization errors for ${engine}`);
       await page.click('#navi-toggle');
@@ -125,7 +138,7 @@ const server = http.createServer((request, response) => {
       await page.waitForFunction(() => getComputedStyle(document.getElementById('navi-menu')).visibility === 'hidden');
       await page.fill('#search', 'alpha');
       await page.waitForSelector('#results article');
-      assert.ok(await page.locator('#results span.bg-warning').count());
+      assert.equal(await page.locator('#results h2 mark.bg-warning').first().textContent(), 'Alpha');
       assert.equal(await page.locator('#results article h2.h5').count(), await page.locator('#results article').count());
       assert.equal(await page.locator('#resultscount').getAttribute('role'), 'status');
       assert.match(await page.locator('#resultscount').textContent(), /^\d+ results? found$/);
@@ -139,7 +152,9 @@ const server = http.createServer((request, response) => {
       await page.fill('#search', 'beta');
       await page.press('#search', 'Enter');
       await page.waitForFunction(() => document.querySelector('#results').textContent.includes('beta'));
-      if (engine === 'lunr') assert.equal(await page.evaluate(() => window.indexBuilds), 1);
+      assert.equal(new URL(page.url()).searchParams.get('q'), 'beta');
+      // The index and the engine load once, on first use.
+      assert.equal(loads.length, 2, `${engine}: ${loads}`);
       await page.fill('#search', 'alpha');
       await page.fill('#search', '');
       await page.waitForTimeout(200);
@@ -151,12 +166,30 @@ const server = http.createServer((request, response) => {
       assert.equal(await page.locator('#results p.h6').textContent(), 'No results found');
       assert.equal(await page.locator('#results h1, #results h2, #results h3, #results h4, #results h5, #results h6').count(), 0);
       assert.deepEqual(errors, []);
-      // Exercise the same shared code with the readable entry point as well.
-      await page.route(`**/${engine}-search.min.js`, route => route.fulfill({contentType: 'text/javascript', body: fs.readFileSync(path.join(root, `assets/js/${engine}/${engine}-search.js`), 'utf8').replace(/^---[\s\S]*?---\s*/, '')}));
-      await page.goto(`http://127.0.0.1:8770${prefix}/search.html`);
-      await page.fill('#search', 'alpha');
-      await page.waitForSelector('#results article');
-      assert.ok(await page.locator('#results span.bg-warning').count());
+      // Matching shared by the engines: the title ranks first, a typo and a
+      // word from another field still match, and typed wildcards do nothing.
+      assert.equal((await results('gamna'))[0].startsWith('Gamma article'), true, `${engine}: typo`);
+      assert.equal((await results('alpha uniquetag'))[0], 'Alpha article 0', `${engine}: several fields`);
+      assert.equal((await results('**')).length, 0, `${engine}: wildcard`);
+      if (engine !== 'lunr') {
+        assert.deepEqual(await results('pagina busqueda'), ['Accented página'], `${engine}: accents`);
+        assert.equal(await page.locator('#results h2 mark').textContent(), 'página');
+        assert.deepEqual(await results('alpha gamma'), [], `${engine}: every word must match`);
+      }
+      // A one-letter query shows nothing.
+      await page.fill('#search', 'a');
+      await page.waitForTimeout(250);
+      assert.equal(await page.locator('#results').textContent(), '');
+      // ?q= reruns a search, and a failed engine load reports and then retries.
+      blockEngine = true;
+      await page.goto(`http://127.0.0.1:8770${prefix}/search.html?q=alpha`);
+      await page.waitForFunction(() => document.getElementById('resultscount').textContent === 'Search is not available right now.');
+      assert.equal(await page.locator('#search').inputValue(), 'alpha');
+      assert.equal(await page.locator('#results p.h6').textContent(), 'Search is not available right now.');
+      blockEngine = false;
+      // Fuse.js too: it is fetched again instead of re-imported from a failed module.
+      assert.equal((await results('alpha'))[0], 'Alpha article 0');
+      assert.deepEqual(errors, []);
       // Validate the optional simple-search template using its captured SDK options.
       await page.addInitScript(() => { window.SimpleJekyllSearch = options => { window.simpleSearchOptions = options; }; });
       for (const [url, store] of [
@@ -187,7 +220,7 @@ const server = http.createServer((request, response) => {
         }
       }
       // Copy the maintained documentation pages, not synthetic substitutes.
-      for (const demo of ['lunr', 'fusejs']) {
+      for (const demo of ['lunr', 'fusejs', 'minisearch']) {
         await page.goto(`http://127.0.0.1:8770${prefix}/demo/search_${demo}.html`);
         await page.fill('#search', 'alpha');
         await page.press('#search', 'Enter');
@@ -198,14 +231,24 @@ const server = http.createServer((request, response) => {
         await page.keyboard.press('Escape');
         assert.deepEqual(errors, [], `Documentation demo ${demo}, site provider ${engine}`);
       }
-      if (engine === 'lunr') {
-        await page.goto(`http://127.0.0.1:8770${prefix}/404.html`);
-        await page.fill('#search', 'alpha');
-        await page.press('#search', 'Enter');
-        await page.waitForSelector('#results article');
-        assert.ok((await page.locator('#results').textContent()).includes('Alpha article 0'));
-        assert.deepEqual(errors, [], 'Lunr-enabled documentation 404');
-      }
+      // The 404 page's inline box shows the first results as you type, keeps
+      // the address the visitor followed and sends Enter to the search page.
+      await page.goto(`http://127.0.0.1:8770${prefix}/404.html?q=gamma`);
+      await page.waitForTimeout(300);
+      assert.equal(await page.locator('#search').inputValue(), '');
+      assert.equal(await page.locator('#results').textContent(), '');
+      await page.fill('#search', 'alpha');
+      await page.waitForSelector('#results article');
+      assert.ok((await page.locator('#results').textContent()).includes('Alpha article 0'));
+      assert.equal(await page.locator('.chulapa-search-all').isHidden(), true);
+      await page.fill('#search', 'article');
+      await page.waitForFunction(() => !document.querySelector('.chulapa-search-all').hidden);
+      assert.equal(await page.locator('#results article').count(), 8);
+      assert.match(await page.locator('#resultscount').textContent(), /^1[0-9] results found$/);
+      assert.equal(await page.locator('.chulapa-search-all a').getAttribute('href'), `http://127.0.0.1:8770${prefix}/search?q=article`);
+      assert.equal(page.url(), `http://127.0.0.1:8770${prefix}/404.html?q=gamma`);
+      assert.deepEqual(errors, [], `Documentation 404 with ${engine}`);
+      await Promise.all([page.waitForURL(`http://127.0.0.1:8770${prefix}/search?q=article`), page.press('#search', 'Enter')]);
       await page.close();
     }
     current = path.join(fixtureRoot, 'root-fusejs');

@@ -354,6 +354,13 @@
     "expected": "No. Set search.provider: fusejs and search.landing_page: /find, and create or reuse one search page with layout: search and permalink: /find. Do not repeat /my-blog; theme adds baseurl. No account/API key/extra Jekyll plugin needed. Template already has Fuse.js, so avoid duplicate pages. Publish and test a known title; local index rebuilt during site build."
   },
   {
+    "id": "search-minisearch-choice-1",
+    "section": "configuration",
+    "doc": "12_fusejs-search.md",
+    "question": "I use Lunr search. Should I switch to MiniSearch, and will busqueda find Búsqueda?",
+    "expected": "MiniSearch or Fuse.js are recommended; Lunr only receives fixes. MiniSearch needs the development version (v2.3.0 has Fuse.js). Switch by changing search.provider: lunr to minisearch and keep the existing search page. MiniSearch and Fuse.js ignore accents, so busqueda finds Búsqueda; Lunr does not. Every word must match, the typed word matches as a prefix and longer words tolerate a typo. No new YAML option. Link the local search guide."
+  },
+  {
     "id": "comments-giscus-setup-1",
     "section": "configuration",
     "doc": "13_giscus-comments.md",

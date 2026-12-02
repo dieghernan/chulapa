@@ -320,18 +320,23 @@ cd ..
 NODE_PATH="$PWD/test/browser/node_modules" node test/check_javascript_browser.js /tmp/chulapa-javascript
 ```
 
-The browser job runs these checks with pinned offline Lunr and Fuse.js libraries.
-They exercise readable and minified entry points on actual Jekyll-built search
-pages at root and subdirectory URLs, index reuse, immediate Enter/clear behavior,
-two-character highlights, HTML/entity preservation and floating navigation on search pages. Additional checks cover
+The browser job runs these checks with pinned offline MiniSearch, Fuse.js and
+Lunr libraries, served unchanged so their SRI hashes must match. They exercise
+actual Jekyll-built search pages at root and subdirectory URLs: one load of the
+index and library, immediate Enter/clear behavior, `?q=`, marks, typos, words
+from several fields, accents, every-word matching, typed wildcards, one-letter
+queries, a failed library load and its retry, and floating navigation on search
+pages. The fixture builder checks the shared `/assets/search.json` index and its
+exclusions, and that the legacy stores hold the same documents. The legacy
+`ChulapaSearch.highlight` keeps HTML/entity preservation. Additional checks cover
 native copying without CDN dependencies, the legacy clipboard entry point,
 keyboard YouTube activation without a player API, repeated activation, Cusdis
 message-source/height validation and empty/unavailable sitemap fallbacks.
 Clipboard tooltip checks also cover blocked Popper requests, separate scripts
 and Bootstrap's bundle, including success, denied permissions and keyboard
 activation on mobile and desktop at root and subdirectory URLs.
-The fixture builder also copies the actual documentation's custom Lunr/Fuse
-pages and 404. Checks verify helper-before-adapter ordering, one copy of common
+The fixture builder also copies the actual documentation's custom MiniSearch,
+Fuse.js and Lunr pages and 404. Checks verify the shared search script, one copy of common
 JavaScript dependencies, functional search regardless of the site's selected
 provider and FAB operation on these custom documents.
 No live video playback, analytics or comment service requests are required.

@@ -60,10 +60,10 @@ analytics_id            :
 # - algolia v4 https://www.algolia.com/ - needs further configuration
 # - google custom search engine https://cse.google.es/
 search:
-  provider              : lunr # Enable search: lunr, algolia, google, simplesearch or fusejs.
+  provider              : lunr # Enable search: minisearch, fusejs, lunr, simplesearch, algolia or google.
   label                 :  #default ["Search"] Text on navbar when search is enabled
   landing_page          :  #default ["/search"] Link on navbar
-  maxwords         :  # Default: 30. Used by lunr, simplesearch and fusejs.
+  maxwords         :  # Default: 30. Used by minisearch, fusejs, lunr and simplesearch.
   algolia_logo          :  true # Check your plan's attribution requirements before hiding the logo.
 
 google_cse_id: #Your cse id

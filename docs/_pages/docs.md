@@ -70,7 +70,7 @@ search and comments are optional.
 
 Choose one provider for your search page.
 
-- Set up [local search](./docs/12-fusejs-search) with Fuse.js, Lunr.js or Simple-Jekyll-Search. The personal-blog template already uses Fuse.js.
+- Set up [local search](./docs/12-fusejs-search) with MiniSearch (development version), Fuse.js, Lunr.js or Simple-Jekyll-Search. The personal-blog template already uses Fuse.js.
 - Connect an existing [Google Custom Search](./docs/36-google-search) engine, or configure [Algolia](./docs/37-algolia-search) if you want to upload and maintain an external index.
 
 ### Comments and analytics

@@ -12,7 +12,8 @@ const context = read('ai-context.md');
 // Reviewed: automatic theme JSON-LD entities and collection lists (v2.3.0).
 // Reviewed: built-in Algolia query minimum and short-query behavior.
 // Reviewed: post citation setup and version caveat.
-const maxContextBytes = 55800;
+// Reviewed: development local search (MiniSearch provider, shared index and matching rules).
+const maxContextBytes = 56200;
 const contextBytes = Buffer.byteLength(context, 'utf8');
 if (contextBytes > maxContextBytes) {
   throw new Error(`Reviewed context is ${contextBytes} bytes; limit is ${maxContextBytes}. Consolidate facts or explicitly review the budget.`);

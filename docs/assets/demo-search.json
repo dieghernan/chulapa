@@ -1,0 +1,6 @@
+---
+layout: null
+sitemap: false
+---
+{%- comment -%} Index for the search demos, whatever the site's provider. Do not use this file in production. {%- endcomment -%}
+{%- include search/documents.json maxwords=500 -%}

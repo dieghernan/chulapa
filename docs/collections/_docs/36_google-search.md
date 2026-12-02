@@ -11,7 +11,7 @@ Use this guide if you already have a Google Custom Search engine configured for
 your site's public address. Obtain its engine ID from your
 [search engine settings](https://programmablesearchengine.google.com/).
 For search without a service account or external indexing, use
-[Fuse.js](./12-fusejs-search) instead.
+[local search](./12-fusejs-search) with MiniSearch or Fuse.js instead.
 
 To choose a different provider, see [search options in the documentation index](../docs#search).
 

@@ -598,6 +598,8 @@ in a shared layout:
 
 The index appears when a configured series has at least two published members
 with integer orders. A chapter without a title is identified by its filename.
+In the development version, the series index stays out of the local search, so
+search results show each chapter's own text.
 Pages, including the home page, and posts declare their configured series in
 JSON-LD when they have an integer order and the series has a text label. This
 also works for a series with one published member or for a chapter that omits
@@ -1121,8 +1123,9 @@ readable and minified copies.
 **If you have copied a layout or search page into your site, review it when
 updating the theme.** Your copy takes precedence and will not receive updates
 automatically. For working search-page examples, see
-[Lunr](https://github.com/dieghernan/chulapa/blob/main/docs/_pages/demo_searchlunr.html)
-or [Fuse.js](https://github.com/dieghernan/chulapa/blob/main/docs/_pages/demo_searchfusejs.html).
+[MiniSearch](https://github.com/dieghernan/chulapa/blob/main/docs/_pages/demo_searchminisearch.html),
+[Fuse.js](https://github.com/dieghernan/chulapa/blob/main/docs/_pages/demo_searchfusejs.html)
+or [Lunr](https://github.com/dieghernan/chulapa/blob/main/docs/_pages/demo_searchlunr.html).
 
 ### Generated head and footer formatting
 

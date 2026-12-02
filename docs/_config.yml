@@ -169,6 +169,8 @@ navbar:
       url: /demo/search_google
     - title: Search LUNR
       url: /demo/search_lunr
+    - title: Search MiniSearch
+      url: /demo/search_minisearch
     - title: Search Fuse.js
       url: /demo/search_fusejs
     - title: Search Simple Jekyll Search

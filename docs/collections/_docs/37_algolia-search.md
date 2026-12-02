@@ -10,7 +10,7 @@ cloudtag_url: /docs/tags
 Use this guide if you already have an Algolia application/index and maintain
 your site's Jekyll build workflow. Have the application ID, index name, public
 search-only key and separate indexing key ready. For a simpler search without
-an account or index-upload workflow, use [Fuse.js](./12-fusejs-search).
+an account or index-upload workflow, use [local search](./12-fusejs-search) with MiniSearch or Fuse.js.
 
 **Compatibility:** the theme's `jekyll-algolia` indexing plugin is deprecated
 and no longer maintained by Algolia. Check its compatibility with your build

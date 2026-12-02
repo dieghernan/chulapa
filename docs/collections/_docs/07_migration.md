@@ -160,7 +160,8 @@ When upgrading from v2.2.0, check these changes in v2.3.0:
   hashes with the script URLs. See [JavaScript assets and local overrides](./04-layouts#javascript-assets-and-local-overrides).
 - **Copied Fuse.js search pages.** Use the updated adapter and load it as a
   module. Check the order and number of results for your usual queries. See
-  [Fuse.js setup](./12-fusejs-search).
+  [Fuse.js setup](./12-fusejs-search). The development version replaces the
+  adapters with a shared search; see [copied search pages](./12-fusejs-search#copied-search-pages).
 - **Feeds.** Check existing subscriptions at `/atom.xml` and `/rss.xml`.
   If your site already serves a custom `/feed.json` or `/subscribe/`, check
   which content the build publishes at those URLs. See [Publish posts in the
