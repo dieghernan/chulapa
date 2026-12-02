@@ -10,6 +10,9 @@ categories: [skins]
 skin: lux
 og_image: ./assets/img/skinspreview/lux.png
 skin_author: Bootswatch
+series:
+  - id: skin-previews
+    order: 210
 ---
 
 Developed by [Bootswatch](https://bootswatch.com/).

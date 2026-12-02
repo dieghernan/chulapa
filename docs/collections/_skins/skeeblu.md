@@ -10,6 +10,9 @@ categories: [skins]
 skin: skeeblu
 og_image: ./assets/img/skinspreview/skeeblu.png
 skin_author: Tophat Themes
+series:
+  - id: skin-previews
+    order: 330
 ---
 
 Developed by [Tophat Themes](https://themesguide.github.io/top-hat/dist/).

@@ -10,6 +10,9 @@ categories: [skins]
 skin: solar
 og_image: ./assets/img/skinspreview/solar.png
 skin_author: Bootswatch
+series:
+  - id: skin-previews
+    order: 360
 ---
 
 Developed by [Bootswatch](https://bootswatch.com/).

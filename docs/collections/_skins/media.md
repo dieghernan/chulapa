@@ -10,6 +10,9 @@ categories: [skins]
 skin: media
 og_image: ./assets/img/skinspreview/media.png
 skin_author: dieghernan
+series:
+  - id: skin-previews
+    order: 240
 ---
 
 Developed by [dieghernan](https://github.com/dieghernan/).

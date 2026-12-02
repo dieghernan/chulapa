@@ -10,6 +10,9 @@ categories: [skins]
 skin: yeti
 og_image: ./assets/img/skinspreview/yeti.png
 skin_author: Bootswatch
+series:
+  - id: skin-previews
+    order: 450
 ---
 
 Developed by [Bootswatch](https://bootswatch.com/).

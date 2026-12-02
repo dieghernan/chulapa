@@ -10,6 +10,9 @@ categories: [skins]
 skin: monotone
 og_image: ./assets/img/skinspreview/monotone.png
 skin_author: Tophat Themes
+series:
+  - id: skin-previews
+    order: 280
 ---
 
 Developed by [Tophat Themes](https://themesguide.github.io/top-hat/dist/).

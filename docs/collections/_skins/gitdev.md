@@ -10,6 +10,9 @@ categories: [skins]
 skin: gitdev
 og_image: ./assets/img/skinspreview/gitdev.png
 skin_author: dieghernan
+series:
+  - id: skin-previews
+    order: 140
 ---
 
 Developed by [dieghernan](https://github.com/dieghernan/).

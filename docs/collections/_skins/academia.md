@@ -10,6 +10,9 @@ categories: [skins]
 skin: academia
 og_image: ./assets/img/skinspreview/academia.png
 skin_author: dieghernan
+series:
+  - id: skin-previews
+    order: 10
 ---
 
 Developed by [dieghernan](https://github.com/dieghernan/).

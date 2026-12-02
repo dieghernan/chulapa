@@ -10,6 +10,9 @@ categories: [skins]
 skin: navi_current
 og_image: ./assets/img/skinspreview/navi.png
 skin_author: dieghernan
+series:
+  - id: skin-previews
+    order: 290
 ---
 
 Developed by [dieghernan](https://github.com/dieghernan/).

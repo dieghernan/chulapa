@@ -10,6 +10,9 @@ categories: [skins]
 skin: graymor
 og_image: ./assets/img/skinspreview/graymor.png
 skin_author: Tophat Themes
+series:
+  - id: skin-previews
+    order: 160
 ---
 
 Developed by [Tophat Themes](https://themesguide.github.io/top-hat/dist/).

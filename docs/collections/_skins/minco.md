@@ -10,6 +10,9 @@ categories: [skins]
 skin: minco
 og_image: ./assets/img/skinspreview/minco.png
 skin_author: Tophat Themes
+series:
+  - id: skin-previews
+    order: 260
 ---
 
 Developed by [Tophat Themes](https://themesguide.github.io/top-hat/dist/).

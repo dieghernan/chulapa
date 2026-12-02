@@ -10,6 +10,9 @@ categories: [skins]
 skin: minty
 og_image: ./assets/img/skinspreview/minty.png
 skin_author: Bootswatch
+series:
+  - id: skin-previews
+    order: 270
 ---
 
 Developed by [Bootswatch](https://bootswatch.com/).

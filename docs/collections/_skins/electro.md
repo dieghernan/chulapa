@@ -10,6 +10,9 @@ categories: [skins]
 skin: electro
 og_image: ./assets/img/skinspreview/electro.png
 skin_author: Tophat Themes
+series:
+  - id: skin-previews
+    order: 110
 ---
 
 Developed by [Tophat Themes](https://themesguide.github.io/top-hat/dist/).

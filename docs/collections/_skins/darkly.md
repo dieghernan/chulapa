@@ -10,6 +10,9 @@ categories: [skins]
 skin: darkly
 og_image: ./assets/img/skinspreview/darkly.png
 skin_author: Bootswatch
+series:
+  - id: skin-previews
+    order: 90
 ---
 
 Developed by [Bootswatch](https://bootswatch.com/).

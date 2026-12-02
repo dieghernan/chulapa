@@ -10,9 +10,9 @@ permalink: /skins
 
 `cerulean`, `litera` and `pulse` are added in **2.2.0** with their original Bootswatch 4.6.2 implementation. Sites using v2.1.0 need to upgrade to use these skins.
 
-Each image uses the same sample content, so you can compare colors, typography and components. Open a preview for activation instructions and the complete component demo.
+Each image uses the same sample content, so you can compare colors, typography and components. Open a preview for activation instructions and interactive examples. Under **Compare skins**, use **Previous**, **Next** or **Browse all skin previews** to navigate the series.
 
-Preview the documentation site's [current theme](https://dieghernan.github.io/chulapa/skins/current).
+See the same examples in the [documentation site's current skin]({{ '/skins/current' | relative_url }}).
 
 {% assign alldocs = site.documents | where_exp: "item", "item.collection == 'skins'" | sort: "date" | reverse %}
 

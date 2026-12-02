@@ -10,6 +10,9 @@ categories: [skins]
 skin: flatly
 og_image: ./assets/img/skinspreview/flatly.png
 skin_author: Bootswatch
+series:
+  - id: skin-previews
+    order: 120
 ---
 
 Developed by [Bootswatch](https://bootswatch.com/).

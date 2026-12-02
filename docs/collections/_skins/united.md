@@ -10,6 +10,9 @@ categories: [skins]
 skin: united
 og_image: ./assets/img/skinspreview/united.png
 skin_author: Bootswatch
+series:
+  - id: skin-previews
+    order: 420
 ---
 
 Developed by [Bootswatch](https://bootswatch.com/).

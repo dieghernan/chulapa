@@ -11,6 +11,9 @@ categories: [skins]
 skin: deeply
 og_image: ./assets/img/skinspreview/deeply.png
 skin_author: Tophat Themes
+series:
+  - id: skin-previews
+    order: 100
 ---
 
 Developed by [Tophat Themes](https://themesguide.github.io/top-hat/dist/).

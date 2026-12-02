@@ -10,6 +10,9 @@ categories: [skins]
 skin: twitter-dim
 og_image: ./assets/img/skinspreview/twitter-dim.png
 skin_author: dieghernan
+series:
+  - id: skin-previews
+    order: 400
 ---
 
 Developed by [dieghernan](https://github.com/dieghernan/).

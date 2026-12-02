@@ -16,8 +16,9 @@ unrelated settings; do not add a second `chulapa-skin` section.
 
 ## Set the skin name
 
-Choose a design from the [skin previews](../skins). Use its exact lowercase
-name, then change the existing entry, for example:
+Choose a design from the [skin previews](../skins). Open a preview and use
+**Compare skins** to see how the same components look in other skins. Use the
+exact lowercase skin name, then change the existing entry, for example:
 
 ```yaml
 chulapa-skin:

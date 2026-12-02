@@ -10,6 +10,9 @@ categories: [skins]
 skin: focal
 og_image: ./assets/img/skinspreview/focal.png
 skin_author: dieghernan
+series:
+  - id: skin-previews
+    order: 130
 ---
 
 Developed by [dieghernan](https://github.com/dieghernan/).

@@ -10,6 +10,9 @@ categories: [skins]
 skin: hootstrap
 og_image: ./assets/img/skinspreview/hootstrap.png
 skin_author: Themes.guide
+series:
+  - id: skin-previews
+    order: 170
 ---
 
 Developed by [Themes.guide](http://themes.guide/).

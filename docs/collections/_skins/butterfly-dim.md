@@ -10,6 +10,9 @@ categories: [skins]
 skin: butterfly-dim
 og_image: ./assets/img/skinspreview/butterfly-dim.png
 skin_author: dieghernan
+series:
+  - id: skin-previews
+    order: 40
 ---
 
 Developed by [dieghernan](https://github.com/dieghernan/).

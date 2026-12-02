@@ -141,9 +141,31 @@ Dir.mktmpdir("chulapa-install-") do |work|
   last_part = Nokogiri::HTML(File.read(File.join(docs_config["destination"], "docs/59-photo-page-tutorial.html")))
   last_controls = last_part.at_css(".chulapa-series-controls")
   raise "Last part must disable Next" unless last_controls.at_css("button[disabled]")&.text&.strip == "Next"
-  skin_preview = Nokogiri::HTML(File.read(File.join(docs_config["destination"], "skins/chulapa.html")))
-  unless skin_preview.at_css('#series-example + div .chulapa-series-index nav[aria-label="Site identity and content"]')
-    raise "Chulapa skin preview is missing the series widget"
+  skin_paths = Dir.glob(File.join(docs_source, "collections/_skins/*.md")).map do |path|
+    "/skins/#{File.basename(path, ".md")}"
+  end.sort
+  baseurl = docs_config.fetch("baseurl")
+  skin_paths.each_with_index do |path, position|
+    skin_preview = Nokogiri::HTML(File.read(File.join(docs_config["destination"], "#{path.delete_prefix('/')}.html")))
+    widgets = skin_preview.css(".chulapa-series")
+    raise "Expected one series widget on #{path}" unless widgets.size == 1
+    widget = widgets.first
+    index = widget.at_css('.chulapa-series-index nav[aria-label="Skin previews"]')
+    raise "Missing skin preview index on #{path}" unless index
+    chapters = index.css("ol li")
+    actual_paths = chapters.map { |chapter| chapter.at_css("a")&.[]("href") }
+    expected_paths = skin_paths.map { |skin_path| "#{baseurl}#{skin_path}" }
+    expected_paths[position] = nil
+    raise "Incorrect chapter list on #{path}" unless actual_paths == expected_paths && chapters[position].at_css('[aria-current="page"]')
+    neighbors = [position - 1, position + 1].select { |i| i.between?(0, skin_paths.size - 1) }
+    controls = widget.at_css(".chulapa-series-controls")
+    raise "Incorrect previous/next on #{path}" unless controls.css("a").map { |link| link["href"] } == neighbors.map { |i| "#{baseurl}#{skin_paths[i]}" }
+    raise "Incorrect disabled navigation on #{path}" unless controls.css("button[disabled]").size == 2 - neighbors.size
+    progress = controls.at_css("progress")
+    raise "Incorrect series progress on #{path}" unless [progress["value"], progress["max"]] == [(position + 1).to_s, skin_paths.size.to_s]
+    %w[[data-photoswipe-gallery="masonry"] [data-photoswipe-gallery="carousel"] #video-preview #skin-leaflet-map #spotify-embeds #mermaid-examples .footnotes].each do |selector|
+      raise "Missing #{selector} on #{path}" unless skin_preview.at_css(selector)
+    end
   end
   videos = docs_page.css('[itemscope][itemtype="https://schema.org/VideoObject"]')
   raise "Documentation videos missing" unless videos.size == 5

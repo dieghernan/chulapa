@@ -10,6 +10,9 @@ categories: [skins]
 skin: journal
 og_image: ./assets/img/skinspreview/journal.png
 skin_author: Bootswatch
+series:
+  - id: skin-previews
+    order: 180
 ---
 
 Developed by [Bootswatch](https://bootswatch.com/).

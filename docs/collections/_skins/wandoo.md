@@ -10,6 +10,9 @@ categories: [skins]
 skin: wandoo
 og_image: ./assets/img/skinspreview/wandoo.png
 skin_author: Tophat Themes
+series:
+  - id: skin-previews
+    order: 440
 ---
 
 Developed by [Tophat Themes](https://themesguide.github.io/top-hat/dist/).

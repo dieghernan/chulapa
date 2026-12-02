@@ -10,6 +10,9 @@ categories: [skins]
 skin: butterfly-dark
 og_image: ./assets/img/skinspreview/butterfly-dark.png
 skin_author: dieghernan
+series:
+  - id: skin-previews
+    order: 30
 ---
 
 Developed by [dieghernan](https://github.com/dieghernan/).

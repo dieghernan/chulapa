@@ -10,6 +10,9 @@ categories: [skins]
 skin: cerulean
 og_image: ./assets/img/skinspreview/cerulean.png
 skin_author: Bootswatch
+series:
+  - id: skin-previews
+    order: 50
 ---
 
 Developed by [Bootswatch](https://bootswatch.com/cerulean/). Added in **2.2.0** using the original [Bootswatch 4.6.2 Sass](https://github.com/thomaspark/bootswatch/tree/v4.6.2/dist/cerulean).

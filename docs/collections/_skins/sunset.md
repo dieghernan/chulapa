@@ -11,6 +11,9 @@ categories: [skins]
 skin: sunset
 og_image: ./assets/img/skinspreview/sunset.png
 skin_author: Tophat Themes
+series:
+  - id: skin-previews
+    order: 370
 ---
 
 Developed by [Tophat Themes](https://themesguide.github.io/top-hat/dist/).

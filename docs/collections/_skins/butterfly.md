@@ -10,6 +10,9 @@ categories: [skins]
 skin: butterfly
 og_image: ./assets/img/skinspreview/butterfly.png
 skin_author: dieghernan
+series:
+  - id: skin-previews
+    order: 20
 ---
 
 Developed by [dieghernan](https://github.com/dieghernan/).

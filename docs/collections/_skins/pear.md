@@ -10,6 +10,9 @@ categories: [skins]
 skin: pear
 og_image: ./assets/img/skinspreview/pear.png
 skin_author: dieghernan
+series:
+  - id: skin-previews
+    order: 300
 ---
 
 Developed by [dieghernan](https://github.com/dieghernan/).

@@ -10,6 +10,9 @@ categories: [skins]
 skin: lymcha
 og_image: ./assets/img/skinspreview/lymcha.png
 skin_author: Tophat Themes
+series:
+  - id: skin-previews
+    order: 220
 ---
 
 Developed by [Tophat Themes](https://themesguide.github.io/top-hat/dist/).

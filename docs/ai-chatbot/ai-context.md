@@ -129,12 +129,12 @@ Font imports remain. Google Fonts failure falls back; switching needs complete s
 ## Changing skins and colors
 Source: https://dieghernan.github.io/chulapa/docs/22-choose-skin
 Source: https://dieghernan.github.io/chulapa/docs/23-change-color
-In _config.yml change skin inside the existing chulapa-skin mapping; preserve vars/highlight:
+Edit _config.yml:
 ```yaml
 chulapa-skin:
   skin: journal
 ```
-Never use root-level skin or scalar chulapa-skin. Preserve settings; no duplicates. Restart Jekyll, publish and verify. Preview does not save.
+Edit the existing mapping to preserve vars/highlight. No root-level skin, scalar chulapa-skin or duplicate keys. Restart Jekyll.
 ## Changing fonts and highlighting
 Source: https://dieghernan.github.io/chulapa/docs/24-change-fonts
 Source: https://dieghernan.github.io/chulapa/docs/25-code-highlighting
@@ -152,15 +152,16 @@ chulapa-skin:
     primary: "#800080"
 ```
 Never nest autothemer inside vars. Preserve current skin unless asked. none has no palette. Omit/false disables later step; skin: auto independently imports the generator.
-Custom CSS: assets/css/custom.scss needs empty YAML front matter; loads after theme, subject to specificity. Review overrides on upgrade.
+assets/css/custom.scss needs empty front matter. Loads after theme; specificity applies.
 Skin: _sass/skins/NAME.scss contains SCSS ($primary: #285d70 !default;), not YAML. Set skin: NAME in _config.yml. !default permits overrides. Never import Bootstrap/grid in a site skin: the theme does it. Codeply needs its existing imports; put SCSS above them. Translate to vars without $/semicolon; quote hex. Codeply panels: INDEX/CLASSICNAVBARDEMO; Autothemer markers. Sunset palette/font omits CSS.
 v2.2.0 selector hides focus; local CSS or disable if needed. v2.3.0: focus, nav, link states, badges, outlines and card text/links in 16 dieghernan skins (Listen Primary matches button text). Nav defaults adapt to configured bg; explicit text/custom semantic colors win; third-party unchanged. Not v2.2.0; no WCAG guarantee. /docs/48-accessibility-reference.
 
 ## Available skins
 Source: https://dieghernan.github.io/chulapa/skins
+Compare skins: Previous, Next and Browse all skin previews. Preview does not save.
 Named skins: academia,cerulean,litera,pulse,butterfly,butterfly-dark,butterfly-dim,chulapa,cyborg,dark-bg,darkly,deeply,electro,flatly,focal,gitdev,gitdev-dark,graymor,hootstrap,journal,listen,lux,lymcha,materia,media,mickie,minco,minty,monotone,navi,pear,preptor,skeeblu,sketchy,slate,solar,sunset,towards,twitter,twitter-dim,twitter-lights-out,united,universal,wandoo,yeti.
 auto/none special; current not a skin.
-cerulean/litera/pulse: 2.2.0 only; retain original Bootswatch 4.6.2 palettes/typography/components and contrast limits. Not included in AA adjustments; vars still override. /docs/23-change-color#original-bootswatch-skins.
+cerulean/litera/pulse since 2.2.0: original Bootswatch 4.6.2 palettes/typography/components and contrast limits. Not included in AA adjustments. vars override. /docs/23-change-color#original-bootswatch-skins.
 ## Layouts
 Series (v2.3.0): site series maps IDs to labels with meaningful text and optional part_label (Part) and index_label (Series index). Visible labels render Markdown and HTML from trusted site configuration; accessible names and JSON-LD use plain text. Page series list: {id, order} with integer order, one entry per ID. Repeated IDs: first integer order; chapter ties sort by URL. Include snippets/series-chapters.html for navigation with 2+ published members. JSON-LD membership is automatic, including on the home page and for single-member series. /docs/04-layouts#series-navigation
 Source: https://dieghernan.github.io/chulapa/docs/04-layouts

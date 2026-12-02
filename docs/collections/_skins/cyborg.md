@@ -10,6 +10,9 @@ categories: [skins]
 skin: cyborg
 og_image: ./assets/img/skinspreview/cyborg.png
 skin_author: Bootswatch
+series:
+  - id: skin-previews
+    order: 80
 ---
 
 Developed by [Bootswatch](https://bootswatch.com/).

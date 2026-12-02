@@ -10,6 +10,9 @@ categories: [skins]
 skin: twitter-lights-out
 og_image: ./assets/img/skinspreview/twitter-lights-out.png
 skin_author: dieghernan
+series:
+  - id: skin-previews
+    order: 410
 ---
 
 Developed by [dieghernan](https://github.com/dieghernan/).

@@ -272,6 +272,10 @@ series:
     label: Maintenance and troubleshooting
   component-demos:
     label: Component demos
+  skin-previews:
+    label: Skin previews
+    part_label: Preview
+    index_label: Browse all skin previews
 
 permalink: /:year:month:day_:title
 # D.3. Front matter defaults
@@ -349,7 +353,6 @@ defaults:
     related_label: '<p><i class="fa-solid fa-right-left"></i></p>'
     show_random: true
     random_label: '<p><i class="fa-solid fa-shuffle"></i></p>'
-    show_bottomnavs: true
     show_author: true
     show_toc: true
     show_sidetoc: true

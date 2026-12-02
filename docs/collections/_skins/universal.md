@@ -12,6 +12,9 @@ skin: universal
 og_image: ./assets/img/skinspreview/universal.png
 skin_author: Bootstrapious
 skin_adapter: dieghernan
+series:
+  - id: skin-previews
+    order: 430
 ---
 
 <!-- FIXME: Restore the Bootstrapious attribution link when its site has a valid TLS certificate. -->

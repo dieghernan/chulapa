@@ -10,6 +10,9 @@ categories: [skins]
 skin: listen
 og_image: ./assets/img/skinspreview/listen.png
 skin_author: dieghernan
+series:
+  - id: skin-previews
+    order: 190
 ---
 
 Developed by [dieghernan](https://github.com/dieghernan/).

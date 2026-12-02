@@ -10,6 +10,9 @@ categories: [skins]
 skin: twitter
 og_image: ./assets/img/skinspreview/twitter.png
 skin_author: dieghernan
+series:
+  - id: skin-previews
+    order: 390
 ---
 
 Developed by [dieghernan](https://github.com/dieghernan/).

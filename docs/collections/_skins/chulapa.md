@@ -10,6 +10,9 @@ categories: [skins]
 skin: chulapa
 og_image: ./assets/img/skinspreview/chulapa.png
 skin_author: dieghernan
+series:
+  - id: skin-previews
+    order: 60
 ---
 
 Developed by [dieghernan](https://github.com/dieghernan/).

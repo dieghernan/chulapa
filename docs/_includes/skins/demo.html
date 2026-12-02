@@ -1,5 +1,17 @@
-{% assign series_example = site.docs | where: "url", "/docs/14-site-details" | first %}
-{% include snippets/bootstrapdemo.html series_example=series_example series_id="site-content" %}
+<h2 id="series-example">Compare skins</h2>
+{% include snippets/series-chapters.html %}
+
+{% include snippets/bootstrapdemo.html %}
+
+<h3 id="image-gallery">Image gallery</h3>
+<p>Open any image to try PhotoSwipe.</p>
+{% include snippets/masonry.html internal="gallery" index_sort="basename" index_sort_asc=true index_items=3 photoswipe=true %}
+
+<h3 id="image-carousel">Image carousel</h3>
+{% include snippets/carousel.html internal="gallery" index_sort="basename" index_sort_asc=true index_items=3 interval=0 controls=true indicators=true photoswipe=true %}
+
+<h3 id="video-preview">Video</h3>
+{% include snippets/video.html provider="youtube" id="1hXYuWTWVww" name="Menorca - Isla Bonita" %}
 
 <h3 id="spotify-embeds">Spotify embeds</h3>
 <div class="bs-component">
@@ -88,3 +100,12 @@ sequenceDiagram
     end
   end
 ```
+
+### Footnotes
+
+Follow the note number, then use the return link to get back to this sentence.[^skin-preview]
+
+[^skin-preview]: Each preview uses the same component examples so you can compare their appearance.
+
+[Explore the Kitchen Sink]({{ '/demo/15-kitchen-sink' | relative_url }}) for
+post features such as author profiles, citations and equations.

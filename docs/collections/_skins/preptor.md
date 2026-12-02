@@ -10,6 +10,9 @@ categories: [skins]
 skin: preptor
 og_image: ./assets/img/skinspreview/preptor.png
 skin_author: Tophat Themes
+series:
+  - id: skin-previews
+    order: 310
 ---
 
 Developed by [Tophat Themes](https://themesguide.github.io/top-hat/dist/).

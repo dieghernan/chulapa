@@ -830,6 +830,13 @@
     "expected": "From v2.3.0: assets/sitemap.txt publishes /sitemap.txt under baseurl without an extra plugin or flag. Absolute canonical URLs, output collections then HTML pages; sitemap false excludes either. canonical_url overrides apply unlike jekyll-sitemap XML actual URLs. No automatic noindex filtering, deduplication or image/static asset listing. Verify published URLs and submit full text sitemap URL if supported; no guaranteed indexing."
   },
   {
+    "id": "compare-skin-previews",
+    "section": "skins",
+    "doc": "../_pages/skins.md",
+    "question": "Can I compare two Chulapa skins without editing my site's configuration?",
+    "expected": "Link https://dieghernan.github.io/chulapa/skins. Open a preview, then use Previous, Next or Browse all skin previews under Compare skins. Each preview uses the same component examples. Browsing does not change your site."
+  },
+  {
     "id": "fuse-module-upgrade-development",
     "section": "search",
     "doc": "12_fusejs-search.md",
