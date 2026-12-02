@@ -6,7 +6,7 @@
     <!-- MIT License -->
     <!-- Docs: https://dieghernan.github.io/chulapa -->
     <!-- Repo: https://github.com/dieghernan/chulapa -->
-    <!-- Page build 2026-12-01 -->
+    <!-- Page build 2026-12-02 -->
     <!-- Jekyll Version 4.4.1 -->
     <!-- Google structured data -->
     <script type="application/ld+json">
@@ -22,7 +22,7 @@
           "@id": "https://dieghernan.github.io/chulapa/docs/34-lunr-search#primaryimage",
           "url": "https://dieghernan.github.io/chulapa/assets/img/site/banner-docs.png"
         },
-        "description": "Configure local search on an existing site - Use search.provider: lunr in _config.yml to enable Lunr.js. The index is built with your site. See the Lunr.js demo.",
+        "description": "Configure local search on an existing site - Use search.provider: lunr in _config.yml to enable Lunr.js. The search index is built with your site, and the browser loads Lunr.js the first time a visitor searches. See the Lunr.js demo.",
         "inLanguage": "en-US",
         "headline": "Enable Lunr.js search",
         "image": "https://dieghernan.github.io/chulapa/assets/img/site/banner-docs.png",
@@ -106,7 +106,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
     <meta name="author" content="dieghernan" >
     <meta name="copyright" content="dieghernan" >
-    <meta name="description" content="Configure local search on an existing site - Use search.provider: lunr in _config.yml to enable Lunr.js. The index is built with your site. See the Lunr.js demo.">
+    <meta name="description" content="Configure local search on an existing site - Use search.provider: lunr in _config.yml to enable Lunr.js. The search index is built with your site, and the browser loads Lunr.js the first time a visitor searches. See the Lunr.js demo.">
     <meta name="thumbnail" content="https://dieghernan.github.io/chulapa/assets/img/site/banner-docs.png" >
     <meta name="robots" content="index, follow">
     <!-- OpenGraph -->
@@ -114,12 +114,12 @@
     <meta property="og:site_name" content="Chulapa" >
     <meta property="og:url" content="https://dieghernan.github.io/chulapa/docs/34-lunr-search" >
     <meta property="og:type" content="website" >
-    <meta property="og:description" content="Configure local search on an existing site - Use search.provider: lunr in _config.yml to enable Lunr.js. The index is built with your site. See the Lunr.js demo." >
+    <meta property="og:description" content="Configure local search on an existing site - Use search.provider: lunr in _config.yml to enable Lunr.js. The search index is built with your site, and the browser loads Lunr.js the first time a visitor searches. See the Lunr.js demo." >
     <meta property="og:locale" content="en_US">
     <meta property="og:image" content="https://dieghernan.github.io/chulapa/assets/img/site/banner-docs.png" >
     <!-- Twitter/X Cards -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:description" content="Configure local search on an existing site - Use search.provider: lunr in _config.yml to enable Lunr.js. The index is built with your site. See the Lunr.js demo.">
+    <meta name="twitter:description" content="Configure local search on an existing site - Use search.provider: lunr in _config.yml to enable Lunr.js. The search index is built with your site, and the browser loads Lunr.js the first time a visitor searches. See the Lunr.js demo.">
     <meta name="twitter:site" content="@dhernangomez" >
     <!-- start custom head snippets -->
     <!-- this script is inserted before the css stylesheet -->
@@ -187,6 +187,7 @@
          <li class="nav-item"><a class="nav-link" href="https://dieghernan.github.io/chulapa/demo/category">Category Cloud (single)</a></li>
          <li class="nav-item"><a class="nav-link" href="https://dieghernan.github.io/chulapa/demo/search_google">Search Google CSE</a></li>
          <li class="nav-item"><a class="nav-link" href="https://dieghernan.github.io/chulapa/demo/search_lunr">Search LUNR</a></li>
+         <li class="nav-item"><a class="nav-link" href="https://dieghernan.github.io/chulapa/demo/search_minisearch">Search MiniSearch</a></li>
          <li class="nav-item"><a class="nav-link" href="https://dieghernan.github.io/chulapa/demo/search_fusejs">Search Fuse.js</a></li>
          <li class="nav-item"><a class="nav-link" href="https://dieghernan.github.io/chulapa/demo/search_simple">Search Simple Jekyll Search</a></li>
          <li class="nav-item"><a class="nav-link" href="https://dieghernan.github.io/chulapa/demo/13-mermaid">Mermaid diagrams</a></li>
@@ -218,7 +219,7 @@
 				</li><li class="nav-item my-0 py-1">
 					<a class="nav-link px-3 py-1" href="https://dieghernan.github.io/chulapa/skins">Skins</a>
 				</li><li class="nav-item dropdown my-0 py-1"><button type="button" class="nav-link dropdown-toggle px-3 py-1 " id="Demos" data-toggle="dropdown" aria-expanded="false">Demos</button>
-					<div class="dropdown-menu dropdown-menu-right text-center rounded-0 pr-4" role="group" aria-labelledby="Demos"><a class="dropdown-item nav-link d-block px-3 small " href="https://dieghernan.github.io/chulapa/demo">Index </a><a class="dropdown-item nav-link d-block px-3 small " href="https://dieghernan.github.io/chulapa/demo/archive">Archive (all) </a><a class="dropdown-item nav-link d-block px-3 small " href="https://dieghernan.github.io/chulapa/demo/tags">Tag Cloud (2 cols) </a><a class="dropdown-item nav-link d-block px-3 small " href="https://dieghernan.github.io/chulapa/demo/category">Category Cloud (single) </a><a class="dropdown-item nav-link d-block px-3 small " href="https://dieghernan.github.io/chulapa/demo/search_google">Search Google CSE </a><a class="dropdown-item nav-link d-block px-3 small " href="https://dieghernan.github.io/chulapa/demo/search_lunr">Search LUNR </a><a class="dropdown-item nav-link d-block px-3 small " href="https://dieghernan.github.io/chulapa/demo/search_fusejs">Search Fuse.js </a><a class="dropdown-item nav-link d-block px-3 small " href="https://dieghernan.github.io/chulapa/demo/search_simple">Search Simple Jekyll Search </a><a class="dropdown-item nav-link d-block px-3 small " href="https://dieghernan.github.io/chulapa/demo/13-mermaid">Mermaid diagrams </a><a class="dropdown-item nav-link d-block px-3 small " href="https://dieghernan.github.io/chulapa/demo/14-photoswipe">PhotoSwipe </a><a class="dropdown-item nav-link d-block px-3 small " href="https://dieghernan.github.io/chulapa/demo/15-kitchen-sink">Kitchen Sink </a><a class="dropdown-item nav-link d-block px-3 small " href="https://dieghernan.github.io/chulapa/demo/minimal-header">Minimal with header </a><a class="dropdown-item nav-link d-block px-3 small " href="https://dieghernan.github.io/chulapa/demo/classic-navbar">Classic Navbar </a></div>
+					<div class="dropdown-menu dropdown-menu-right text-center rounded-0 pr-4" role="group" aria-labelledby="Demos"><a class="dropdown-item nav-link d-block px-3 small " href="https://dieghernan.github.io/chulapa/demo">Index </a><a class="dropdown-item nav-link d-block px-3 small " href="https://dieghernan.github.io/chulapa/demo/archive">Archive (all) </a><a class="dropdown-item nav-link d-block px-3 small " href="https://dieghernan.github.io/chulapa/demo/tags">Tag Cloud (2 cols) </a><a class="dropdown-item nav-link d-block px-3 small " href="https://dieghernan.github.io/chulapa/demo/category">Category Cloud (single) </a><a class="dropdown-item nav-link d-block px-3 small " href="https://dieghernan.github.io/chulapa/demo/search_google">Search Google CSE </a><a class="dropdown-item nav-link d-block px-3 small " href="https://dieghernan.github.io/chulapa/demo/search_lunr">Search LUNR </a><a class="dropdown-item nav-link d-block px-3 small " href="https://dieghernan.github.io/chulapa/demo/search_minisearch">Search MiniSearch </a><a class="dropdown-item nav-link d-block px-3 small " href="https://dieghernan.github.io/chulapa/demo/search_fusejs">Search Fuse.js </a><a class="dropdown-item nav-link d-block px-3 small " href="https://dieghernan.github.io/chulapa/demo/search_simple">Search Simple Jekyll Search </a><a class="dropdown-item nav-link d-block px-3 small " href="https://dieghernan.github.io/chulapa/demo/13-mermaid">Mermaid diagrams </a><a class="dropdown-item nav-link d-block px-3 small " href="https://dieghernan.github.io/chulapa/demo/14-photoswipe">PhotoSwipe </a><a class="dropdown-item nav-link d-block px-3 small " href="https://dieghernan.github.io/chulapa/demo/15-kitchen-sink">Kitchen Sink </a><a class="dropdown-item nav-link d-block px-3 small " href="https://dieghernan.github.io/chulapa/demo/minimal-header">Minimal with header </a><a class="dropdown-item nav-link d-block px-3 small " href="https://dieghernan.github.io/chulapa/demo/classic-navbar">Classic Navbar </a></div>
 				</li><li class="nav-item dropdown my-0 py-1"><button type="button" class="nav-link dropdown-toggle px-3 py-1 " id="About" data-toggle="dropdown" aria-expanded="false">About</button>
 					<div class="dropdown-menu dropdown-menu-right text-center rounded-0 pr-4" role="group" aria-labelledby="About"><a class="dropdown-item nav-link d-block px-3 small " href="https://dieghernan.github.io/chulapa/license">License </a><a class="dropdown-item nav-link d-block px-3 small " href="https://dieghernan.github.io/chulapa/showcase">Showcase </a><a class="dropdown-item nav-link d-block px-3 small " href="https://dieghernan.github.io/chulapa/contribute">Contribute </a><a class="dropdown-item nav-link d-block px-3 small " href="https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md">Changelog </a></div>
 				</li><li class="nav-item my-0 py-1">
@@ -273,13 +274,20 @@
 			<ul class="nav flex-column" id="sidetoc"><li class="nav-item nav d-block"><a href="#configure-the-provider-and-page" class="nav-link">Configure the provider and page</a></li><li class="nav-item nav d-block"><a href="#publish-and-verify" class="nav-link">Publish and verify</a></li></ul>
 		</nav>   
 	</div>
-			<div class="e-content"><p>Use <code class="language-plaintext highlighter-rouge">search.provider: lunr</code> in <code class="language-plaintext highlighter-rouge">_config.yml</code> to enable Lunr.js. The index
-is built with your site. See the <a href="../demo/search_lunr">Lunr.js demo</a>.</p><h2 id="configure-the-provider-and-page">Configure the provider and page<a href="#configure-the-provider-and-page" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Configure the provider and page</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
+			<div class="e-content"><p>Use <code class="language-plaintext highlighter-rouge">search.provider: lunr</code> in <code class="language-plaintext highlighter-rouge">_config.yml</code> to enable Lunr.js. The search
+index is built with your site, and the browser loads Lunr.js the first time a
+visitor searches. See the <a href="../demo/search_lunr">Lunr.js demo</a>.</p>
+<p class="alert alert-info p-3 mx-2 mb-3">Lunr.js is no longer maintained upstream, so the theme keeps it for existing
+sites and only fixes errors. For a new search, we recommend MiniSearch
+(development version) or Fuse.js, which require every word to match and ignore
+accents. To switch, change <code class="language-plaintext highlighter-rouge">provider: lunr</code> to <code class="language-plaintext highlighter-rouge">minisearch</code> or <code class="language-plaintext highlighter-rouge">fusejs</code> and
+keep your search page.</p><h2 id="configure-the-provider-and-page">Configure the provider and page<a href="#configure-the-provider-and-page" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Configure the provider and page</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Follow <a href="./12-fusejs-search#configure-the-search-page">Enable local search</a>.
 Use <code class="language-plaintext highlighter-rouge">provider: lunr</code> in that example and keep your existing search URL.</p><h2 id="publish-and-verify">Publish and verify<a href="#publish-and-verify" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Publish and verify</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Follow <a href="./12-fusejs-search#check-a-result">Check a result</a> to test the
-published index. See the <a href="./02-config#search-engines">search reference</a>
-for word limits and attribution.</p>
+published index. See <a href="./12-fusejs-search#how-results-match">how results match</a>
+and the <a href="./02-config#search-engines">search reference</a> for word limits and
+attribution.</p>
 </div></article>
 		</div>
 	</div>

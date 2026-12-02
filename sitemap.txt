@@ -149,6 +149,7 @@ https://dieghernan.github.io/chulapa/demo/minimal-header
 https://dieghernan.github.io/chulapa/demo/search_fusejs
 https://dieghernan.github.io/chulapa/demo/search_google
 https://dieghernan.github.io/chulapa/demo/search_lunr
+https://dieghernan.github.io/chulapa/demo/search_minisearch
 https://dieghernan.github.io/chulapa/demo/search_simple
 https://dieghernan.github.io/chulapa/demo/tags
 https://dieghernan.github.io/chulapa/docs

@@ -6,7 +6,7 @@
     <!-- MIT License -->
     <!-- Docs: https://dieghernan.github.io/chulapa -->
     <!-- Repo: https://github.com/dieghernan/chulapa -->
-    <!-- Page build 2026-12-01 -->
+    <!-- Page build 2026-12-02 -->
     <!-- Jekyll Version 4.4.1 -->
     <!-- Google structured data -->
     <script type="application/ld+json">
@@ -22,7 +22,7 @@
           "@id": "https://dieghernan.github.io/chulapa/docs/12-fusejs-search#primaryimage",
           "url": "https://dieghernan.github.io/chulapa/assets/img/site/banner-docs.png"
         },
-        "description": "Add a search page to an existing site - Configure Fuse.js, Lunr.js or Simple-Jekyll-Search and verify the published index.",
+        "description": "Add a search page to an existing site - Configure MiniSearch, Fuse.js, Lunr.js or Simple-Jekyll-Search and verify the published index.",
         "inLanguage": "en-US",
         "headline": "Enable local search",
         "image": "https://dieghernan.github.io/chulapa/assets/img/site/banner-docs.png",
@@ -106,7 +106,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
     <meta name="author" content="dieghernan" >
     <meta name="copyright" content="dieghernan" >
-    <meta name="description" content="Add a search page to an existing site - Configure Fuse.js, Lunr.js or Simple-Jekyll-Search and verify the published index.">
+    <meta name="description" content="Add a search page to an existing site - Configure MiniSearch, Fuse.js, Lunr.js or Simple-Jekyll-Search and verify the published index.">
     <meta name="thumbnail" content="https://dieghernan.github.io/chulapa/assets/img/site/banner-docs.png" >
     <meta name="robots" content="index, follow">
     <!-- OpenGraph -->
@@ -114,12 +114,12 @@
     <meta property="og:site_name" content="Chulapa" >
     <meta property="og:url" content="https://dieghernan.github.io/chulapa/docs/12-fusejs-search" >
     <meta property="og:type" content="website" >
-    <meta property="og:description" content="Add a search page to an existing site - Configure Fuse.js, Lunr.js or Simple-Jekyll-Search and verify the published index." >
+    <meta property="og:description" content="Add a search page to an existing site - Configure MiniSearch, Fuse.js, Lunr.js or Simple-Jekyll-Search and verify the published index." >
     <meta property="og:locale" content="en_US">
     <meta property="og:image" content="https://dieghernan.github.io/chulapa/assets/img/site/banner-docs.png" >
     <!-- Twitter/X Cards -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:description" content="Add a search page to an existing site - Configure Fuse.js, Lunr.js or Simple-Jekyll-Search and verify the published index.">
+    <meta name="twitter:description" content="Add a search page to an existing site - Configure MiniSearch, Fuse.js, Lunr.js or Simple-Jekyll-Search and verify the published index.">
     <meta name="twitter:site" content="@dhernangomez" >
     <!-- start custom head snippets -->
     <!-- this script is inserted before the css stylesheet -->
@@ -187,6 +187,7 @@
          <li class="nav-item"><a class="nav-link" href="https://dieghernan.github.io/chulapa/demo/category">Category Cloud (single)</a></li>
          <li class="nav-item"><a class="nav-link" href="https://dieghernan.github.io/chulapa/demo/search_google">Search Google CSE</a></li>
          <li class="nav-item"><a class="nav-link" href="https://dieghernan.github.io/chulapa/demo/search_lunr">Search LUNR</a></li>
+         <li class="nav-item"><a class="nav-link" href="https://dieghernan.github.io/chulapa/demo/search_minisearch">Search MiniSearch</a></li>
          <li class="nav-item"><a class="nav-link" href="https://dieghernan.github.io/chulapa/demo/search_fusejs">Search Fuse.js</a></li>
          <li class="nav-item"><a class="nav-link" href="https://dieghernan.github.io/chulapa/demo/search_simple">Search Simple Jekyll Search</a></li>
          <li class="nav-item"><a class="nav-link" href="https://dieghernan.github.io/chulapa/demo/13-mermaid">Mermaid diagrams</a></li>
@@ -218,7 +219,7 @@
 				</li><li class="nav-item my-0 py-1">
 					<a class="nav-link px-3 py-1" href="https://dieghernan.github.io/chulapa/skins">Skins</a>
 				</li><li class="nav-item dropdown my-0 py-1"><button type="button" class="nav-link dropdown-toggle px-3 py-1 " id="Demos" data-toggle="dropdown" aria-expanded="false">Demos</button>
-					<div class="dropdown-menu dropdown-menu-right text-center rounded-0 pr-4" role="group" aria-labelledby="Demos"><a class="dropdown-item nav-link d-block px-3 small " href="https://dieghernan.github.io/chulapa/demo">Index </a><a class="dropdown-item nav-link d-block px-3 small " href="https://dieghernan.github.io/chulapa/demo/archive">Archive (all) </a><a class="dropdown-item nav-link d-block px-3 small " href="https://dieghernan.github.io/chulapa/demo/tags">Tag Cloud (2 cols) </a><a class="dropdown-item nav-link d-block px-3 small " href="https://dieghernan.github.io/chulapa/demo/category">Category Cloud (single) </a><a class="dropdown-item nav-link d-block px-3 small " href="https://dieghernan.github.io/chulapa/demo/search_google">Search Google CSE </a><a class="dropdown-item nav-link d-block px-3 small " href="https://dieghernan.github.io/chulapa/demo/search_lunr">Search LUNR </a><a class="dropdown-item nav-link d-block px-3 small " href="https://dieghernan.github.io/chulapa/demo/search_fusejs">Search Fuse.js </a><a class="dropdown-item nav-link d-block px-3 small " href="https://dieghernan.github.io/chulapa/demo/search_simple">Search Simple Jekyll Search </a><a class="dropdown-item nav-link d-block px-3 small " href="https://dieghernan.github.io/chulapa/demo/13-mermaid">Mermaid diagrams </a><a class="dropdown-item nav-link d-block px-3 small " href="https://dieghernan.github.io/chulapa/demo/14-photoswipe">PhotoSwipe </a><a class="dropdown-item nav-link d-block px-3 small " href="https://dieghernan.github.io/chulapa/demo/15-kitchen-sink">Kitchen Sink </a><a class="dropdown-item nav-link d-block px-3 small " href="https://dieghernan.github.io/chulapa/demo/minimal-header">Minimal with header </a><a class="dropdown-item nav-link d-block px-3 small " href="https://dieghernan.github.io/chulapa/demo/classic-navbar">Classic Navbar </a></div>
+					<div class="dropdown-menu dropdown-menu-right text-center rounded-0 pr-4" role="group" aria-labelledby="Demos"><a class="dropdown-item nav-link d-block px-3 small " href="https://dieghernan.github.io/chulapa/demo">Index </a><a class="dropdown-item nav-link d-block px-3 small " href="https://dieghernan.github.io/chulapa/demo/archive">Archive (all) </a><a class="dropdown-item nav-link d-block px-3 small " href="https://dieghernan.github.io/chulapa/demo/tags">Tag Cloud (2 cols) </a><a class="dropdown-item nav-link d-block px-3 small " href="https://dieghernan.github.io/chulapa/demo/category">Category Cloud (single) </a><a class="dropdown-item nav-link d-block px-3 small " href="https://dieghernan.github.io/chulapa/demo/search_google">Search Google CSE </a><a class="dropdown-item nav-link d-block px-3 small " href="https://dieghernan.github.io/chulapa/demo/search_lunr">Search LUNR </a><a class="dropdown-item nav-link d-block px-3 small " href="https://dieghernan.github.io/chulapa/demo/search_minisearch">Search MiniSearch </a><a class="dropdown-item nav-link d-block px-3 small " href="https://dieghernan.github.io/chulapa/demo/search_fusejs">Search Fuse.js </a><a class="dropdown-item nav-link d-block px-3 small " href="https://dieghernan.github.io/chulapa/demo/search_simple">Search Simple Jekyll Search </a><a class="dropdown-item nav-link d-block px-3 small " href="https://dieghernan.github.io/chulapa/demo/13-mermaid">Mermaid diagrams </a><a class="dropdown-item nav-link d-block px-3 small " href="https://dieghernan.github.io/chulapa/demo/14-photoswipe">PhotoSwipe </a><a class="dropdown-item nav-link d-block px-3 small " href="https://dieghernan.github.io/chulapa/demo/15-kitchen-sink">Kitchen Sink </a><a class="dropdown-item nav-link d-block px-3 small " href="https://dieghernan.github.io/chulapa/demo/minimal-header">Minimal with header </a><a class="dropdown-item nav-link d-block px-3 small " href="https://dieghernan.github.io/chulapa/demo/classic-navbar">Classic Navbar </a></div>
 				</li><li class="nav-item dropdown my-0 py-1"><button type="button" class="nav-link dropdown-toggle px-3 py-1 " id="About" data-toggle="dropdown" aria-expanded="false">About</button>
 					<div class="dropdown-menu dropdown-menu-right text-center rounded-0 pr-4" role="group" aria-labelledby="About"><a class="dropdown-item nav-link d-block px-3 small " href="https://dieghernan.github.io/chulapa/license">License </a><a class="dropdown-item nav-link d-block px-3 small " href="https://dieghernan.github.io/chulapa/showcase">Showcase </a><a class="dropdown-item nav-link d-block px-3 small " href="https://dieghernan.github.io/chulapa/contribute">Contribute </a><a class="dropdown-item nav-link d-block px-3 small " href="https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md">Changelog </a></div>
 				</li><li class="nav-item my-0 py-1">
@@ -270,12 +271,14 @@
 		</p>
 		<nav class="navbar-nav px-3 my-auto" aria-label="Sidebar table of contents">
 		 <p class="mb-2"><a class="nav-link font-weight-bold lead" href="#">Enable local search</a></p>
-			<ul class="nav flex-column" id="sidetoc"><li class="nav-item nav d-block"><a href="#configure-the-search-page" class="nav-link">Configure the search page</a></li><li class="nav-item nav d-block"><a href="#check-a-result" class="nav-link">Check a result</a></li></ul>
+			<ul class="nav flex-column" id="sidetoc"><li class="nav-item nav d-block"><a href="#configure-the-search-page" class="nav-link">Configure the search page</a></li><li class="nav-item nav d-block"><a href="#check-a-result" class="nav-link">Check a result</a></li><li class="nav-item nav d-block"><a href="#how-results-match" class="nav-link">How results match</a></li><li class="nav-item nav d-block"><a href="#copied-search-pages" class="nav-link">Copied search pages</a></li></ul>
 		</nav>   
 	</div>
-			<div class="e-content"><p>Choose Fuse.js, Lunr.js or Simple-Jekyll-Search to search your site without
-an account, API key or extra Jekyll plugin. The personal-blog template
-already uses Fuse.js. Reuse its search page if you switch providers.</p><h2 id="configure-the-search-page">Configure the search page<a href="#configure-the-search-page" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Configure the search page</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
+			<div class="e-content"><p>Choose a local search provider to search your site without an account, API key
+or extra Jekyll plugin. We recommend MiniSearch or Fuse.js. MiniSearch is
+available in the development version; v2.3.0 offers Fuse.js. The
+personal-blog template already uses Fuse.js. Reuse its search page if you
+switch providers.</p><h2 id="configure-the-search-page">Configure the search page<a href="#configure-the-search-page" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Configure the search page</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <ol>
  <li>
    <p>In <code class="language-plaintext highlighter-rouge">_config.yml</code>, edit the existing <code class="language-plaintext highlighter-rouge">search</code> section, or add it once if absent:</p>
@@ -283,7 +286,9 @@ already uses Fuse.js. Reuse its search page if you switch providers.</p><h2 id="
   <span class="na">provider</span><span class="pi">:</span> <span class="s">fusejs</span>
   <span class="na">landing_page</span><span class="pi">:</span> <span class="s">/search</span>
 </code></pre></div>  </div>
-   <p>Use <code class="language-plaintext highlighter-rouge">lunr</code> for Lunr.js or <code class="language-plaintext highlighter-rouge">simplesearch</code> for Simple-Jekyll-Search.
+   <p>In the development version, use <code class="language-plaintext highlighter-rouge">minisearch</code> for MiniSearch. Lunr.js
+(<code class="language-plaintext highlighter-rouge">lunr</code>) remains available for existing sites but only receives fixes.
+Use <code class="language-plaintext highlighter-rouge">simplesearch</code> for Simple-Jekyll-Search.
 Keep any other search settings. If your current search has an established
 address, use that path for <code class="language-plaintext highlighter-rouge">landing_page</code> and for the page below.</p>
  </li>
@@ -321,15 +326,52 @@ settings above. If a document is absent from results, check its date, publishing
 status and any <code class="language-plaintext highlighter-rouge">include_on_search: false</code> in its front matter or defaults. Content
 changes enter the search index during the next site build; republish after edits.</p>
 <p>For word limits and attribution, see the <a href="./02-config#search-engines">search reference</a>.
-Try the demos for <a href="../demo/search_fusejs">Fuse.js</a>, <a href="../demo/search_lunr">Lunr.js</a>
-or <a href="../demo/search_simple">Simple-Jekyll-Search</a>. For hosted providers, see
-<a href="./36-google-search">Google Custom Search</a> or <a href="./37-algolia-search">Algolia</a>.</p>
+Try the demos for <a href="../demo/search_minisearch">MiniSearch</a>, <a href="../demo/search_fusejs">Fuse.js</a>,
+<a href="../demo/search_lunr">Lunr.js</a> or <a href="../demo/search_simple">Simple-Jekyll-Search</a>.
+For hosted providers, see <a href="./36-google-search">Google Custom Search</a> or
+<a href="./37-algolia-search">Algolia</a>.</p><h2 id="how-results-match">How results match<a href="#how-results-match" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to How results match</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
+<p>In the development version, MiniSearch, Fuse.js and Lunr.js share one index,
+<code class="language-plaintext highlighter-rouge">/assets/search.json</code>, and the same results page:</p>
+<ul>
+ <li><strong>Every word must match</strong> with MiniSearch and Fuse.js, in any field. The word
+you are typing also finds longer words, words of five letters or more
+tolerate a typo, and accents and capitals are ignored: <code class="language-plaintext highlighter-rouge">busqueda</code> finds
+“Búsqueda”. Lunr.js finds documents that match any word and does not ignore
+accents.</li>
+ <li><strong>Titles weigh most</strong>, then tags and categories, then the subtitle and
+excerpt, then the text. The page shows up to 50 results, highlights the
+matching words and shows the text around them.</li>
+ <li><strong>Searches can be linked.</strong> The search page keeps the query in its address,
+such as <code class="language-plaintext highlighter-rouge">/search?q=footer</code>, and runs it when the page opens. A search box on
+another page, such as the 404 page, shows the first 8 results and a
+<strong>See all results</strong> link to the search page, which Enter also opens. It
+leaves the page’s address unchanged.</li>
+ <li><strong>The index</strong> holds each page’s title, subtitle, excerpt (or <code class="language-plaintext highlighter-rouge">description</code>),
+tags, categories and the first <code class="language-plaintext highlighter-rouge">search.maxwords</code> words of its text, without
+the series navigation. It leaves out dates, pages without a <code class="language-plaintext highlighter-rouge">title</code>, pages
+with <code class="language-plaintext highlighter-rouge">include_on_search: false</code> and pages with <code class="language-plaintext highlighter-rouge">robots: noindex</code>.</li>
+ <li><strong>The search library</strong> loads from jsDelivr the first time a visitor uses the
+search box, so search needs a network connection. Browsers check the
+library’s integrity, and a later search tries again if the library failed
+to load. Search works in current browsers, including Safari 16.4 or later.</li>
+</ul><h2 id="copied-search-pages">Copied search pages<a href="#copied-search-pages" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Copied search pages</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
+<p>If you copied a search layout or page into your site, compare it with the
+current demo source, for example
+<a href="https://github.com/dieghernan/chulapa/blob/main/docs/_pages/demo_searchminisearch.html">MiniSearch</a>.
+In the development version, a search page includes
+<code class="language-plaintext highlighter-rouge">{% include search/local.html mode="page" %}</code> and loads
+<code class="language-plaintext highlighter-rouge">assets/js/chulapa_search.js</code>, which loads the index and the library itself.
+Without <code class="language-plaintext highlighter-rouge">mode="page"</code>, the include gives a box for another page, such as a
+404 page, that links to the search page. Pages that still include
+<code class="language-plaintext highlighter-rouge">search/lunr.html</code> or <code class="language-plaintext highlighter-rouge">search/fusejs.html</code> use the new search automatically. The older <code class="language-plaintext highlighter-rouge">lunr-search.js</code>, <code class="language-plaintext highlighter-rouge">fusejs-search.js</code> and
+store scripts remain for copies that build their own search box, but no longer
+receive improvements.</p>
 <p>In <strong>v2.3.0</strong>, Fuse.js is updated to 7.5.0. Its corrected relevance
 scores can change result ordering and the number of results shown. The standard
 search layout handles the update automatically. If you copied a Fuse.js search
-page or adapter into your site, update it from the current
-<a href="https://github.com/dieghernan/chulapa/blob/main/docs/_pages/demo_searchfusejs.html">demo source</a>
-and <a href="https://github.com/dieghernan/chulapa/blob/main/assets/js/fusejs/fusejs-search.js">adapter</a>:
+page or adapter into your site, update it from the
+<a href="https://github.com/dieghernan/chulapa/blob/v2.3.0/docs/_pages/demo_searchfusejs.html">v2.3.0 demo source</a>
+and <a href="https://github.com/dieghernan/chulapa/blob/v2.3.0/assets/js/fusejs/fusejs-search.js">adapter</a>:
 the adapter must load with <code class="language-plaintext highlighter-rouge">type="module"</code> and imports Fuse.js itself. Remove
 the old separate <code class="language-plaintext highlighter-rouge">fuse.min.js</code> script tag. Serve the page through Jekyll or your
 published site; opening the HTML directly with <code class="language-plaintext highlighter-rouge">file://</code> does not support this

@@ -13,7 +13,8 @@ const highlight = (results, className, termLength) =>
 function init() {
     const termsInput = document.getElementById('search');
     const resultsContainer = document.getElementById('results');
-    if (!termsInput || !resultsContainer) return;
+    // Legacy adapter for copied search pages; chulapa_search.js handles the theme's search box.
+    if (!termsInput || !resultsContainer || termsInput.closest('[data-chulapa-search]')) return;
     const options = {
         keys: ['subtitle', 'content', 'categories', 'date',
             { name: 'title', weight: 1.15 },
