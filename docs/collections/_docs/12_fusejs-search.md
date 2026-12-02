@@ -89,14 +89,17 @@ In the development version, MiniSearch, Fuse.js and Lunr.js share one index,
   matching words and shows the text around them.
 - **Searches can be linked.** The search page keeps the query in its address,
   such as `/search?q=footer`, and runs it when the page opens. A search box on
-  another page, such as a 404 page, leaves the address unchanged.
+  another page, such as the 404 page, shows the first 8 results and a
+  **See all results** link to the search page, which Enter also opens. It
+  leaves the page's address unchanged.
 - **The index** holds each page's title, subtitle, excerpt (or `description`),
-  tags, categories and the first `search.maxwords` words of its text. It leaves
-  out dates, pages without a `title`, pages with `include_on_search: false` and
-  pages with `robots: noindex`.
+  tags, categories and the first `search.maxwords` words of its text, without
+  the series navigation. It leaves out dates, pages without a `title`, pages
+  with `include_on_search: false` and pages with `robots: noindex`.
 - **The search library** loads from jsDelivr the first time a visitor uses the
   search box, so search needs a network connection. Browsers check the
-  library's integrity; for Fuse.js, older browser versions skip that check. Search works in current browsers, including Safari 16.4 or later.
+  library's integrity, and a later search tries again if the library failed
+  to load. Search works in current browsers, including Safari 16.4 or later.
 
 ## Copied search pages
 
@@ -104,10 +107,11 @@ If you copied a search layout or page into your site, compare it with the
 current demo source, for example
 [MiniSearch](https://github.com/dieghernan/chulapa/blob/main/docs/_pages/demo_searchminisearch.html).
 In the development version, a search page includes
-`{% raw %}{% include search/local.html %}{% endraw %}` and loads
+`{% raw %}{% include search/local.html mode="page" %}{% endraw %}` and loads
 `assets/js/chulapa_search.js`, which loads the index and the library itself.
-Pages that still include `search/lunr.html` or `search/fusejs.html` use the
-new search automatically. The older `lunr-search.js`, `fusejs-search.js` and
+Without `mode="page"`, the include gives a box for another page, such as a
+404 page, that links to the search page. Pages that still include
+`search/lunr.html` or `search/fusejs.html` use the new search automatically. The older `lunr-search.js`, `fusejs-search.js` and
 store scripts remain for copies that build their own search box, but no longer
 receive improvements.
 

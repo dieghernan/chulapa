@@ -1,2 +1,3 @@
 {%- comment -%} Kept for pages that include it directly; see search/local.html. {%- endcomment -%}
-{%- include search/local.html provider="lunr" index=include.index -%}
+{%- assign search_include_mode = include.mode | default: "page" -%}
+{%- include search/local.html mode=search_include_mode provider="lunr" index=include.index -%}

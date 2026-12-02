@@ -37,9 +37,13 @@ output = File.expand_path(ARGV.fetch(0))
       File.write(File.join(source, "noindex.md"), "---\ntitle: Noindexword page\nrobots: noindex\n---\nNoindexword.")
       File.write(File.join(source, "untitled.md"), "---\nlayout: default\n---\nUntitledword.")
       File.write(File.join(source, "accented.md"), "---\ntitle: Accented página\nsubtitle: '_Búsqueda_ local'\n---\nCafé con leche {{ site.title }} after.")
+      # Series members that start with the series navigation, which the index leaves out.
+      [1, 2].each do |part|
+        File.write(File.join(source, "walk-#{part}.md"), "---\nlayout: default\ntitle: Walk stop #{part}\nseries:\n  - id: walk\n    order: #{part}\n---\n{% include snippets/series-chapters.html %}\n\nThe own text of stop #{part}.")
+      end
       File.write(File.join(source, "video.md"), "---\nlayout: default\ntitle: Video\n---\n{% include snippets/youtube.html id='first-video' name='First video' %}\n{% include snippets/youtube.html id='second-video' name='Second video' %}\n\n```ruby\nputs 'hello'\n```\n")
       FileUtils.cp(File.join(root, "docs/_pages/404.md"), source)
-      config = Jekyll.configuration("source" => source, "destination" => File.join(output, name), "url" => "http://127.0.0.1:8770", "baseurl" => baseurl, "quiet" => true, "title" => "JavaScript fixture", "plugins" => ["jekyll-include-cache"], "search" => {"provider" => provider}, "navbar" => {"style" => "fab", "brand" => {"title" => "Fixture", "url" => "/video.html"}})
+      config = Jekyll.configuration("source" => source, "destination" => File.join(output, name), "url" => "http://127.0.0.1:8770", "baseurl" => baseurl, "quiet" => true, "title" => "JavaScript fixture", "plugins" => ["jekyll-include-cache"], "search" => {"provider" => provider}, "series" => {"walk" => {"label" => "Market walk"}}, "navbar" => {"style" => "fab", "brand" => {"title" => "Fixture", "url" => "/video.html"}})
       Dir.chdir(source) { Jekyll::Site.new(config).process }
       search = Nokogiri::HTML(File.read(File.join(output, name, "search.html")))
       content_preload = 'link[rel="preload"][href$="chulapa_script.min.js"], link[rel="preload"][href$="chulapa_script.js"]'
@@ -53,8 +57,10 @@ output = File.expand_path(ARGV.fetch(0))
       box = search.at_css("[data-chulapa-search='#{provider}']")
       raise "Search box missing" unless box && box["data-index"] == "#{baseurl}/assets/search.json" && box["data-integrity"].start_with?("sha384-")
       raise "Search form lacks ?q=" unless box.at_css("form[action='#{baseurl}/search'] input#search[name=q]")
-      import_map = search.css("script[type=importmap]").any? { |node| node.text.include?(box["data-integrity"]) }
-      raise "Fuse.js import map mismatch" unless import_map == (provider == "fusejs")
+      raise "Search page box is not in page mode" unless box["data-mode"] == "page" && !box.at_css(".chulapa-search-all")
+      raise "Search page keeps an import map" if search.at_css("script[type=importmap]")
+      not_found = Nokogiri::HTML(File.read(File.join(output, name, "404.html"))).at_css("[data-chulapa-search]")
+      raise "404 search box is not inline" unless not_found["data-mode"] == "inline" && not_found.at_css(".chulapa-search-all[hidden] a[href='#{baseurl}/search']")
       index = JSON.parse(File.read(File.join(output, name, "assets/search.json")))
       titles = index.map { |doc| doc["title"] }
       raise "Search index lacks documents: #{titles}" unless titles.include?("Alpha article 0") && titles.include?("Accented página")
@@ -64,6 +70,8 @@ output = File.expand_path(ARGV.fetch(0))
       raise "Search index URLs are not relative" unless index.all? { |doc| doc["url"].start_with?("#{baseurl}/") }
       accented = index.find { |doc| doc["title"] == "Accented página" }
       raise "Search index fields are not plain text: #{accented}" unless accented["subtitle"] == "Búsqueda local" && accented["content"].start_with?("Café con leche")
+      walk = index.find { |doc| doc["title"] == "Walk stop 1" }
+      raise "Search index keeps the series navigation: #{walk}" unless walk && walk["content"].strip == "The own text of stop 1." && File.read(File.join(output, name, "walk-1.html")).include?("chulapa-series")
       if %w[lunr fusejs].include?(provider)
         legacy = File.read(File.join(output, name, "assets/js/#{provider}/#{provider}-store.js"))
         raise "Legacy store differs from the index" unless JSON.parse(legacy[/var store = (.*);/m, 1]) == index

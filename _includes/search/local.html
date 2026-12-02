@@ -1,15 +1,20 @@
 {%- comment -%}
   The search box and results of the local search providers (minisearch,
   fusejs and lunr), shared with assets/js/chulapa_search.js:
-    {% include search/local.html provider="minisearch" index="/assets/search.json" %}
+    {% include search/local.html mode="page" provider="minisearch" index="/assets/search.json" %}
+  - mode: page, for a search page, lists up to 50 results and reads and
+    writes ?q=, so results can be linked. inline, the default, for a box
+    inside another page such as a 404 page, lists the first 8 results and
+    links to the search page, which Enter opens; the address stays as is.
   - provider: defaults to search.provider.
   - index: the JSON index, by default /assets/search.json.
   The libraries load from jsDelivr at a fixed version, checked with SRI, on
-  first use. The form reads and writes ?q=, so results can be linked.
+  first use.
 {%- endcomment -%}
 {%- assign search_provider = include.provider | default: site.search.provider | default: '' | strip | downcase -%}
 {%- assign search_index = include.index | default: '/assets/search.json' -%}
 {%- assign search_url = site.search.landing_page | default: '/search' -%}
+{%- if include.mode == 'page' -%}{%- assign search_mode = 'page' -%}{%- else -%}{%- assign search_mode = 'inline' -%}{%- endif -%}
 {%- case search_provider -%}
   {%- when 'minisearch' -%}
     {%- assign search_engine_url = 'https://cdn.jsdelivr.net/npm/minisearch@7.2.0/dist/umd/index.js' -%}
@@ -26,16 +31,12 @@
 {%- else -%}
   {%- assign search_attribution = true -%}
 {%- endif -%}
-{%- if search_provider == 'fusejs' %}
-{%- comment %} import() takes no integrity attribute, so an import map checks Fuse.js. Older browsers load it unchecked. {% endcomment %}
-<script type="importmap">{"integrity": {"{{ search_engine_url }}": "{{ search_engine_integrity }}"}}</script>
-{%- endif %}
 {%- if search_attribution and search_provider == 'lunr' %}
 <link rel="stylesheet" href="{{ '/assets/css/search-lunr.css' | relative_url }}">
 {%- elsif search_attribution and search_provider == 'fusejs' %}
 <link rel="stylesheet" href="{{ '/assets/css/search-fusejs.css' | relative_url }}">
 {%- endif %}
-<div data-chulapa-search="{{ search_provider }}" data-index="{{ search_index | relative_url }}"
+<div data-chulapa-search="{{ search_provider }}" data-mode="{{ search_mode }}" data-index="{{ search_index | relative_url }}"
      data-engine="{{ search_engine_url }}" data-integrity="{{ search_engine_integrity }}">
 <form role="search" class="input-group" action="{{ search_url | relative_url }}" method="get">
     <label class="sr-only" for="search"> Search </label>
@@ -53,4 +54,7 @@
 {%- endif %}
 <div id="resultscount" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
 <div id="results" class="mt-3 text-left"></div>
+{%- if search_mode == 'inline' %}
+<p class="chulapa-search-all text-center mb-0" hidden><a href="{{ search_url | relative_url }}">See all results</a></p>
+{%- endif %}
 </div>

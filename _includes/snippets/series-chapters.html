@@ -71,8 +71,11 @@
   {%- endcapture -%}
   {%- assign series_indices = series_indices | strip -%}
   {%- unless series_indices == empty -%}
+{%- comment %} The markers keep the panel out of the local search index. {% endcomment %}
+<!-- chulapa-search-skip -->
 <div class="chulapa-series-indices chulapa-series-columns-{{ visible_series | at_most: 3 }} small mb-3">
 {{ series_indices }}
 </div>
+<!-- /chulapa-search-skip -->
   {%- endunless -%}
 {%- endif -%}

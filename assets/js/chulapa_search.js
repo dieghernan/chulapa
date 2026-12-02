@@ -41,8 +41,8 @@ window.ChulapaSearch = (function () {
   }
 
   // Renders entries whose title and excerpt are HTML. total counts every
-  // result when only the first ones are shown.
-  function renderEntries(container, entries, total = entries.length) {
+  // result when only the first ones are shown; note says so under them.
+  function renderEntries(container, entries, total = entries.length, note = true) {
     const fragment = document.createDocumentFragment();
     if (!entries.length) fragment.append(message("No results found"));
     for (const item of entries) {
@@ -73,7 +73,7 @@ window.ChulapaSearch = (function () {
       }
       fragment.append(article);
     }
-    if (total > entries.length) {
+    if (note && total > entries.length) {
       const more = message(`Showing the first ${entries.length} of ${total} results. Add words to narrow the search.`);
       more.className = "small text-center";
       fragment.append(more);
@@ -212,8 +212,22 @@ window.ChulapaSearch = (function () {
       && fragment.includes(word.slice(0, 2)));
   }
 
-  async function fuseEngine(url, documents) {
-    const {default: Fuse} = await import(url);
+  // Fuse.js ships only as an ES module. A failed import() stays failed for
+  // the page, so the module is fetched with its integrity checked, then
+  // imported from a blob: each retry makes a new request.
+  async function importChecked(url, integrity) {
+    const response = await fetch(url, {integrity});
+    if (!response.ok) throw new Error(`${url}: ${response.status}`);
+    const source = URL.createObjectURL(new Blob([await response.text()], {type: "text/javascript"}));
+    try {
+      return await import(source);
+    } finally {
+      URL.revokeObjectURL(source);
+    }
+  }
+
+  async function fuseEngine(url, integrity, documents) {
+    const {default: Fuse} = await importChecked(url, integrity);
     const fuse = new Fuse(documents, {
       keys: fields.map(([name, weight]) => ({name, weight})),
       useTokenSearch: true,
@@ -278,8 +292,7 @@ window.ChulapaSearch = (function () {
   }
 
   // The index and the engine load once per box; a failed load is forgotten,
-  // so the next keystroke tries again. Browsers remember a failed ES module
-  // import, so Fuse.js only loads again after a page reload.
+  // so the next keystroke tries again.
   const engines = new WeakMap();
   function loadEngine(box) {
     if (!engines.has(box)) {
@@ -289,7 +302,7 @@ window.ChulapaSearch = (function () {
         const documents = await response.json();
         const {chulapaSearch: provider, engine, integrity} = box.dataset;
         if (provider === "minisearch") return miniSearchEngine(engine, integrity, documents);
-        if (provider === "fusejs") return fuseEngine(engine, documents);
+        if (provider === "fusejs") return fuseEngine(engine, integrity, documents);
         return lunrEngine(engine, integrity, documents);
       })().catch(error => {
         engines.delete(box);
@@ -300,8 +313,11 @@ window.ChulapaSearch = (function () {
     return engines.get(box);
   }
 
-  const limit = 50;
-  function render(container, results) {
+  // The search page shows up to 50 results; an inline box shows the first 8
+  // and links to the search page for the rest.
+  function render(box, container, query, results) {
+    const page = box.dataset.mode !== "inline";
+    const limit = page ? 50 : 8;
     const entries = results.slice(0, limit).map(({item, ranges}) => {
       // The text where the query matched, or the subtitle or excerpt.
       const field = ["content", "subtitle", "excerpt"].find(name => ranges[name]?.length && item[name])
@@ -313,7 +329,18 @@ window.ChulapaSearch = (function () {
         excerpt: field ? snippet(item[field], ranges[field]) : ""
       };
     });
-    renderEntries(container, entries, results.length);
+    renderEntries(container, entries, results.length, page);
+    showAll(box, query, results.length > limit);
+  }
+
+  function showAll(box, query, more) {
+    const all = box.querySelector(".chulapa-search-all");
+    if (!all) return;
+    const link = all.querySelector("a");
+    const target = new URL(link.href);
+    target.search = query ? new URLSearchParams({q: query}).toString() : "";
+    link.href = target.href;
+    all.hidden = !more;
   }
 
   function init(box) {
@@ -322,11 +349,9 @@ window.ChulapaSearch = (function () {
     const status = box.querySelector("[role=status]");
     if (!input || !container) return;
     const form = box.querySelector("form");
-    // Only the search page, the form's target, keeps the query in ?q=.
-    // Elsewhere, such as a 404 page, the address stays the one the visitor
-    // followed.
-    const path = url => url.pathname.replace(/(\/index)?(\.html)?\/?$/, "");
-    const searchPage = Boolean(form) && path(new URL(form.action, window.location.href)) === path(window.location);
+    // Only the search page keeps the query in ?q=. An inline box, such as
+    // the one on a 404 page, leaves the address the visitor followed.
+    const searchPage = box.dataset.mode !== "inline";
     let timer;
     const run = async () => {
       clearTimeout(timer);
@@ -341,12 +366,13 @@ window.ChulapaSearch = (function () {
       if (query.length < 2) {
         container.textContent = "";
         if (status) status.textContent = "";
+        showAll(box, "", false);
         return;
       }
       try {
         const search = await loadEngine(box);
         // The engine gets the text as typed: a trailing space ends the last word.
-        if (input.value.trim() === query) render(container, search(input.value));
+        if (input.value.trim() === query) render(box, container, query, search(input.value));
       } catch (error) {
         const text = "Search is not available right now.";
         container.replaceChildren(message(text));
@@ -360,10 +386,14 @@ window.ChulapaSearch = (function () {
       if (!input.value) run();
       else timer = setTimeout(run, 150);
     });
-    form?.addEventListener("submit", event => {
-      event.preventDefault();
-      run();
-    });
+    // The search page searches on Enter; Enter in an inline box opens the
+    // search page with the query.
+    if (searchPage) {
+      form?.addEventListener("submit", event => {
+        event.preventDefault();
+        run();
+      });
+    }
     const query = searchPage && new URLSearchParams(window.location.search).get("q");
     if (query) {
       input.value = query;

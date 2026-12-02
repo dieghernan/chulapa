@@ -8,7 +8,9 @@
   lists its URL, title, subtitle, excerpt (or description), tags, categories,
   the first maxwords words of its text (default 30) and its og_image or
   header_img. Titles are plain text and dates are not indexed. Liquid tags
-  that a page has not rendered yet are left out.
+  that a page has not rendered yet are left out, and so is HTML between
+  <!-- chulapa-search-skip --> and <!-- /chulapa-search-skip -->, such as
+  the series navigation.
   Based on minimal-mistakes' search store: Copyright (c) 2013-2020 Michael
   Rose and contributors, MIT License.
 {%- endcomment -%}
@@ -34,6 +36,15 @@
   {%- if search_paths contains search_path_key -%}{%- continue -%}{%- endif -%}
   {%- assign search_paths = search_paths | append: search_path_key -%}
   {%- assign search_text = doc.content | markdownify -%}
+  {%- comment -%} Theme components that sit in the text, such as the series navigation, mark themselves to stay out. {%- endcomment -%}
+  {%- if search_text contains '<!-- chulapa-search-skip -->' -%}
+    {%- assign search_parts = search_text | split: '<!-- chulapa-search-skip -->' -%}
+    {%- assign search_text = search_parts | first -%}
+    {%- for search_part in search_parts offset: 1 -%}
+      {%- assign search_rest = search_part | split: '<!-- /chulapa-search-skip -->' | shift | join: ' ' -%}
+      {%- assign search_text = search_text | append: ' ' | append: search_rest -%}
+    {%- endfor -%}
+  {%- endif -%}
   {%- for search_tag in search_liquid_tags -%}
     {%- assign search_tag_ends = search_tag | split: '|' -%}
     {%- if search_text contains search_tag_ends[0] -%}

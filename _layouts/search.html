@@ -17,7 +17,7 @@
     <div class="row">
         <div class="col-lg-8 offset-lg-2 my-auto text-center">
             {%- if site.search.provider == "minisearch" or site.search.provider == "fusejs" or site.search.provider == "lunr" -%}
-            {%- include search/local.html -%}
+            {%- include search/local.html mode="page" -%}
              {% elsif site.search.provider == "google" %}
             {%- include search/google.html -%}
             {% elsif site.search.provider == "algolia" %}

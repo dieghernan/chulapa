@@ -11,8 +11,8 @@
 -   Rebuild local search on chulapa2's search backend. MiniSearch, Fuse.js and Lunr.js share one index, `/assets/search.json`, the `search/local.html` include and `assets/js/chulapa_search.js`, which loads the index and the library from jsDelivr at a fixed version, checked with SRI, the first time a visitor searches.
     -   With MiniSearch and Fuse.js, every word must match, in any field. The word being typed also finds longer words, words of five letters or more tolerate a typo and accents are ignored. Fuse.js results and their order change.
     -   All three weigh the title most, then tags and categories, then the subtitle and excerpt, then the text. The page shows up to 50 results, marks the matching words and shows the text around them.
-    -   The search page keeps the query in `?q=`, so searches can be linked. A failed library load shows a message.
-    -   The index leaves out pages without a `title` and pages with `robots: noindex`, as well as dates. Titles are plain text.
+    -   The search page keeps the query in `?q=`, so searches can be linked. A search box elsewhere, such as on the 404 page, shows the first 8 results with a **See all results** link, and Enter opens the search page. A failed library load shows a message, and the next search tries again.
+    -   The index leaves out pages without a `title`, pages with `robots: noindex`, dates and the series navigation, which `snippets/series-chapters.html` marks with `<!-- chulapa-search-skip -->`. Titles are plain text.
     -   `search/lunr.html`, `search/fusejs.html` and the `lunr-store.js` and `fusejs-store.js` scripts remain for copied search pages and use the same index.
 
 -   Generate heading permalinks when the site is built instead of with JavaScript, so they work without scripts. Each link names its section for screen readers, and headings with the `no_anchor` class are skipped (#234).

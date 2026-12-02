@@ -187,8 +187,7 @@ const server = http.createServer((request, response) => {
       assert.equal(await page.locator('#search').inputValue(), 'alpha');
       assert.equal(await page.locator('#results p.h6').textContent(), 'Search is not available right now.');
       blockEngine = false;
-      // Browsers remember a failed module import, so Fuse.js needs a reload.
-      if (engine === 'fusejs') await page.reload();
+      // Fuse.js too: it is fetched again instead of re-imported from a failed module.
       assert.equal((await results('alpha'))[0], 'Alpha article 0');
       assert.deepEqual(errors, []);
       // Validate the optional simple-search template using its captured SDK options.
@@ -232,19 +231,24 @@ const server = http.createServer((request, response) => {
         await page.keyboard.press('Escape');
         assert.deepEqual(errors, [], `Documentation demo ${demo}, site provider ${engine}`);
       }
-      // The 404 page searches in place but keeps the address the visitor followed,
-      // and leaves itself (robots: noindex) out of the results.
+      // The 404 page's inline box shows the first results as you type, keeps
+      // the address the visitor followed and sends Enter to the search page.
       await page.goto(`http://127.0.0.1:8770${prefix}/404.html?q=gamma`);
       await page.waitForTimeout(300);
       assert.equal(await page.locator('#search').inputValue(), '');
       assert.equal(await page.locator('#results').textContent(), '');
       await page.fill('#search', 'alpha');
-      await page.press('#search', 'Enter');
       await page.waitForSelector('#results article');
       assert.ok((await page.locator('#results').textContent()).includes('Alpha article 0'));
+      assert.equal(await page.locator('.chulapa-search-all').isHidden(), true);
+      await page.fill('#search', 'article');
+      await page.waitForFunction(() => !document.querySelector('.chulapa-search-all').hidden);
+      assert.equal(await page.locator('#results article').count(), 8);
+      assert.match(await page.locator('#resultscount').textContent(), /^1[0-9] results found$/);
+      assert.equal(await page.locator('.chulapa-search-all a').getAttribute('href'), `http://127.0.0.1:8770${prefix}/search?q=article`);
       assert.equal(page.url(), `http://127.0.0.1:8770${prefix}/404.html?q=gamma`);
-      assert.equal((await results('page found')).includes('404'), false);
       assert.deepEqual(errors, [], `Documentation 404 with ${engine}`);
+      await Promise.all([page.waitForURL(`http://127.0.0.1:8770${prefix}/search?q=article`), page.press('#search', 'Enter')]);
       await page.close();
     }
     current = path.join(fixtureRoot, 'root-fusejs');

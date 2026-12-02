@@ -598,6 +598,8 @@ in a shared layout:
 
 The index appears when a configured series has at least two published members
 with integer orders. A chapter without a title is identified by its filename.
+In the development version, the series index stays out of the local search, so
+search results show each chapter's own text.
 Pages, including the home page, and posts declare their configured series in
 JSON-LD when they have an integer order and the series has a text label. This
 also works for a series with one published member or for a chapter that omits
