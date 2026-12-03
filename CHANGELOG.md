@@ -21,6 +21,8 @@
 
 ### Fixed
 
+-   Give each local search box on a page its own input, results and status so its label and screen reader announcements stay associated with that box.
+
 -   Load Lunr.js at a fixed version (2.3.9), checked with SRI, instead of the latest unpkg release. A typed `*` or a leading space no longer returns every document, and searching for the current year no longer lists every undated document.
 
 -   Stop loading a Google Fonts stylesheet for the Fuse.js attribution, which did not use it.

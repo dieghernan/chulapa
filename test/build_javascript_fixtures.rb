@@ -32,6 +32,18 @@ output = File.expand_path(ARGV.fetch(0))
       File.write(File.join(source, "inherited-search.md"), "---\nlayout: custom-search\ntitle: Inherited search\n---\n")
       File.write(File.join(source, "simple-search.html"), "---\nlayout: minimal\ntitle: Simple search\nheader_type: base\nshow_header: true\n---\n<main>{% include search/simplesearch.html %}</main>")
       File.write(File.join(source, "search.md"), "---\nlayout: search\ntitle: Search\n---\n")
+      File.write(File.join(source, "multiple-searches.html"), <<~HTML)
+        ---
+        layout: minimal
+        title: Multiple search boxes
+        include_on_search: false
+        ---
+        <main>
+          {% include search/local.html %}
+          {% include search/local.html %}
+        </main>
+        <script src="{{ '/assets/js/chulapa_search.js' | relative_url }}"></script>
+      HTML
       # Documents that the search index must leave out, and one it must keep as plain text.
       File.write(File.join(source, "hidden.md"), "---\ntitle: Hiddenword page\ninclude_on_search: false\n---\nHiddenword.")
       File.write(File.join(source, "noindex.md"), "---\ntitle: Noindexword page\nrobots: noindex\n---\nNoindexword.")

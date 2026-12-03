@@ -249,6 +249,27 @@ const server = http.createServer((request, response) => {
       assert.equal(page.url(), `http://127.0.0.1:8770${prefix}/404.html?q=gamma`);
       assert.deepEqual(errors, [], `Documentation 404 with ${engine}`);
       await Promise.all([page.waitForURL(`http://127.0.0.1:8770${prefix}/search?q=article`), page.press('#search', 'Enter')]);
+
+      await page.goto(`http://127.0.0.1:8770${prefix}/multiple-searches.html`);
+      const boxes = page.locator('[data-chulapa-search]');
+      assert.equal(await boxes.count(), 2);
+      const ids = await boxes.locator('[id]').evaluateAll(nodes => nodes.map(node => node.id));
+      assert.deepEqual(ids, ['search', 'resultscount', 'results', 'search-2', 'resultscount-2', 'results-2']);
+      const firstBox = boxes.nth(0);
+      const secondBox = boxes.nth(1);
+      const firstInput = firstBox.getByRole('searchbox', {name: 'Search', exact: true});
+      const secondInput = secondBox.getByRole('searchbox', {name: 'Search', exact: true});
+      await firstInput.fill('alpha');
+      await firstBox.getByRole('link', {name: 'Alpha article 0', exact: true}).first().waitFor();
+      await secondInput.fill('gamma');
+      await secondBox.getByRole('link', {name: 'Gamma article 1', exact: true}).first().waitFor();
+      assert.equal(await firstBox.getByRole('status').textContent(), '1 result found');
+      assert.equal(await secondBox.getByRole('status').textContent(), '11 results found');
+      await secondInput.clear();
+      assert.equal(await secondBox.getByRole('status').textContent(), '');
+      assert.equal(await secondBox.locator('[data-search-results]').textContent(), '');
+      assert.equal(await firstBox.getByRole('status').textContent(), '1 result found');
+      assert.deepEqual(errors, [], `Multiple inline search boxes with ${engine}`);
       await page.close();
     }
     current = path.join(fixtureRoot, 'root-fusejs');
