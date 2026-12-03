@@ -42,7 +42,7 @@ window.ChulapaSearch = (function () {
 
   // Renders entries whose title and excerpt are HTML. total counts every
   // result when only the first ones are shown; note says so under them.
-  function renderEntries(container, entries, total = entries.length, note = true) {
+  function renderEntries(container, entries, total = entries.length, note = true, status = document.getElementById("resultscount")) {
     const fragment = document.createDocumentFragment();
     if (!entries.length) fragment.append(message("No results found"));
     for (const item of entries) {
@@ -79,7 +79,6 @@ window.ChulapaSearch = (function () {
       fragment.append(more);
     }
     container.replaceChildren(fragment);
-    const status = document.getElementById("resultscount");
     if (status) status.textContent = `${total} ${total === 1 ? "result" : "results"} found`;
   }
 
@@ -315,7 +314,7 @@ window.ChulapaSearch = (function () {
 
   // The search page shows up to 50 results; an inline box shows the first 8
   // and links to the search page for the rest.
-  function render(box, container, query, results) {
+  function render(box, container, status, query, results) {
     const page = box.dataset.mode !== "inline";
     const limit = page ? 50 : 8;
     const entries = results.slice(0, limit).map(({item, ranges}) => {
@@ -329,7 +328,7 @@ window.ChulapaSearch = (function () {
         excerpt: field ? snippet(item[field], ranges[field]) : ""
       };
     });
-    renderEntries(container, entries, results.length, page);
+    renderEntries(container, entries, results.length, page, status);
     showAll(box, query, results.length > limit);
   }
 
@@ -345,7 +344,7 @@ window.ChulapaSearch = (function () {
 
   function init(box) {
     const input = box.querySelector("input[type=search]");
-    const container = box.querySelector("#results");
+    const container = box.querySelector("[data-search-results], #results");
     const status = box.querySelector("[role=status]");
     if (!input || !container) return;
     const form = box.querySelector("form");
@@ -372,7 +371,7 @@ window.ChulapaSearch = (function () {
       try {
         const search = await loadEngine(box);
         // The engine gets the text as typed: a trailing space ends the last word.
-        if (input.value.trim() === query) render(box, container, query, search(input.value));
+        if (input.value.trim() === query) render(box, container, status, query, search(input.value));
       } catch (error) {
         const text = "Search is not available right now.";
         container.replaceChildren(message(text));
