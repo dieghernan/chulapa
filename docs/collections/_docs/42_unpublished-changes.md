@@ -37,6 +37,16 @@ Jekyll site to Pages**, click **Run workflow**, choose your publishing branch
 and confirm with **Run workflow**. Enable workflows first if GitHub asks you to.
 
 For a `_config.yml` syntax error, follow [Fix a YAML configuration error](./43-yaml-errors).
+If the log says `cannot load such file -- bigdecimal`, add this line to the
+`Gemfile` used by the build, just below the `jekyll` entry:
+
+```ruby
+gem "bigdecimal"
+```
+
+Liquid 4 needs this gem on Ruby 3.4 and later. Commit the change to your
+publishing branch. For a local preview, run `bundle install` before restarting Jekyll.
+
 For missing plugins or theme dependencies, use your
 [installation method](./01-install) or the [migration checks](./07-migration#common-migration-problems).
 

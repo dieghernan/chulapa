@@ -1,5 +1,7 @@
 source "https://rubygems.org"
 gem "jekyll", "~> 4.4"
+# Liquid 4 needs an explicit bigdecimal dependency with Ruby 3.4.
+gem "bigdecimal"
 gem "jekyll-remote-theme"
 gem "jekyll-include-cache"
 gem "jekyll-github-metadata"

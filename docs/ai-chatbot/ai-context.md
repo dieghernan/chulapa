@@ -51,7 +51,8 @@ https://dieghernan.github.io/chulapa/docs/15-create-post
 https://dieghernan.github.io/chulapa/docs/16-create-page
 https://dieghernan.github.io/chulapa/docs/17-add-image
 https://dieghernan.github.io/chulapa/docs/42-unpublished-changes
-GitHub editing: Code > pencil (existing file), or Add file > Create new file. Save with Commit changes on publishing branch; Actions must succeed before checking Settings > Pages website. For missing changes check branch/build errors/site address and post dates, not just GitHub source preview.
+GitHub: edit with the pencil or use Add file > Create new file. Commit to the publishing branch, check Actions, then open the Settings > Pages URL. For missing posts, check dates.
+Ruby 3.4+, Liquid 4: if the build reports `cannot load such file -- bigdecimal`, add `gem "bigdecimal"` below `jekyll` in its Gemfile. Locally, run bundle install and restart Jekyll.
 For a new post, follow https://dieghernan.github.io/chulapa/docs/15-create-post: Code > Add file > Create new file; create _posts/YYYY-MM-DD-title.md with a real non-future date. Example:
 ```markdown
 ---

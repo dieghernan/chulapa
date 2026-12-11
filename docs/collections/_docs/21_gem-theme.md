@@ -34,6 +34,9 @@ was only used by the theme you are replacing. In `_config.yml`, remove any
 theme: chulapa-jekyll
 ```
 
+If you build with Ruby 3.4 or later and Jekyll uses Liquid 4, add
+`gem "bigdecimal"` to your `Gemfile` if it is missing.
+
 Enable `jekyll-include-cache` in the existing `plugins` list. The theme gem
 installs it as a dependency, but Jekyll still needs it enabled:
 

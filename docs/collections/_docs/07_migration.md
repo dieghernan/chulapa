@@ -56,9 +56,12 @@ plugins:
 In your `Gemfile`, add these dependencies if missing:
 
 ```ruby
+gem "bigdecimal"
 gem "jekyll-remote-theme"
 gem "jekyll-include-cache"
 ```
+
+Liquid 4 needs `bigdecimal` on Ruby 3.4 and later.
 
 Remove the old theme gem if nothing else uses it. Keep Jekyll and dependencies
 needed by your content or publishing workflow. The

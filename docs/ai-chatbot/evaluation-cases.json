@@ -1,5 +1,12 @@
 [
   {
+    "id": "build-bigdecimal-1",
+    "section": "publishing",
+    "doc": "42_unpublished-changes.md",
+    "question": "My GitHub Pages build on Ruby 3.4 fails with cannot load such file -- bigdecimal. How do I fix it?",
+    "expected": "Add gem \"bigdecimal\" below the Jekyll entry in the Gemfile used by the build, commit the change to the publishing branch and check Actions. Explain that Liquid 4 needs the gem on Ruby 3.4 and later. Link /docs/42-unpublished-changes."
+  },
+  {
     "id": "layouts-hidden-authorship-199",
     "section": "layouts",
     "doc": "56_publish-feeds.md",

@@ -36,6 +36,7 @@ Edit entries already present instead of declaring the same gem twice. Keep
 your existing Jekyll version, source, groups and other dependencies.
 
 ```ruby
+gem "bigdecimal"
 gem "jekyll-remote-theme"
 gem "jekyll-include-cache"
 gem "jekyll-github-metadata"
@@ -43,6 +44,8 @@ gem "jekyll-paginate"
 gem "jekyll-sitemap"
 gem "kramdown-parser-gfm"
 ```
+
+Liquid 4 needs `bigdecimal` on Ruby 3.4 and later.
 
 A remote theme downloads theme files; it does not install their Ruby dependencies.
 The [personal-blog Gemfile](https://github.com/dieghernan/chulapa/blob/main/examples/personal-blog/Gemfile)
