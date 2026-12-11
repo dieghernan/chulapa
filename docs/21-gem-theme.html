@@ -6,7 +6,7 @@
     <!-- MIT License -->
     <!-- Docs: https://dieghernan.github.io/chulapa -->
     <!-- Repo: https://github.com/dieghernan/chulapa -->
-    <!-- Page build 2026-12-07 -->
+    <!-- Page build 2026-12-11 -->
     <!-- Jekyll Version 4.4.1 -->
     <!-- Google structured data -->
     <script type="application/ld+json">
@@ -289,6 +289,8 @@ was only used by the theme you are replacing. In <code class="language-plaintext
 <code class="language-plaintext highlighter-rouge">remote_theme</code> entry and replace the old <code class="language-plaintext highlighter-rouge">theme</code> value with:</p>
 <div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="na">theme</span><span class="pi">:</span> <span class="s">chulapa-jekyll</span>
 </code></pre></div></div>
+<p>If you build with Ruby 3.4 or later and Jekyll uses Liquid 4, add
+<code class="language-plaintext highlighter-rouge">gem "bigdecimal"</code> to your <code class="language-plaintext highlighter-rouge">Gemfile</code> if it is missing.</p>
 <p>Enable <code class="language-plaintext highlighter-rouge">jekyll-include-cache</code> in the existing <code class="language-plaintext highlighter-rouge">plugins</code> list. The theme gem
 installs it as a dependency, but Jekyll still needs it enabled:</p>
 <div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="na">plugins</span><span class="pi">:</span>

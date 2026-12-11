@@ -6,7 +6,7 @@
     <!-- MIT License -->
     <!-- Docs: https://dieghernan.github.io/chulapa -->
     <!-- Repo: https://github.com/dieghernan/chulapa -->
-    <!-- Page build 2026-12-07 -->
+    <!-- Page build 2026-12-11 -->
     <!-- Jekyll Version 4.4.1 -->
     <!-- Google structured data -->
     <script type="application/ld+json">
@@ -291,13 +291,15 @@ require that release or later.</p>
 <p>In your existing <code class="language-plaintext highlighter-rouge">Gemfile</code>, add missing dependencies from the following list.
 Edit entries already present instead of declaring the same gem twice. Keep
 your existing Jekyll version, source, groups and other dependencies.</p>
-<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">gem</span> <span class="s2">"jekyll-remote-theme"</span>
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">gem</span> <span class="s2">"bigdecimal"</span>
+<span class="n">gem</span> <span class="s2">"jekyll-remote-theme"</span>
 <span class="n">gem</span> <span class="s2">"jekyll-include-cache"</span>
 <span class="n">gem</span> <span class="s2">"jekyll-github-metadata"</span>
 <span class="n">gem</span> <span class="s2">"jekyll-paginate"</span>
 <span class="n">gem</span> <span class="s2">"jekyll-sitemap"</span>
 <span class="n">gem</span> <span class="s2">"kramdown-parser-gfm"</span>
 </code></pre></div></div>
+<p>Liquid 4 needs <code class="language-plaintext highlighter-rouge">bigdecimal</code> on Ruby 3.4 and later.</p>
 <p>A remote theme downloads theme files; it does not install their Ruby dependencies.
 The <a href="https://github.com/dieghernan/chulapa/blob/main/examples/personal-blog/Gemfile">personal-blog Gemfile</a>
 is a complete Jekyll 4 example for a new local setup. Merge its dependencies with

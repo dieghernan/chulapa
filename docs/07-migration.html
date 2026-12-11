@@ -6,7 +6,7 @@
     <!-- MIT License -->
     <!-- Docs: https://dieghernan.github.io/chulapa -->
     <!-- Repo: https://github.com/dieghernan/chulapa -->
-    <!-- Page build 2026-12-07 -->
+    <!-- Page build 2026-12-11 -->
     <!-- Jekyll Version 4.4.1 -->
     <!-- Google structured data -->
     <script type="application/ld+json">
@@ -304,9 +304,11 @@ over copying a complete theme layout.</p><h2 id="2-switch-to-a-pinned-remote-the
   <span class="pi">-</span> <span class="s">jekyll-include-cache</span>
 </code></pre></div></div>
 <p>In your <code class="language-plaintext highlighter-rouge">Gemfile</code>, add these dependencies if missing:</p>
-<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">gem</span> <span class="s2">"jekyll-remote-theme"</span>
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">gem</span> <span class="s2">"bigdecimal"</span>
+<span class="n">gem</span> <span class="s2">"jekyll-remote-theme"</span>
 <span class="n">gem</span> <span class="s2">"jekyll-include-cache"</span>
 </code></pre></div></div>
+<p>Liquid 4 needs <code class="language-plaintext highlighter-rouge">bigdecimal</code> on Ruby 3.4 and later.</p>
 <p>Remove the old theme gem if nothing else uses it. Keep Jekyll and dependencies
 needed by your content or publishing workflow. The
 <a href="https://github.com/dieghernan/chulapa/blob/main/examples/personal-blog/Gemfile">personal-blog Gemfile</a>

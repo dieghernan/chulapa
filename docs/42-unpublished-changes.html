@@ -6,7 +6,7 @@
     <!-- MIT License -->
     <!-- Docs: https://dieghernan.github.io/chulapa -->
     <!-- Repo: https://github.com/dieghernan/chulapa -->
-    <!-- Page build 2026-12-07 -->
+    <!-- Page build 2026-12-11 -->
     <!-- Jekyll Version 4.4.1 -->
     <!-- Google structured data -->
     <script type="application/ld+json">
@@ -321,7 +321,13 @@ deployment</strong> uses <strong>GitHub Actions</strong>. In <strong>Actions</st
 Jekyll site to Pages</strong>, click <strong>Run workflow</strong>, choose your publishing branch
 and confirm with <strong>Run workflow</strong>. Enable workflows first if GitHub asks you to.</p>
 <p>For a <code class="language-plaintext highlighter-rouge">_config.yml</code> syntax error, follow <a href="./43-yaml-errors">Fix a YAML configuration error</a>.
-For missing plugins or theme dependencies, use your
+If the log says <code class="language-plaintext highlighter-rouge">cannot load such file -- bigdecimal</code>, add this line to the
+<code class="language-plaintext highlighter-rouge">Gemfile</code> used by the build, just below the <code class="language-plaintext highlighter-rouge">jekyll</code> entry:</p>
+<div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">gem</span> <span class="s2">"bigdecimal"</span>
+</code></pre></div></div>
+<p>Liquid 4 needs this gem on Ruby 3.4 and later. Commit the change to your
+publishing branch. For a local preview, run <code class="language-plaintext highlighter-rouge">bundle install</code> before restarting Jekyll.</p>
+<p>For missing plugins or theme dependencies, use your
 <a href="./01-install">installation method</a> or the <a href="./07-migration#common-migration-problems">migration checks</a>.</p><h2 id="check-the-right-website">Check the right website<a href="#check-the-right-website" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Check the right website</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Open the website address in <strong>Settings &gt; Pages</strong>, then refresh the affected
 page. Check that you are visiting the public site rather than GitHub’s file
