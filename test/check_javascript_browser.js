@@ -273,6 +273,13 @@ const server = http.createServer((request, response) => {
       await page.close();
     }
     current = path.join(fixtureRoot, 'root-fusejs');
+    const withoutScripts = await browser.newPage({javaScriptEnabled: false});
+    try {
+      await withoutScripts.route(/^https?:\/\/(?!127\.0\.0\.1:8770\/)/, route => route.abort());
+      await withoutScripts.goto('http://127.0.0.1:8770/video.html');
+      assert.equal(await withoutScripts.locator('.ch_ytdefer_btn:visible').count(), 0);
+      assert.equal(await withoutScripts.getByRole('link', {name: 'Watch this video on YouTube'}).count(), 2);
+    } finally { await withoutScripts.close(); }
     const page = await browser.newPage();
     const errors = [];
     page.on('pageerror', error => errors.push(error.message));
@@ -294,6 +301,7 @@ const server = http.createServer((request, response) => {
     assert.equal(await page.locator('.btn-chulapa-copy-code').getAttribute('aria-label'), 'Copied!');
     assert.equal(await page.locator('iframe').count(), 0);
     assert.ok(!external.some(url => url.includes('player_api') || url.includes('iframe_api')));
+    await page.locator('.ch_ytdefer_btn').first().waitFor();
     assert.equal(await page.locator('.ch_ytdefer_btn').first().getAttribute('aria-label'), 'Play First video');
     assert.equal(await page.locator('.ch_ytdefer_btn').nth(1).getAttribute('aria-label'), 'Play Second video');
     await page.locator('.ch_ytdefer_btn').first().focus();

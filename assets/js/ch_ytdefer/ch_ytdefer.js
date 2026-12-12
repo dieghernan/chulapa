@@ -20,6 +20,7 @@
         button.hidden = true;
         frame.focus();
       });
+      button.hidden = false;
     });
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', setup, {once: true});
