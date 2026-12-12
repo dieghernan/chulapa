@@ -21,6 +21,8 @@
 
 ### Fixed
 
+-   Show the deferred YouTube play button only once it works. Without JavaScript, the link to the video remains available.
+
 -   Declare `bigdecimal` in the example Gemfiles so fresh Jekyll builds on Ruby 3.4 can load Liquid 4 (#239).
 
 -   Give each local search box on a page its own input, results and status so its label and screen reader announcements stay associated with that box.
