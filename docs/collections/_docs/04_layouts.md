@@ -615,6 +615,11 @@ in a shared layout:
 
 The index appears when a configured series has at least two published members
 with integer orders. A chapter without a title is identified by its filename.
+In the development version, run `bundle exec jekyll serve --unpublished` to
+include chapters marked `published: false` in the local series navigation.
+The preview includes these chapters in the index, progress and Previous and
+Next links. Regular builds omit them.
+
 In the development version, the series index stays out of the local search, so
 search results show each chapter's own text.
 Pages, including the home page, and posts declare their configured series in

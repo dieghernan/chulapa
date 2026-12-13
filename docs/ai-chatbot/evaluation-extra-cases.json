@@ -42,6 +42,13 @@
     "expected": "v2.3.0. Define both IDs with text labels in the site series map. Set a front matter list with the two id and integer order pairs. Add the series-chapters include to the body or layout. Part numbers follow sorted order among published members. Cite /docs/04-layouts#series-navigation."
   },
   {
+    "id": "series-unpublished-preview",
+    "section": "layouts",
+    "doc": "04_layouts.md",
+    "question": "Can I preview an unpublished chapter in my series with its Previous and Next links without publishing it?",
+    "expected": "In the development version, keep published: false and run bundle exec jekyll serve --unpublished locally. The chapter participates in the series index, progress and Previous and Next links in that preview. Regular builds omit the chapter. Link /docs/04-layouts#series-navigation."
+  },
+  {
     "id": "series-label-html",
     "section": "layouts",
     "doc": "04_layouts.md",

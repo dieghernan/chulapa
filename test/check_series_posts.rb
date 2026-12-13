@@ -43,6 +43,8 @@ Dir.mktmpdir("chulapa-series-posts-") do |source|
     "feature-notes.md" => ["pages", 2, {}],
     "_entries/entry.md" => ["pages", 2, { "title" => "Entry", "canonical_url" => "/canonical-entry" }],
     "_entries/last.md" => ["pages", 10, { "title" => "Last" }],
+    "_entries/preview-chapter.md" => ["guides", 10, { "title" => "Preview chapter", "published" => false }],
+    "_posts/2024-01-01-preview-post.md" => ["guides", 30, { "title" => "Preview post", "published" => false }],
     "_entries/future.md" => ["guides", 100, { "title" => "Future", "date" => "2099-01-01" }],
     "_hidden/hidden.md" => ["guides", 100, { "title" => "Hidden" }],
     "unpublished.md" => ["guides", 100, { "title" => "Unpublished", "published" => false }]
@@ -157,5 +159,35 @@ Dir.mktmpdir("chulapa-series-posts-") do |source|
     end
     raise "Catalog JSON-LD chapter positions do not match the displayed order" unless item.fetch("itemListElement") == expected_items
   end
+
+  unpublished_paths = %w[entries/preview-chapter.html 2024/01/01/preview-post.html unpublished.html]
+  unpublished_paths.each do |path|
+    raise "Normal build wrote #{path}" if File.exist?(File.join(config["destination"], path))
+  end
+
+  preview_dir = File.join(source, "_preview")
+  Jekyll::Site.new(config.merge("destination" => preview_dir, "unpublished" => true)).process
+  preview_paths = %w[
+    2024/01/01/first.html entries/preview-chapter.html 2024/01/01/middle.html
+    2024/01/01/preview-post.html 2024/01/01/without-widget.html unpublished.html
+  ].map { |path| "/preview/#{path}" }
+  (unpublished_paths + ["2024/01/01/middle.html"]).each do |path|
+    preview = Nokogiri::HTML5.parse(File.read(File.join(preview_dir, path)))
+    widget = preview.at_css(".chulapa-series")
+    current = preview_paths.index("/preview/#{path}")
+    expected_links = [preview_paths[current - 1], preview_paths[current + 1]].compact
+    links = widget&.css(".chulapa-series-controls a")&.map { |link| link["href"] }
+    raise "Wrong preview neighbors for #{path}: #{links.inspect}" unless links == expected_links
+    progress = widget.at_css("progress")
+    raise "Wrong preview chapter progress for #{path}" unless [progress["value"], progress["max"]] == [(current + 1).to_s, preview_paths.size.to_s]
+    raise "Missing current preview chapter for #{path}" unless widget.at_css('[aria-current="page"]')
+  end
+
+  preview_catalog = Nokogiri::HTML5.parse(File.read(File.join(preview_dir, "tutorials/index.html")))
+  preview_links = preview_catalog.css(".series-card").first.css("ol a").map { |link| link["href"] }
+  raise "Wrong chapters in the preview catalog: #{preview_links.inspect}" unless preview_links == preview_paths
+  preview_nodes = preview_catalog.css('script[type="application/ld+json"]').map { |node| JSON.parse(node.text) }
+  preview_series = preview_nodes.find { |node| node["@type"] == "CollectionPage" }.dig("mainEntity", "itemListElement", 0, "item")
+  raise "Wrong preview catalog chapter count" unless preview_series["numberOfItems"] == preview_paths.size
 end
 puts "Series widget, article memberships and catalog identities passed."

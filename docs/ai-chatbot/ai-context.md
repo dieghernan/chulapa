@@ -164,7 +164,7 @@ Named skins: academia,cerulean,litera,pulse,butterfly,butterfly-dark,butterfly-d
 auto/none special; current not a skin.
 cerulean/litera/pulse since 2.2.0: original Bootswatch 4.6.2 palettes/typography/components and contrast limits. Not included in AA adjustments. vars override. /docs/23-change-color#original-bootswatch-skins.
 ## Layouts
-Series (v2.3.0): site series maps IDs to labels with meaningful text and optional part_label (Part) and index_label (Series index). Visible labels render Markdown and HTML from trusted site configuration; accessible names and JSON-LD use plain text. Page series list: {id, order} with integer order, one entry per ID. Repeated IDs: first integer order; chapter ties sort by URL. Include snippets/series-chapters.html for navigation with 2+ published members. JSON-LD membership is automatic, including on the home page and for single-member series. /docs/04-layouts#series-navigation
+Series (v2.3.0): site series maps IDs to labels, optional part_label (Part) and index_label (Series index). Trusted labels render Markdown/HTML; accessible names and JSON-LD use plain text. Page series: {id, order} list with integer orders. First valid order per ID wins; ties sort by URL. Include snippets/series-chapters.html for 2+ chapters. Dev: jekyll serve --unpublished includes published: false in series navigation; regular builds omit them. JSON-LD membership includes home and single chapters. /docs/04-layouts#series-navigation
 Source: https://dieghernan.github.io/chulapa/docs/04-layouts
 Default layout: posts, pages and collections. Set options in front matter or defaults.
 ## Post citations (v2.3.0)

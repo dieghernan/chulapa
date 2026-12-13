@@ -3,7 +3,7 @@
 {%- for series_collection in series_collections -%}
   {%- assign series_documents = series_documents | concat: series_collection.docs -%}
 {%- endfor -%}
-{%- assign series_documents = series_documents | where_exp: "document", "document.series" | where_exp: "document", "document.published != false" -%}
+{%- assign series_documents = series_documents | where_exp: "document", "document.series" -%}
 {%- assign series_documents = series_documents | sort: "url" -%}
 {%- assign series_build_time = site.time | date: "%s" | plus: 0 -%}
 {%- assign published_series_documents = "" | split: "," -%}
