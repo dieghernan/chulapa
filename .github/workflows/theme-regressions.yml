@@ -144,6 +144,7 @@ jobs:
           bundle exec ruby check_theme_selector.rb "$RUNNER_TEMP/chulapa-theme-selector"
           bundle exec ruby build_theme_font_fixtures.rb "$RUNNER_TEMP/chulapa-theme-fonts"
           bundle exec ruby build_code_line_numbers_fixtures.rb "$RUNNER_TEMP/chulapa-code-lines"
+          bundle exec ruby check_figure_captions.rb "$RUNNER_TEMP/chulapa-figure-captions"
       - name: Check keyboard navigation and responsive state in Chromium
         run: |
           node test/check_authorship_browser.js "$RUNNER_TEMP/chulapa-authorship"
@@ -155,3 +156,4 @@ jobs:
           node test/check_theme_selector_browser.js "$RUNNER_TEMP/chulapa-theme-selector"
           node test/check_theme_fonts_browser.js "$RUNNER_TEMP/chulapa-theme-selector" "$RUNNER_TEMP/chulapa-theme-fonts"
           node test/check_code_line_numbers_browser.js "$RUNNER_TEMP/chulapa-code-lines"
+          node test/check_figure_captions_browser.js "$RUNNER_TEMP/chulapa-figure-captions"

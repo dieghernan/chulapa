@@ -1,8 +1,11 @@
 {%- comment -%}
-  Render a layout's content. Each table is wrapped in `.table-responsive`, so
+  Render a layout's content. An image followed by its `{: .caption}` paragraph
+  becomes a figure (snippets/figure-captions.html). Each table is wrapped in
+  `.table-responsive`, so
   it keeps its table display and fills the column while wide tables scroll
   horizontally. Heading permalinks are then added; build tables of contents
   from the original content before calling this include.
 {%- endcomment -%}
-{%- assign chulapa_content_html = include.html | replace: '<table', '<div class="table-responsive"><table' | replace: '</table>', '</table></div>' -%}
+{%- capture chulapa_content_html -%}{% include snippets/figure-captions.html html=include.html %}{%- endcapture -%}
+{%- assign chulapa_content_html = chulapa_content_html | replace: '<table', '<div class="table-responsive"><table' | replace: '</table>', '</table></div>' -%}
 {%- include components/heading-anchors.html html=chulapa_content_html -%}

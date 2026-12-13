@@ -363,11 +363,16 @@ bundle exec ruby test/build_theme_font_fixtures.rb /tmp/chulapa-theme-fonts
 NODE_PATH=test/browser/node_modules node test/check_theme_fonts_browser.js /tmp/chulapa-theme-selector /tmp/chulapa-theme-fonts
 bundle exec ruby test/build_code_line_numbers_fixtures.rb /tmp/chulapa-code-lines
 NODE_PATH=test/browser/node_modules node test/check_code_line_numbers_browser.js /tmp/chulapa-code-lines
+bundle exec ruby test/check_figure_captions.rb /tmp/chulapa-figure-captions
+NODE_PATH=test/browser/node_modules node test/check_figure_captions_browser.js /tmp/chulapa-figure-captions
 ```
 
 The code line check covers `linenos`, Kramdown's `line_numbers` and
 `mark_lines` (Jekyll 4 only) with the `default` and `monokai` styles: font size,
 the gutter, marks spanning the line and the copy button leaving out the numbers.
+The figure caption check measures medium, linked, narrow and wide images at
+390, 1280 and 1920 pixels: each caption starts at its image and takes its width,
+or a readable minimum under a narrow image.
 
 Use `CHULAPA_BROWSER_EXECUTABLE` to select a local Chromium/Edge executable.
 External scripts use the existing test-only pinned copies. These checks do not

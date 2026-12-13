@@ -1,0 +1,55 @@
+{%- comment -%}
+  Wraps Markdown's image captions in a figure, so the caption takes the
+  image's width and is associated with its image. Adapted from chulapa2
+  (dieghernan/chulapa2#72). The documented pattern is an image alone in its
+  paragraph, optionally linked, followed by a paragraph with the caption
+  class:
+
+    ![alt](src)
+
+    Caption text.
+    {: .caption}
+
+  which Kramdown renders as <p><img …></p> and <p class="caption">…</p>.
+  Each match becomes a Bootstrap 4 figure, <figure class="figure
+  chulapa-figure">, with the image as .figure-img.img-fluid and a
+  <figcaption class="figure-caption caption">. Anything else stays as
+  written: a caption before its image, an image with a class or sharing its paragraph, or a
+  caption paragraph with other attributes.
+{%- endcomment -%}
+{%- assign fc_marker = '<p class="caption">' -%}
+{%- if include.html contains fc_marker -%}
+  {%- assign fc_parts = include.html | split: fc_marker -%}
+  {%- assign fc_out = fc_parts.first -%}
+  {%- for fc_part in fc_parts offset: 1 -%}
+    {%- assign fc_wrapped = false -%}
+    {%- assign fc_last = fc_out | split: '<p>' | last -%}
+    {%- assign fc_last_trim = fc_last | strip -%}
+    {%- assign fc_last_end = fc_last_trim | slice: -4, 4 -%}
+    {%- if fc_out contains '<p>' and fc_last_end == '</p>' -%}
+      {%- assign fc_inner_size = fc_last_trim.size | minus: 4 -%}
+      {%- assign fc_inner = fc_last_trim | slice: 0, fc_inner_size | strip -%}
+      {%- assign fc_tags = fc_inner | split: '<' | size -%}
+      {%- assign fc_start = fc_inner | slice: 0, 5 -%}
+      {%- assign fc_link_end = fc_inner | slice: -4, 4 -%}
+      {%- assign fc_image = false -%}
+      {%- if fc_start == '<img ' and fc_tags == 2 -%}{%- assign fc_image = true -%}{%- endif -%}
+      {%- if fc_start contains '<a ' and fc_link_end == '</a>' and fc_tags == 4 and fc_inner contains '<img ' -%}{%- assign fc_image = true -%}{%- endif -%}
+      {%- if fc_image and fc_inner contains 'class=' -%}{%- assign fc_image = false -%}{%- endif -%}
+      {%- if fc_image and fc_part contains '</p>' -%}
+        {%- assign fc_caption = fc_part | split: '</p>' | first -%}
+        {%- assign fc_rest = fc_part | remove_first: fc_caption | remove_first: '</p>' -%}
+        {%- assign fc_keep = fc_out.size | minus: fc_last.size | minus: 3 -%}
+        {%- assign fc_out = fc_out | slice: 0, fc_keep -%}
+        {%- assign fc_image_html = fc_inner | replace_first: '<img ', '<img class="figure-img img-fluid" ' -%}
+        {%- capture fc_figure -%}<figure class="figure chulapa-figure">{{ fc_image_html }}<figcaption class="figure-caption caption">{{ fc_caption }}</figcaption></figure>{%- endcapture -%}
+        {%- assign fc_out = fc_out | append: fc_figure | append: fc_rest -%}
+        {%- assign fc_wrapped = true -%}
+      {%- endif -%}
+    {%- endif -%}
+    {%- unless fc_wrapped -%}{%- assign fc_out = fc_out | append: fc_marker | append: fc_part -%}{%- endunless -%}
+  {%- endfor -%}
+  {{- fc_out -}}
+{%- else -%}
+  {{- include.html -}}
+{%- endif -%}

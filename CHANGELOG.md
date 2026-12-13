@@ -55,6 +55,8 @@
 
 -   Fix code blocks with line numbers (`linenos` or Kramdown's `line_numbers`). The numbers no longer get content table borders and padding or a smaller font, sit in a column with a faint rule, and are left out by the copy button. Lines marked with `mark_lines` now span the block, and styles without a marked-line color get a light tint.
 
+-   Wrap an image and its `{: .caption}` paragraph in a Bootstrap figure (`.figure`, `.figure-img`, `.figure-caption`) in the `default` and `landingpage` layouts, so the caption is associated with its image and aligned to its width, including under narrow images (#235).
+
 -   Keep code blocks with line numbers (`linenos`) intact when the HTML is compressed. The `compress` layout no longer drops the outer `<pre>` or the markup after the inner line-number blocks (#235).
 
 -   Remove entry thumbnails in tag and category clouds, archives, simple lists and card indexes from the Tab order and the accessibility tree, so each entry has a single link through its title (#235).

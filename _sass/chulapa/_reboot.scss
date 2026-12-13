@@ -125,6 +125,31 @@ figcaption, caption, .figcaption, .caption {
   margin-right: auto;
 }
 
+// A Markdown image and its .caption, wrapped at build time in Bootstrap's
+// figure (snippets/figure-captions.html). Bootstrap's inline-block .figure
+// widens to a long caption, so the figure is a centered table instead: it takes
+// the image's width, up to 95% of the column, and the caption, as its table
+// caption, wraps to that width. Narrow images keep a readable caption width,
+// with the image at its start. .figure-img sets the gap to the caption.
+.chulapa-figure {
+    display: table;
+    max-width: 95%;
+    min-width: unquote("min(20em, 95%)");
+    margin: 0 auto $paragraph-margin-bottom;
+
+    .figure-img {
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    > .figure-caption {
+        display: table-caption;
+        caption-side: bottom;
+        max-width: none;
+        margin: 0;
+    }
+}
+
 pre {
     @extend .p-2;
 }

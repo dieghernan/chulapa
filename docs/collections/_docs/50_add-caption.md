@@ -33,6 +33,16 @@ your photograph. Keep `relative_url` for a repository-based site. The caption is
 visible to readers; it does not replace the alternative text in square brackets.
 Keep a blank line before the caption and no blank line between it and `{: .caption}`.
 
+In the development version, the `default` and `landingpage` layouts turn an
+image alone in its paragraph, optionally linked, and the caption right after it
+into a Bootstrap figure (`.figure`, `.figure-img` and `.figure-caption`). The
+caption is then associated with its image, starts at the
+image's left edge and wraps to its width; under a narrow image it keeps a
+readable width. A caption placed before its image, or after an image that has a
+class or shares its paragraph, stays as written. Custom CSS for `p.caption` or
+for the image's paragraph should also target `.chulapa-figure` and
+`.figure-caption`.
+
 ## Publish and verify
 
 Commit on the publishing branch, wait for **Actions** to succeed and open the
