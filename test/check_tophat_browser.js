@@ -10,8 +10,8 @@ const manifest = require('../_sass/vendor/tophat/source.json');
 const digest = text=>crypto.createHash('sha256').update(text).digest('hex');
 const compile = text=>sass.compileString(text, {loadPaths:[root+'/_sass'],logger:{warn(){}}}).css;
 const navbar = /\.navbar-dark\.bg-primary\s*\{\s*background-color:\s*#111111\s*!important;\s*\}/g;
-// Only the original navbar rule moves to after Bootstrap. Everything else must
-// compile identically, including the retained accessibility corrections.
+// The original navbar rule moves to after Bootstrap. Compare the rest against
+// the legacy CSS with Minco's restored font.
 const canonical = css=>css
  .replace(/\/\*[\s\S]*?\*\//g, '')
  .replace(navbar, '')
@@ -33,7 +33,12 @@ const properties = ['color','backgroundColor','backgroundImage','borderTopColor'
   for (const skin of Object.keys(manifest.skins)) {
    const directory = path.join(root, '_sass/vendor/tophat', skin);
    const original = fs.readFileSync(path.join(directory, 'theme.scss'), 'utf8');
-   const legacy = fs.readFileSync(path.join(__dirname, 'fixtures/tophat-legacy', skin+'.scss'), 'utf8');
+   let legacy = fs.readFileSync(path.join(__dirname, 'fixtures/tophat-legacy', skin+'.scss'), 'utf8');
+   if (skin === 'minco') {
+    legacy = legacy
+     .replace('@import url(https://fonts.googleapis.com/css?family=Crete+Round', '@import url(https://fonts.googleapis.com/css?family=Nunito:200,300,400,700);\n@import url(https://fonts.googleapis.com/css?family=Crete+Round')
+     .replace("$headings-font-family: 'Crete Round';", "$font-family-base: Nunito;\n$headings-font-family: 'Crete Round';");
+   }
    assert.equal(digest(original), manifest.skins[skin].sha256, skin+': retain unmodified pinned source');
    for (const [file, expected] of Object.entries(adapt(original, skin))) assert.equal(fs.readFileSync(path.join(directory,file),'utf8'),expected,`${skin}/${file}: regenerate`);
    let skinChecks = 0;
@@ -66,7 +71,7 @@ const properties = ['color','backgroundColor','backgroundImage','borderTopColor'
   await page.setContent(`<style>${custom.replace(/^@import[^\n]+$/gm,'')}</style><button class="btn btn-primary">Primary</button><button class="btn btn-danger">Danger</button>`);
   assert.deepEqual(await page.locator('button').evaluateAll(els=>els.map(el=>getComputedStyle(el).backgroundColor)),['rgb(18, 52, 86)','rgb(101, 67, 33)']);
    checks+=skinChecks;
-   console.log(`${skin}: identical legacy CSS, ${skinChecks} rendered comparisons and palette overrides passed.`);
+   console.log(`${skin}: expected CSS, ${skinChecks} rendered comparisons and palette overrides passed.`);
   }
   console.log(`TopHat: ${Object.keys(manifest.skins).length} skins, pinned sources/adapters, single grid and ${checks} component/state/viewport comparisons passed.`);
  } finally {await browser.close();}

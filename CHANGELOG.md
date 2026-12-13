@@ -21,6 +21,10 @@
 
 ### Fixed
 
+-   Restore Minco's Nunito body font from Top Hat and Solar's Source Sans Pro from Bootswatch v4.
+
+-   Use Source Sans Pro in Solar.
+
 -   Show the deferred YouTube play button only once it works. Without JavaScript, the link to the video remains available.
 
 -   Declare `bigdecimal` in the example Gemfiles so fresh Jekyll builds on Ruby 3.4 can load Liquid 4 (#239).
