@@ -1,78 +1,78 @@
 {
   "posts": {
     "https://dieghernan.github.io/chulapa/": {
-      "https://github.com/dieghernan/chulapa/releases": "7391730086e1be9a5ffcb151a67a64c5dcd54bb5ddae385953ece87380b6ab03"
+      "https://github.com/dieghernan/chulapa/releases": "6a237f06dd4176d08b40f2737fcf16759a652b0064fde3978cb0fd19018b3dd2"
     },
     "https://dieghernan.github.io/chulapa/404.html": {
-      "https://www.algolia.com/?utm_source=instantsearch.js&utm_medium=website&utm_campaign=poweredby": "5b297c90b19770d942da10e2ee0844e6e68db14dcb4bafc2f5cd3f3a89518a53"
+      "https://www.algolia.com/?utm_source=instantsearch.js&utm_medium=website&utm_campaign=poweredby": "bae0fffa3e0630ec25f27567ffa5f5fe60b4679974a380befed0e686c0334bb7"
     },
     "https://dieghernan.github.io/chulapa/archive": {
-      "https://github.com/dieghernan/": "1a57d807012f351ae95e24945d7b20998ac9c50169d5e496d430d789d2ad5cbb"
+      "https://github.com/dieghernan/": "3a311a11599f89888e5a818f4868af98d40d81d6c2403bd1ddcdf68e036f9f2f"
     },
     "https://dieghernan.github.io/chulapa/blog/": {
-      "https://github.com/dieghernan/": "466eb85faebb8af33eae412c1888ea3234a80ed6536756e006c3682affef5d96"
+      "https://github.com/dieghernan/": "ce1435c8a8fd3e70fd5deac8d027232a08f157b4535909c48bd87d5e7e911ae1"
     },
     "https://dieghernan.github.io/chulapa/blog/20200515_welcome": {
-      "https://beautifuljekyll.com/": "32ad54357e19cf667f8f273dcd6aee4741b019dc086dfca2a614d42bf4fd0f15",
+      "https://beautifuljekyll.com/": "833dbb98b6c7a6f8cec9ffbda2b3a85ae234d5f3760e07cd9214509004a89db8",
       "https://github.com/dieghernan/chulapa/blob/main/CHANGELOG.md": "a267ed9403b9075855a70572ad8a15a742bcb2f132814b8f21262ceea65c0b13",
-      "https://mmistakes.github.io/minimal-mistakes/": "32ad54357e19cf667f8f273dcd6aee4741b019dc086dfca2a614d42bf4fd0f15"
+      "https://mmistakes.github.io/minimal-mistakes/": "833dbb98b6c7a6f8cec9ffbda2b3a85ae234d5f3760e07cd9214509004a89db8"
     },
     "https://dieghernan.github.io/chulapa/blog/20261009_building-a-documentation-chatbot": {
       "https://dieghernan.github.io/202610_building-a-documentation-chatbot/": "82d0f6bbbb5febee5f98b272ef3e9454a8150e8ee7352d28542e2123801303dc"
     },
     "https://dieghernan.github.io/chulapa/blog/20261009_chulapa-v2-1-0": {
-      "https://github.com/dieghernan/chulapa/discussions": "634c4eee3a19ecca1a548f2e3531d1d2d88d157d50549f40ad097d4b09d145fb",
-      "https://github.com/dieghernan/chulapa/releases/tag/v2.1.0": "634c4eee3a19ecca1a548f2e3531d1d2d88d157d50549f40ad097d4b09d145fb",
-      "https://rubygems.org/gems/chulapa-jekyll/versions/2.1.0": "634c4eee3a19ecca1a548f2e3531d1d2d88d157d50549f40ad097d4b09d145fb"
+      "https://github.com/dieghernan/chulapa/discussions": "7f08fa07f0e873142b60778a63e572606af9adc231026bc7f601c7f5a919e867",
+      "https://github.com/dieghernan/chulapa/releases/tag/v2.1.0": "7f08fa07f0e873142b60778a63e572606af9adc231026bc7f601c7f5a919e867",
+      "https://rubygems.org/gems/chulapa-jekyll/versions/2.1.0": "7f08fa07f0e873142b60778a63e572606af9adc231026bc7f601c7f5a919e867"
     },
     "https://dieghernan.github.io/chulapa/blog/20261022_chulapa-v2-2-0": {
-      "https://github.com/dieghernan/chulapa/discussions": "3428978f2526470b8cd0b39e3a321b7c8e3e21ab314b8bb571f08bb1a3e6b6f0",
-      "https://github.com/dieghernan/chulapa/releases/tag/v2.2.0": "3428978f2526470b8cd0b39e3a321b7c8e3e21ab314b8bb571f08bb1a3e6b6f0",
-      "https://mermaid.js.org/": "3428978f2526470b8cd0b39e3a321b7c8e3e21ab314b8bb571f08bb1a3e6b6f0",
-      "https://www.goatcounter.com/": "3428978f2526470b8cd0b39e3a321b7c8e3e21ab314b8bb571f08bb1a3e6b6f0"
+      "https://github.com/dieghernan/chulapa/discussions": "31ccc91c6f4aec83a28cb37251a4538c4b298bc3100d090c0fe52a68995eab95",
+      "https://github.com/dieghernan/chulapa/releases/tag/v2.2.0": "31ccc91c6f4aec83a28cb37251a4538c4b298bc3100d090c0fe52a68995eab95",
+      "https://mermaid.js.org/": "31ccc91c6f4aec83a28cb37251a4538c4b298bc3100d090c0fe52a68995eab95",
+      "https://www.goatcounter.com/": "31ccc91c6f4aec83a28cb37251a4538c4b298bc3100d090c0fe52a68995eab95"
     },
     "https://dieghernan.github.io/chulapa/blog/20261120_chulapa-v2-3-0": {
-      "https://github.com/dieghernan/chulapa-101": "661922583c9f60eacc0c4929b5207da44ee184a54d33cadbdd11b28d01650a23",
-      "https://github.com/dieghernan/chulapa/blob/v2.3.0/CHANGELOG.md": "661922583c9f60eacc0c4929b5207da44ee184a54d33cadbdd11b28d01650a23",
-      "https://github.com/dieghernan/chulapa/discussions": "661922583c9f60eacc0c4929b5207da44ee184a54d33cadbdd11b28d01650a23",
-      "https://github.com/dieghernan/chulapa/releases/tag/v2.3.0": "661922583c9f60eacc0c4929b5207da44ee184a54d33cadbdd11b28d01650a23",
-      "https://rubygems.org/gems/chulapa-jekyll/versions/2.3.0": "661922583c9f60eacc0c4929b5207da44ee184a54d33cadbdd11b28d01650a23"
+      "https://github.com/dieghernan/chulapa-101": "cb471fcf72367e634c6b1002e30a1db9c8f8dddee66e588c65b5aa329f074ba7",
+      "https://github.com/dieghernan/chulapa/blob/v2.3.0/CHANGELOG.md": "cb471fcf72367e634c6b1002e30a1db9c8f8dddee66e588c65b5aa329f074ba7",
+      "https://github.com/dieghernan/chulapa/discussions": "cb471fcf72367e634c6b1002e30a1db9c8f8dddee66e588c65b5aa329f074ba7",
+      "https://github.com/dieghernan/chulapa/releases/tag/v2.3.0": "cb471fcf72367e634c6b1002e30a1db9c8f8dddee66e588c65b5aa329f074ba7",
+      "https://rubygems.org/gems/chulapa-jekyll/versions/2.3.0": "cb471fcf72367e634c6b1002e30a1db9c8f8dddee66e588c65b5aa329f074ba7"
     },
     "https://dieghernan.github.io/chulapa/blog/20261120_why-chulapa": {
-      "https://commons.wikimedia.org/wiki/File:1895-08-17,_Blanco_y_Negro,_La_Virgen_de_la_Paloma_(a)_(cropped)_Vista_exterior_de_la_capilla,_Franzen.jpg": "e451ff483031756f71fab406f113f4bde08f08253d0018955f7b536fb65d9824",
-      "https://commons.wikimedia.org/wiki/File:1907-05-18,_Blanco_y_Negro,_Madrid,_La_romer%C3%ADa_de_San_Isidro,_Go%C3%B1i.jpg": "e451ff483031756f71fab406f113f4bde08f08253d0018955f7b536fb65d9824",
-      "https://commons.wikimedia.org/wiki/File:Calle_de_la_Cava_Baja_(Madrid)1.jpg": "e451ff483031756f71fab406f113f4bde08f08253d0018955f7b536fb65d9824",
-      "https://cultura.castillalamancha.es/museos/exposiciones-temporales/alfredo-ruiz-de-luna-un-ceramista-talaverano-en-madrid": "e451ff483031756f71fab406f113f4bde08f08253d0018955f7b536fb65d9824",
-      "https://diccionariobiograficodecastillalamancha.es/biografias/francisco-goni-soler/": "e451ff483031756f71fab406f113f4bde08f08253d0018955f7b536fb65d9824",
-      "https://en.wikipedia.org/wiki/Agust%C3%ADn_Lara": "e451ff483031756f71fab406f113f4bde08f08253d0018955f7b536fb65d9824",
-      "https://en.wikipedia.org/wiki/Lola_Flores": "e451ff483031756f71fab406f113f4bde08f08253d0018955f7b536fb65d9824",
-      "https://ferpal.studio/work/ferpal-sans/": "e451ff483031756f71fab406f113f4bde08f08253d0018955f7b536fb65d9824",
-      "https://open.spotify.com/track/5UIiMI6l7cRSXueD3P5LRF": "e451ff483031756f71fab406f113f4bde08f08253d0018955f7b536fb65d9824",
-      "https://tipografies.com/about": "e451ff483031756f71fab406f113f4bde08f08253d0018955f7b536fb65d9824",
-      "https://typemedia2017.com/pablo/": "e451ff483031756f71fab406f113f4bde08f08253d0018955f7b536fb65d9824",
-      "https://www.azkunazentroa.eus/es/artistas/silvia-fernandez-palomar/": "e451ff483031756f71fab406f113f4bde08f08253d0018955f7b536fb65d9824",
-      "https://www.domestika.org/en/mercedes_debellard": "e451ff483031756f71fab406f113f4bde08f08253d0018955f7b536fb65d9824",
-      "https://www.esmadrid.com/en/whats-on/august-fiestas-madrid": "e451ff483031756f71fab406f113f4bde08f08253d0018955f7b536fb65d9824",
-      "https://www.esmadrid.com/file/189655/download?token=GQKiDHDY": "e451ff483031756f71fab406f113f4bde08f08253d0018955f7b536fb65d9824",
-      "https://www.esmadrid.com/folclore-madrid": "e451ff483031756f71fab406f113f4bde08f08253d0018955f7b536fb65d9824",
-      "https://www.esmadrid.com/ruta-san-isidro": "e451ff483031756f71fab406f113f4bde08f08253d0018955f7b536fb65d9824",
-      "https://www.esmadrid.com/sites/default/files/esmadrid_magazine_mayo_2024.pdf": "e451ff483031756f71fab406f113f4bde08f08253d0018955f7b536fb65d9824",
-      "https://www.rtve.es/noticias/christian-franzen/": "e451ff483031756f71fab406f113f4bde08f08253d0018955f7b536fb65d9824"
+      "https://commons.wikimedia.org/wiki/File:1895-08-17,_Blanco_y_Negro,_La_Virgen_de_la_Paloma_(a)_(cropped)_Vista_exterior_de_la_capilla,_Franzen.jpg": "e4d817c6edcb41108b1f6e1564945262bc400e2030c86a9eab79747ad4379c03",
+      "https://commons.wikimedia.org/wiki/File:1907-05-18,_Blanco_y_Negro,_Madrid,_La_romer%C3%ADa_de_San_Isidro,_Go%C3%B1i.jpg": "e4d817c6edcb41108b1f6e1564945262bc400e2030c86a9eab79747ad4379c03",
+      "https://commons.wikimedia.org/wiki/File:Calle_de_la_Cava_Baja_(Madrid)1.jpg": "e4d817c6edcb41108b1f6e1564945262bc400e2030c86a9eab79747ad4379c03",
+      "https://cultura.castillalamancha.es/museos/exposiciones-temporales/alfredo-ruiz-de-luna-un-ceramista-talaverano-en-madrid": "e4d817c6edcb41108b1f6e1564945262bc400e2030c86a9eab79747ad4379c03",
+      "https://diccionariobiograficodecastillalamancha.es/biografias/francisco-goni-soler/": "e4d817c6edcb41108b1f6e1564945262bc400e2030c86a9eab79747ad4379c03",
+      "https://en.wikipedia.org/wiki/Agust%C3%ADn_Lara": "e4d817c6edcb41108b1f6e1564945262bc400e2030c86a9eab79747ad4379c03",
+      "https://en.wikipedia.org/wiki/Lola_Flores": "e4d817c6edcb41108b1f6e1564945262bc400e2030c86a9eab79747ad4379c03",
+      "https://ferpal.studio/work/ferpal-sans/": "e4d817c6edcb41108b1f6e1564945262bc400e2030c86a9eab79747ad4379c03",
+      "https://open.spotify.com/track/5UIiMI6l7cRSXueD3P5LRF": "e4d817c6edcb41108b1f6e1564945262bc400e2030c86a9eab79747ad4379c03",
+      "https://tipografies.com/about": "e4d817c6edcb41108b1f6e1564945262bc400e2030c86a9eab79747ad4379c03",
+      "https://typemedia2017.com/pablo/": "e4d817c6edcb41108b1f6e1564945262bc400e2030c86a9eab79747ad4379c03",
+      "https://www.azkunazentroa.eus/es/artistas/silvia-fernandez-palomar/": "e4d817c6edcb41108b1f6e1564945262bc400e2030c86a9eab79747ad4379c03",
+      "https://www.domestika.org/en/mercedes_debellard": "e4d817c6edcb41108b1f6e1564945262bc400e2030c86a9eab79747ad4379c03",
+      "https://www.esmadrid.com/en/whats-on/august-fiestas-madrid": "e4d817c6edcb41108b1f6e1564945262bc400e2030c86a9eab79747ad4379c03",
+      "https://www.esmadrid.com/file/189655/download?token=GQKiDHDY": "e4d817c6edcb41108b1f6e1564945262bc400e2030c86a9eab79747ad4379c03",
+      "https://www.esmadrid.com/folclore-madrid": "e4d817c6edcb41108b1f6e1564945262bc400e2030c86a9eab79747ad4379c03",
+      "https://www.esmadrid.com/ruta-san-isidro": "e4d817c6edcb41108b1f6e1564945262bc400e2030c86a9eab79747ad4379c03",
+      "https://www.esmadrid.com/sites/default/files/esmadrid_magazine_mayo_2024.pdf": "e4d817c6edcb41108b1f6e1564945262bc400e2030c86a9eab79747ad4379c03",
+      "https://www.rtve.es/noticias/christian-franzen/": "e4d817c6edcb41108b1f6e1564945262bc400e2030c86a9eab79747ad4379c03"
     },
     "https://dieghernan.github.io/chulapa/blog/page2/": {
-      "https://github.com/dieghernan/": "bab444ff9d167197cce3d4c4e3c282964a859234f3cf3fdde56b3be505008d7a"
+      "https://github.com/dieghernan/": "7a1cbeb9fcc7c74badd1c95f4da165ac1b021d359da9cb44a9172f48c511351b"
     },
     "https://dieghernan.github.io/chulapa/categories": {
-      "https://github.com/dieghernan/": "84a2e5a9a4738e165088b3b28c3838552a73355cfb2c1c05fb103d7a1d2d41f5",
-      "https://github.com/github/": "84a2e5a9a4738e165088b3b28c3838552a73355cfb2c1c05fb103d7a1d2d41f5"
+      "https://github.com/dieghernan/": "a3aef1c5609e4ffb9a1f45209f0764f3a5856d1d4774656dee5f1b48e3ca8a96",
+      "https://github.com/github/": "a3aef1c5609e4ffb9a1f45209f0764f3a5856d1d4774656dee5f1b48e3ca8a96"
     },
     "https://dieghernan.github.io/chulapa/contribute": {
       "https://github.com/dieghernan/chulapa/blob/main/_includes/snippets/datetranslate.html": "31867a28c5b2b9b3835e65cb2de6425eeda1152365c8ff0e59af12cc868d7ee5",
       "https://github.com/dieghernan/chulapa/issues/new/choose": "31867a28c5b2b9b3835e65cb2de6425eeda1152365c8ff0e59af12cc868d7ee5"
     },
     "https://dieghernan.github.io/chulapa/demo": {
-      "https://github.com/dieghernan/": "41167b8f93d6be5cd56ff50232b95f36e8187986a84a3f8d2df6fe9238f646b3",
-      "https://github.com/github/": "41167b8f93d6be5cd56ff50232b95f36e8187986a84a3f8d2df6fe9238f646b3"
+      "https://github.com/dieghernan/": "b890a389e75ddc9707cf4d95f969ffb9086b945da1335372b59770a99e7dbf74",
+      "https://github.com/github/": "b890a389e75ddc9707cf4d95f969ffb9086b945da1335372b59770a99e7dbf74"
     },
     "https://dieghernan.github.io/chulapa/demo/01-plainpage": {},
     "https://dieghernan.github.io/chulapa/demo/02-plainpage-img": {},
@@ -83,10 +83,10 @@
     "https://dieghernan.github.io/chulapa/demo/07-guestauthor-no-avatar": {},
     "https://dieghernan.github.io/chulapa/demo/08-minimal": {
       "https://getbootstrap.com/docs/4.5/examples/": "2afa10c0b157f784d89322786fba674329479d65b210150f05eec49cbcfed5fa",
-      "https://getbootstrap.com/docs/4.6/examples/": "c1468e1b1022034292b5a0425f8ca8adedc57b76406fd004fd356719b97ea67f",
-      "https://startbootstrap.com/": "c1468e1b1022034292b5a0425f8ca8adedc57b76406fd004fd356719b97ea67f",
-      "https://startbootstrap.com/previews/one-page-wonder/": "c1468e1b1022034292b5a0425f8ca8adedc57b76406fd004fd356719b97ea67f",
-      "https://www.google.com/search?q=%22Bootstrap+Templates%22": "c1468e1b1022034292b5a0425f8ca8adedc57b76406fd004fd356719b97ea67f"
+      "https://getbootstrap.com/docs/4.6/examples/": "b9a6a7cff0854d2912aed1fcf2deb41f10d07a8cd2aa2e9be0643e2a1fd08234",
+      "https://startbootstrap.com/": "b9a6a7cff0854d2912aed1fcf2deb41f10d07a8cd2aa2e9be0643e2a1fd08234",
+      "https://startbootstrap.com/previews/one-page-wonder/": "b9a6a7cff0854d2912aed1fcf2deb41f10d07a8cd2aa2e9be0643e2a1fd08234",
+      "https://www.google.com/search?q=%22Bootstrap+Templates%22": "b9a6a7cff0854d2912aed1fcf2deb41f10d07a8cd2aa2e9be0643e2a1fd08234"
     },
     "https://dieghernan.github.io/chulapa/demo/09-image-header": {},
     "https://dieghernan.github.io/chulapa/demo/10-plainpage-notags": {},
@@ -95,45 +95,45 @@
     "https://dieghernan.github.io/chulapa/demo/13-mermaid": {},
     "https://dieghernan.github.io/chulapa/demo/14-photoswipe": {},
     "https://dieghernan.github.io/chulapa/demo/15-kitchen-sink": {
-      "https://github.com/dieghernan/chulapa/blob/main/docs/collections/_posts/2026-11-14-kitchen-sink.md": "9116306f7e1a06f7886e9bba4af276dec3f1c2469ff9199d53ce5e30ba3ddf1f",
+      "https://github.com/dieghernan/chulapa/blob/main/docs/collections/_posts/2026-11-14-kitchen-sink.md": "9f09e40a73c6197f37194af0f7215ac296c485ff2fe6d12958d5d4a5fab45b62",
       "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "3db75d87091de6d3c640fdebe82ef671386033a4a5fc1b98e6c53c27d65dccef",
-      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "9116306f7e1a06f7886e9bba4af276dec3f1c2469ff9199d53ce5e30ba3ddf1f"
+      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "9f09e40a73c6197f37194af0f7215ac296c485ff2fe6d12958d5d4a5fab45b62"
     },
     "https://dieghernan.github.io/chulapa/demo/archive": {
-      "https://github.com/dieghernan/": "2bce4df9c76fd827a6963f4a15c7e7226e647c559ed6043b6bef7064f4ba2a5f",
-      "https://github.com/github/": "2bce4df9c76fd827a6963f4a15c7e7226e647c559ed6043b6bef7064f4ba2a5f"
+      "https://github.com/dieghernan/": "d6acea7a1fe660d26f4a4d65b4cc7f196ba0f29189339069a6809c35e4ddb004",
+      "https://github.com/github/": "d6acea7a1fe660d26f4a4d65b4cc7f196ba0f29189339069a6809c35e4ddb004"
     },
     "https://dieghernan.github.io/chulapa/demo/category": {
-      "https://github.com/dieghernan/": "4170470cb275f69b77522e93a294e4af3aa797768cde4b548f710a624af3c5d4",
-      "https://github.com/dieghernan/chulapa/blob/main/docs/_pages/demo_category.md": "4170470cb275f69b77522e93a294e4af3aa797768cde4b548f710a624af3c5d4",
-      "https://github.com/github/": "4170470cb275f69b77522e93a294e4af3aa797768cde4b548f710a624af3c5d4"
+      "https://github.com/dieghernan/": "1c8d55c9703f4f3fce566070867095a5e7fe1fba804b12464c90106d8ecedda9",
+      "https://github.com/dieghernan/chulapa/blob/main/docs/_pages/demo_category.md": "1c8d55c9703f4f3fce566070867095a5e7fe1fba804b12464c90106d8ecedda9",
+      "https://github.com/github/": "1c8d55c9703f4f3fce566070867095a5e7fe1fba804b12464c90106d8ecedda9"
     },
     "https://dieghernan.github.io/chulapa/demo/minimal-header": {},
     "https://dieghernan.github.io/chulapa/demo/starter-personal-blog": {
-      "https://github.com/dieghernan/chulapa/blob/main/examples/personal-blog/_posts/2026-01-01-first-post.md": "53b9a042c73c3ac6cd4af8d1f6c2d8e5b10e9a0422cb0bf2e914cde4d1e242e8",
-      "https://github.com/dieghernan/chulapa/tree/main/examples/personal-blog": "53b9a042c73c3ac6cd4af8d1f6c2d8e5b10e9a0422cb0bf2e914cde4d1e242e8"
+      "https://github.com/dieghernan/chulapa/blob/main/examples/personal-blog/_posts/2026-01-01-first-post.md": "1f78badb6eb8ffde5d3c5b1a200a0c9ce6a9a1a9b711670c2ca8773c727df749",
+      "https://github.com/dieghernan/chulapa/tree/main/examples/personal-blog": "1f78badb6eb8ffde5d3c5b1a200a0c9ce6a9a1a9b711670c2ca8773c727df749"
     },
     "https://dieghernan.github.io/chulapa/demo/starter-portfolio": {
-      "https://github.com/dieghernan/chulapa/blob/main/examples/portfolio/_projects/field-notes.md": "d1aa10f8de8626fbf333318b9f0e86be648bc520664974167b0728c3413dddb5",
-      "https://github.com/dieghernan/chulapa/blob/main/examples/portfolio/_projects/site-redesign.md": "d1aa10f8de8626fbf333318b9f0e86be648bc520664974167b0728c3413dddb5",
-      "https://github.com/dieghernan/chulapa/tree/main/examples/portfolio": "d1aa10f8de8626fbf333318b9f0e86be648bc520664974167b0728c3413dddb5"
+      "https://github.com/dieghernan/chulapa/blob/main/examples/portfolio/_projects/field-notes.md": "132ce71abd485e8a4011bc1e64b358fda6fe0adc6f6ec77a18212112482991dc",
+      "https://github.com/dieghernan/chulapa/blob/main/examples/portfolio/_projects/site-redesign.md": "132ce71abd485e8a4011bc1e64b358fda6fe0adc6f6ec77a18212112482991dc",
+      "https://github.com/dieghernan/chulapa/tree/main/examples/portfolio": "132ce71abd485e8a4011bc1e64b358fda6fe0adc6f6ec77a18212112482991dc"
     },
     "https://dieghernan.github.io/chulapa/demo/starter-project": {
-      "https://github.com/dieghernan/chulapa/tree/main/examples/project": "6928aeee42faf65583d96617723eaa5714ed5aac9298116ab25ac6197ab18e76"
+      "https://github.com/dieghernan/chulapa/tree/main/examples/project": "4036a59f5805994fec653da49e6dc97f40b2c2aa75650a7f09b62cb672291861"
     },
     "https://dieghernan.github.io/chulapa/demo/starter-technical-blog": {
-      "https://github.com/dieghernan/chulapa/blob/main/examples/technical-blog/_posts/2026-01-01-first-post.md": "a1f802ccb8c6dc8bc080d54f39da6a34551a58ee9e48cb87615f5195d4683269",
-      "https://github.com/dieghernan/chulapa/tree/main/examples/technical-blog": "a1f802ccb8c6dc8bc080d54f39da6a34551a58ee9e48cb87615f5195d4683269"
+      "https://github.com/dieghernan/chulapa/blob/main/examples/technical-blog/_posts/2026-01-01-first-post.md": "6391ad6a9eece5f592af42f08c00b74ed7b50bdb0dc2551c321209d73b356e71",
+      "https://github.com/dieghernan/chulapa/tree/main/examples/technical-blog": "6391ad6a9eece5f592af42f08c00b74ed7b50bdb0dc2551c321209d73b356e71"
     },
     "https://dieghernan.github.io/chulapa/demo/tags": {
-      "https://github.com/dieghernan/": "81a5a585c0afa896ee8941c24294937409a1cf66636ddac280b084a46f613383",
-      "https://github.com/dieghernan/chulapa/blob/main/docs/_pages/demo_tags.md": "81a5a585c0afa896ee8941c24294937409a1cf66636ddac280b084a46f613383",
-      "https://github.com/github/": "81a5a585c0afa896ee8941c24294937409a1cf66636ddac280b084a46f613383"
+      "https://github.com/dieghernan/": "fb9b4fd829b1ce9bd73cd3e03f6fc67db516f2438db6847e5bbd27021d848980",
+      "https://github.com/dieghernan/chulapa/blob/main/docs/_pages/demo_tags.md": "fb9b4fd829b1ce9bd73cd3e03f6fc67db516f2438db6847e5bbd27021d848980",
+      "https://github.com/github/": "fb9b4fd829b1ce9bd73cd3e03f6fc67db516f2438db6847e5bbd27021d848980"
     },
     "https://dieghernan.github.io/chulapa/docs": {},
     "https://dieghernan.github.io/chulapa/docs/00-start": {
-      "https://dieghernan.github.io/chulapa-101/": "5780d11be81bb0fcfe3c7cb7a43bcb3972887acc5fff93be33d04eee9fa12e60",
-      "https://github.com/dieghernan/chulapa-101/generate": "5780d11be81bb0fcfe3c7cb7a43bcb3972887acc5fff93be33d04eee9fa12e60"
+      "https://dieghernan.github.io/chulapa-101/": "dd91c98e9a6320b85fb866e067b7da4e71f9b961076cfbc80cff12bd80acfc2f",
+      "https://github.com/dieghernan/chulapa-101/generate": "dd91c98e9a6320b85fb866e067b7da4e71f9b961076cfbc80cff12bd80acfc2f"
     },
     "https://dieghernan.github.io/chulapa/docs/01-install": {
       "https://dieghernan.github.io/chulapa-101/": "0c41c0a834363798206db9e2897fc7fdf242f0225cf3f20a7395db12a9bea006"
@@ -143,69 +143,69 @@
       "https://developers.google.com/custom-search": "db7584b54b21fb71dae963c84e4f62559d138c9f17275af5bec2b1563276d9fe",
       "https://disqus.com/": "db7584b54b21fb71dae963c84e4f62559d138c9f17275af5bec2b1563276d9fe",
       "https://docs.github.com/en/discussions": "db7584b54b21fb71dae963c84e4f62559d138c9f17275af5bec2b1563276d9fe",
-      "https://fontawesome.com/icons": "171125eee68e1834ceae468f0336314f0803abf1637ee39db206a5cae69f5dd7",
-      "https://fontawesome.com/icons?d=gallery": "171125eee68e1834ceae468f0336314f0803abf1637ee39db206a5cae69f5dd7",
-      "https://giscus.app/": "171125eee68e1834ceae468f0336314f0803abf1637ee39db206a5cae69f5dd7",
-      "https://github.com/algolia/jekyll-algolia/blob/main/docs-src/src/options.md": "171125eee68e1834ceae468f0336314f0803abf1637ee39db206a5cae69f5dd7",
+      "https://fontawesome.com/icons": "cc4e2f389fa4751518fee8cba4fc50968b21d5b77a04d2cf66add1cc5381ed91",
+      "https://fontawesome.com/icons?d=gallery": "cc4e2f389fa4751518fee8cba4fc50968b21d5b77a04d2cf66add1cc5381ed91",
+      "https://giscus.app/": "cc4e2f389fa4751518fee8cba4fc50968b21d5b77a04d2cf66add1cc5381ed91",
+      "https://github.com/algolia/jekyll-algolia/blob/main/docs-src/src/options.md": "cc4e2f389fa4751518fee8cba4fc50968b21d5b77a04d2cf66add1cc5381ed91",
       "https://github.com/christian-fei/Simple-Jekyll-Search": "db7584b54b21fb71dae963c84e4f62559d138c9f17275af5bec2b1563276d9fe",
-      "https://github.com/dieghernan/chulapa/blob/main/_config.yml": "171125eee68e1834ceae468f0336314f0803abf1637ee39db206a5cae69f5dd7",
-      "https://github.com/dieghernan/chulapa/blob/main/docs/blog/index.html": "171125eee68e1834ceae468f0336314f0803abf1637ee39db206a5cae69f5dd7",
+      "https://github.com/dieghernan/chulapa/blob/main/_config.yml": "cc4e2f389fa4751518fee8cba4fc50968b21d5b77a04d2cf66add1cc5381ed91",
+      "https://github.com/dieghernan/chulapa/blob/main/docs/blog/index.html": "cc4e2f389fa4751518fee8cba4fc50968b21d5b77a04d2cf66add1cc5381ed91",
       "https://github.com/djyde/cusdis": "db7584b54b21fb71dae963c84e4f62559d138c9f17275af5bec2b1563276d9fe",
-      "https://jch.penibelst.de/": "171125eee68e1834ceae468f0336314f0803abf1637ee39db206a5cae69f5dd7",
-      "https://jekyllrb.com/docs/configuration/front-matter-defaults/": "171125eee68e1834ceae468f0336314f0803abf1637ee39db206a5cae69f5dd7",
-      "https://jekyllrb.com/docs/configuration/options": "171125eee68e1834ceae468f0336314f0803abf1637ee39db206a5cae69f5dd7",
-      "https://jekyllrb.com/docs/configuration/options/": "171125eee68e1834ceae468f0336314f0803abf1637ee39db206a5cae69f5dd7",
-      "https://jekyllrb.com/docs/pagination/": "171125eee68e1834ceae468f0336314f0803abf1637ee39db206a5cae69f5dd7",
-      "https://jekyllrb.com/docs/step-by-step/09-collections/": "171125eee68e1834ceae468f0336314f0803abf1637ee39db206a5cae69f5dd7",
+      "https://jch.penibelst.de/": "cc4e2f389fa4751518fee8cba4fc50968b21d5b77a04d2cf66add1cc5381ed91",
+      "https://jekyllrb.com/docs/configuration/front-matter-defaults/": "cc4e2f389fa4751518fee8cba4fc50968b21d5b77a04d2cf66add1cc5381ed91",
+      "https://jekyllrb.com/docs/configuration/options": "cc4e2f389fa4751518fee8cba4fc50968b21d5b77a04d2cf66add1cc5381ed91",
+      "https://jekyllrb.com/docs/configuration/options/": "cc4e2f389fa4751518fee8cba4fc50968b21d5b77a04d2cf66add1cc5381ed91",
+      "https://jekyllrb.com/docs/pagination/": "cc4e2f389fa4751518fee8cba4fc50968b21d5b77a04d2cf66add1cc5381ed91",
+      "https://jekyllrb.com/docs/step-by-step/09-collections/": "cc4e2f389fa4751518fee8cba4fc50968b21d5b77a04d2cf66add1cc5381ed91",
       "https://lunrjs.com/": "db7584b54b21fb71dae963c84e4f62559d138c9f17275af5bec2b1563276d9fe",
       "https://welcomments.io/": "db7584b54b21fb71dae963c84e4f62559d138c9f17275af5bec2b1563276d9fe",
       "https://www.algolia.com/": "db7584b54b21fb71dae963c84e4f62559d138c9f17275af5bec2b1563276d9fe",
       "https://www.fusejs.io/": "db7584b54b21fb71dae963c84e4f62559d138c9f17275af5bec2b1563276d9fe",
-      "https://www.goatcounter.com/help/": "171125eee68e1834ceae468f0336314f0803abf1637ee39db206a5cae69f5dd7"
+      "https://www.goatcounter.com/help/": "cc4e2f389fa4751518fee8cba4fc50968b21d5b77a04d2cf66add1cc5381ed91"
     },
     "https://dieghernan.github.io/chulapa/docs/03-theming": {
       "https://getbootstrap.com/docs/4.5/getting-started/theming/": "c4bdc9b648d763dd5fec3fde3c996a89713f2101eed11d376833c191b09e004c",
-      "https://getbootstrap.com/docs/4.6/getting-started/theming/": "7118f4f8e6883f8aee0e47ab3371dd2c07aa78858851b10d5208716507f87650",
-      "https://github.com/dieghernan/chulapa/blob/main/_sass/bootstrap/_variables.scss": "7118f4f8e6883f8aee0e47ab3371dd2c07aa78858851b10d5208716507f87650"
+      "https://getbootstrap.com/docs/4.6/getting-started/theming/": "a86dd952c879d4f2f309edef4f6bfd6e428f8a101545cbfb58783ca446ebb246",
+      "https://github.com/dieghernan/chulapa/blob/main/_sass/bootstrap/_variables.scss": "a86dd952c879d4f2f309edef4f6bfd6e428f8a101545cbfb58783ca446ebb246"
     },
     "https://dieghernan.github.io/chulapa/docs/04-layouts": {
-      "https://apastyle.apa.org/style-grammar-guidelines/references/examples/blog-post-references": "c1f0afe9d8887d490e195352b3e50be58a8838acd4c8d080909edc27ae222a82",
-      "https://apastyle.apa.org/style-grammar-guidelines/references/examples/webpage-website-references": "c1f0afe9d8887d490e195352b3e50be58a8838acd4c8d080909edc27ae222a82",
-      "https://developer.spotify.com/documentation/embeds/tutorials/creating-an-embed": "c1f0afe9d8887d490e195352b3e50be58a8838acd4c8d080909edc27ae222a82",
+      "https://apastyle.apa.org/style-grammar-guidelines/references/examples/blog-post-references": "7eae108e51f15b4766e058d930e98adb6da67f33a026ef097e85d1a51d015291",
+      "https://apastyle.apa.org/style-grammar-guidelines/references/examples/webpage-website-references": "7eae108e51f15b4766e058d930e98adb6da67f33a026ef097e85d1a51d015291",
+      "https://developer.spotify.com/documentation/embeds/tutorials/creating-an-embed": "7eae108e51f15b4766e058d930e98adb6da67f33a026ef097e85d1a51d015291",
       "https://developers.google.com/search/docs/appearance/snippet": "563a9fed83e280f7eb854a08774ec8495827fe9e7c68c217d2ab8862ca695418",
       "https://developers.google.com/search/docs/appearance/structured-data/article": "563a9fed83e280f7eb854a08774ec8495827fe9e7c68c217d2ab8862ca695418",
-      "https://developers.google.com/search/docs/appearance/structured-data/breadcrumb": "c1f0afe9d8887d490e195352b3e50be58a8838acd4c8d080909edc27ae222a82",
-      "https://developers.google.com/search/docs/appearance/structured-data/video": "c1f0afe9d8887d490e195352b3e50be58a8838acd4c8d080909edc27ae222a82",
+      "https://developers.google.com/search/docs/appearance/structured-data/breadcrumb": "7eae108e51f15b4766e058d930e98adb6da67f33a026ef097e85d1a51d015291",
+      "https://developers.google.com/search/docs/appearance/structured-data/video": "7eae108e51f15b4766e058d930e98adb6da67f33a026ef097e85d1a51d015291",
       "https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls": "563a9fed83e280f7eb854a08774ec8495827fe9e7c68c217d2ab8862ca695418",
       "https://developers.google.com/search/docs/crawling-indexing/robots-meta-tag": "563a9fed83e280f7eb854a08774ec8495827fe9e7c68c217d2ab8862ca695418",
-      "https://dieghernan.github.io/202203_Corona-timelapse/": "c1f0afe9d8887d490e195352b3e50be58a8838acd4c8d080909edc27ae222a82",
+      "https://dieghernan.github.io/202203_Corona-timelapse/": "7eae108e51f15b4766e058d930e98adb6da67f33a026ef097e85d1a51d015291",
       "https://dieghernan.github.io/chulapa-101/": "563a9fed83e280f7eb854a08774ec8495827fe9e7c68c217d2ab8862ca695418",
       "https://getbootstrap.com/docs/4.5/components/card/": "563a9fed83e280f7eb854a08774ec8495827fe9e7c68c217d2ab8862ca695418",
       "https://github.com/algolia/jekyll-algolia/blob/main/docs-src/src/options.md": "563a9fed83e280f7eb854a08774ec8495827fe9e7c68c217d2ab8862ca695418",
-      "https://github.com/allejo/jekyll-toc": "c1f0afe9d8887d490e195352b3e50be58a8838acd4c8d080909edc27ae222a82",
-      "https://github.com/dieghernan/chulapa-101/blob/main/index.html": "c1f0afe9d8887d490e195352b3e50be58a8838acd4c8d080909edc27ae222a82",
-      "https://github.com/dieghernan/chulapa/blob/main/docs/_pages/demo_searchfusejs.html": "c1f0afe9d8887d490e195352b3e50be58a8838acd4c8d080909edc27ae222a82",
-      "https://github.com/dieghernan/chulapa/blob/main/docs/_pages/demo_searchlunr.html": "c1f0afe9d8887d490e195352b3e50be58a8838acd4c8d080909edc27ae222a82",
-      "https://github.com/dieghernan/chulapa/blob/main/docs/_pages/demo_searchminisearch.html": "c1f0afe9d8887d490e195352b3e50be58a8838acd4c8d080909edc27ae222a82",
+      "https://github.com/allejo/jekyll-toc": "7eae108e51f15b4766e058d930e98adb6da67f33a026ef097e85d1a51d015291",
+      "https://github.com/dieghernan/chulapa-101/blob/main/index.html": "7eae108e51f15b4766e058d930e98adb6da67f33a026ef097e85d1a51d015291",
+      "https://github.com/dieghernan/chulapa/blob/main/docs/_pages/demo_searchfusejs.html": "7eae108e51f15b4766e058d930e98adb6da67f33a026ef097e85d1a51d015291",
+      "https://github.com/dieghernan/chulapa/blob/main/docs/_pages/demo_searchlunr.html": "7eae108e51f15b4766e058d930e98adb6da67f33a026ef097e85d1a51d015291",
+      "https://github.com/dieghernan/chulapa/blob/main/docs/_pages/demo_searchminisearch.html": "7eae108e51f15b4766e058d930e98adb6da67f33a026ef097e85d1a51d015291",
       "https://github.com/dieghernan/chulapa/blob/main/docs/_pages/search.md": "563a9fed83e280f7eb854a08774ec8495827fe9e7c68c217d2ab8862ca695418",
       "https://github.com/dieghernan/chulapa/blob/main/docs/blog/index.html": "563a9fed83e280f7eb854a08774ec8495827fe9e7c68c217d2ab8862ca695418",
-      "https://github.com/dieghernan/chulapa/tree/main/_includes/components": "c1f0afe9d8887d490e195352b3e50be58a8838acd4c8d080909edc27ae222a82",
-      "https://github.com/dieghernan/chulapa/tree/main/_includes/snippets": "c1f0afe9d8887d490e195352b3e50be58a8838acd4c8d080909edc27ae222a82",
-      "https://github.com/dieghernan/chulapa/tree/main/_layouts": "c1f0afe9d8887d490e195352b3e50be58a8838acd4c8d080909edc27ae222a82",
-      "https://jekyllrb.com/docs/configuration/front-matter-defaults/": "c1f0afe9d8887d490e195352b3e50be58a8838acd4c8d080909edc27ae222a82",
+      "https://github.com/dieghernan/chulapa/tree/main/_includes/components": "7eae108e51f15b4766e058d930e98adb6da67f33a026ef097e85d1a51d015291",
+      "https://github.com/dieghernan/chulapa/tree/main/_includes/snippets": "7eae108e51f15b4766e058d930e98adb6da67f33a026ef097e85d1a51d015291",
+      "https://github.com/dieghernan/chulapa/tree/main/_layouts": "7eae108e51f15b4766e058d930e98adb6da67f33a026ef097e85d1a51d015291",
+      "https://jekyllrb.com/docs/configuration/front-matter-defaults/": "7eae108e51f15b4766e058d930e98adb6da67f33a026ef097e85d1a51d015291",
       "https://jekyllrb.com/docs/pagination/": "563a9fed83e280f7eb854a08774ec8495827fe9e7c68c217d2ab8862ca695418",
-      "https://jekyllrb.com/docs/posts/": "c1f0afe9d8887d490e195352b3e50be58a8838acd4c8d080909edc27ae222a82",
-      "https://jekyllrb.com/docs/static-files/": "c1f0afe9d8887d490e195352b3e50be58a8838acd4c8d080909edc27ae222a82",
-      "https://jekyllrb.com/docs/variables/": "c1f0afe9d8887d490e195352b3e50be58a8838acd4c8d080909edc27ae222a82",
+      "https://jekyllrb.com/docs/posts/": "7eae108e51f15b4766e058d930e98adb6da67f33a026ef097e85d1a51d015291",
+      "https://jekyllrb.com/docs/static-files/": "7eae108e51f15b4766e058d930e98adb6da67f33a026ef097e85d1a51d015291",
+      "https://jekyllrb.com/docs/variables/": "7eae108e51f15b4766e058d930e98adb6da67f33a026ef097e85d1a51d015291",
       "https://mermaid.js.org/config/usage.html": "563a9fed83e280f7eb854a08774ec8495827fe9e7c68c217d2ab8862ca695418",
-      "https://ogp.me/": "c1f0afe9d8887d490e195352b3e50be58a8838acd4c8d080909edc27ae222a82",
-      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "c1f0afe9d8887d490e195352b3e50be58a8838acd4c8d080909edc27ae222a82",
-      "https://quarto.org/docs/authoring/create-citeable-articles.html": "c1f0afe9d8887d490e195352b3e50be58a8838acd4c8d080909edc27ae222a82",
-      "https://quarto.org/docs/reference/metadata/citation.html": "c1f0afe9d8887d490e195352b3e50be58a8838acd4c8d080909edc27ae222a82",
-      "https://scholar.google.com/intl/en/scholar/inclusion.html": "c1f0afe9d8887d490e195352b3e50be58a8838acd4c8d080909edc27ae222a82",
-      "https://search.google.com/test/rich-results": "c1f0afe9d8887d490e195352b3e50be58a8838acd4c8d080909edc27ae222a82",
-      "https://shopify.github.io/liquid/filters/date/": "c1f0afe9d8887d490e195352b3e50be58a8838acd4c8d080909edc27ae222a82",
-      "https://www.youtube.com/watch?v=1hXYuWTWVww": "c1f0afe9d8887d490e195352b3e50be58a8838acd4c8d080909edc27ae222a82"
+      "https://ogp.me/": "7eae108e51f15b4766e058d930e98adb6da67f33a026ef097e85d1a51d015291",
+      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "7eae108e51f15b4766e058d930e98adb6da67f33a026ef097e85d1a51d015291",
+      "https://quarto.org/docs/authoring/create-citeable-articles.html": "7eae108e51f15b4766e058d930e98adb6da67f33a026ef097e85d1a51d015291",
+      "https://quarto.org/docs/reference/metadata/citation.html": "7eae108e51f15b4766e058d930e98adb6da67f33a026ef097e85d1a51d015291",
+      "https://scholar.google.com/intl/en/scholar/inclusion.html": "7eae108e51f15b4766e058d930e98adb6da67f33a026ef097e85d1a51d015291",
+      "https://search.google.com/test/rich-results": "7eae108e51f15b4766e058d930e98adb6da67f33a026ef097e85d1a51d015291",
+      "https://shopify.github.io/liquid/filters/date/": "7eae108e51f15b4766e058d930e98adb6da67f33a026ef097e85d1a51d015291",
+      "https://www.youtube.com/watch?v=1hXYuWTWVww": "7eae108e51f15b4766e058d930e98adb6da67f33a026ef097e85d1a51d015291"
     },
     "https://dieghernan.github.io/chulapa/docs/05-faq": {
       "https://kramdown.gettalong.org/quickref.html": "dd6e7988d287e7de554f6917be9f3c90a4135b4f5c73ee00d110d8888b0b2f21",
@@ -213,8 +213,8 @@
     },
     "https://dieghernan.github.io/chulapa/docs/06-accessibility-performance": {},
     "https://dieghernan.github.io/chulapa/docs/07-migration": {
-      "https://github.com/dieghernan/chulapa-101/blob/main/.github/workflows/build-chulapa-gh-pages.yml": "636bac95868009c24cfcf9cb405e1a4c6415d4d1a073d8b10f92998e3d6e710b",
-      "https://github.com/dieghernan/chulapa/blob/main/examples/personal-blog/Gemfile": "636bac95868009c24cfcf9cb405e1a4c6415d4d1a073d8b10f92998e3d6e710b"
+      "https://github.com/dieghernan/chulapa-101/blob/main/.github/workflows/build-chulapa-gh-pages.yml": "4febe189603e2a11016893c41a92f7717341cd09a0f8d746630a15e2df14ff7a",
+      "https://github.com/dieghernan/chulapa/blob/main/examples/personal-blog/Gemfile": "4febe189603e2a11016893c41a92f7717341cd09a0f8d746630a15e2df14ff7a"
     },
     "https://dieghernan.github.io/chulapa/docs/08-starter-examples": {
       "https://github.com/dieghernan/chulapa-101": "f06dffa867af74edb8b114f882a73a6088a715c5c48e5c84c2767cee3b78611a",
@@ -229,46 +229,46 @@
     "https://dieghernan.github.io/chulapa/docs/12-fusejs-search": {
       "https://github.com/dieghernan/chulapa/blob/main/assets/js/fusejs/fusejs-search.js": "6463bad35c9ce0a201730a38d5ea1eb48011ed2842d1d654416c171568dee4db",
       "https://github.com/dieghernan/chulapa/blob/main/docs/_pages/demo_searchfusejs.html": "6463bad35c9ce0a201730a38d5ea1eb48011ed2842d1d654416c171568dee4db",
-      "https://github.com/dieghernan/chulapa/blob/main/docs/_pages/demo_searchminisearch.html": "bbadb5f89f9eded19a91455695501718d817f30d28cb05f5064884ee6be3cd16",
-      "https://github.com/dieghernan/chulapa/blob/v2.3.0/assets/js/fusejs/fusejs-search.js": "bbadb5f89f9eded19a91455695501718d817f30d28cb05f5064884ee6be3cd16",
-      "https://github.com/dieghernan/chulapa/blob/v2.3.0/docs/_pages/demo_searchfusejs.html": "bbadb5f89f9eded19a91455695501718d817f30d28cb05f5064884ee6be3cd16"
+      "https://github.com/dieghernan/chulapa/blob/main/docs/_pages/demo_searchminisearch.html": "8712ba2f98b66f4b7c86ed3f49bd1abb2e4fa43fe9025a1161160bc187f7b47c",
+      "https://github.com/dieghernan/chulapa/blob/v2.3.0/assets/js/fusejs/fusejs-search.js": "8712ba2f98b66f4b7c86ed3f49bd1abb2e4fa43fe9025a1161160bc187f7b47c",
+      "https://github.com/dieghernan/chulapa/blob/v2.3.0/docs/_pages/demo_searchfusejs.html": "8712ba2f98b66f4b7c86ed3f49bd1abb2e4fa43fe9025a1161160bc187f7b47c"
     },
     "https://dieghernan.github.io/chulapa/docs/13-giscus-comments": {
-      "https://giscus.app/": "a80e9f5f8580fa71eb1af577ea409f69e64e6919656f5ab7b31766994f5f81fc"
+      "https://giscus.app/": "4fc68656884543b6f9bbabaed03141655981651f274cd789e4c60120a748bf1b"
     },
     "https://dieghernan.github.io/chulapa/docs/14-site-details": {
-      "https://github.com/dieghernan/chulapa-101/blob/main/index.html": "b58fdc900f070ca98e30ba322c45ccaff783bcb624946791549052457ceecf09"
+      "https://github.com/dieghernan/chulapa-101/blob/main/index.html": "84157d46edf1dfaa82a63b154e293ade7c981d0dd190f5b7f850da8f087d5825"
     },
     "https://dieghernan.github.io/chulapa/docs/15-create-post": {},
     "https://dieghernan.github.io/chulapa/docs/16-create-page": {},
     "https://dieghernan.github.io/chulapa/docs/17-add-image": {},
     "https://dieghernan.github.io/chulapa/docs/18-goatcounter": {
-      "https://www.goatcounter.com/": "e1fc97c157d23bbcd39104445b85f9ecc9726b7b12c3b70bc5545dcf8e65b109",
-      "https://www.goatcounter.com/help/": "e1fc97c157d23bbcd39104445b85f9ecc9726b7b12c3b70bc5545dcf8e65b109"
+      "https://www.goatcounter.com/": "97e976a1146c5ffbf6f5778868277f75e594bddf6dbc1f73ad0b058f2bfc7d9f",
+      "https://www.goatcounter.com/help/": "97e976a1146c5ffbf6f5778868277f75e594bddf6dbc1f73ad0b058f2bfc7d9f"
     },
     "https://dieghernan.github.io/chulapa/docs/19-google-analytics": {
-      "https://analytics.google.com/": "2981aff0b3446e2ebf8e9be349ba702d6d705b213f8e0aaec6ffc97561f61afb"
+      "https://analytics.google.com/": "ab0a745f3bc7a0207f6e2fd22d39fb4a27d2436d82981f28b59bf66b68ae3cd3"
     },
     "https://dieghernan.github.io/chulapa/docs/20-remote-theme": {
-      "https://github.com/dieghernan/chulapa-101/blob/main/.github/workflows/build-chulapa-gh-pages.yml": "ec86017d15f78d5b1fba25d1f2eab51e28b9d72766e51dd6c887311f87fecc33",
-      "https://github.com/dieghernan/chulapa/blob/main/examples/personal-blog/Gemfile": "ec86017d15f78d5b1fba25d1f2eab51e28b9d72766e51dd6c887311f87fecc33",
-      "https://github.com/dieghernan/chulapa/releases": "ec86017d15f78d5b1fba25d1f2eab51e28b9d72766e51dd6c887311f87fecc33"
+      "https://github.com/dieghernan/chulapa-101/blob/main/.github/workflows/build-chulapa-gh-pages.yml": "0a332b69ad00c7d3cf872f5ea4fce0030f9be0180bd9116bbc2cf007d9bd356b",
+      "https://github.com/dieghernan/chulapa/blob/main/examples/personal-blog/Gemfile": "0a332b69ad00c7d3cf872f5ea4fce0030f9be0180bd9116bbc2cf007d9bd356b",
+      "https://github.com/dieghernan/chulapa/releases": "0a332b69ad00c7d3cf872f5ea4fce0030f9be0180bd9116bbc2cf007d9bd356b"
     },
     "https://dieghernan.github.io/chulapa/docs/21-gem-theme": {
-      "https://rubygems.org/gems/chulapa-jekyll": "c62e5572de7c7b4421fc463c9244ee29bcfb9dd5f67e77275622ab714e664e80"
+      "https://rubygems.org/gems/chulapa-jekyll": "04e955af5149c78170b0347e5b9c7f3baa01cd5548a0036ba2944c09fda1466f"
     },
     "https://dieghernan.github.io/chulapa/docs/22-choose-skin": {},
     "https://dieghernan.github.io/chulapa/docs/23-change-color": {},
     "https://dieghernan.github.io/chulapa/docs/24-change-fonts": {
-      "https://fonts.google.com/": "66e18c0ed837b14bf825328d84f12b7a2d77f39f8e1373f3b2df63f7cc65d85c"
+      "https://fonts.google.com/": "9599c9cb5ea27a7063e98644fb507f257a674f0d43f4fb9bb8966b806d057054"
     },
     "https://dieghernan.github.io/chulapa/docs/25-code-highlighting": {},
     "https://dieghernan.github.io/chulapa/docs/26-appearance-precedence": {},
     "https://dieghernan.github.io/chulapa/docs/27-autothemer": {},
     "https://dieghernan.github.io/chulapa/docs/28-custom-skin": {
-      "https://github.com/dieghernan/chulapa/blob/main/_sass/skins/sunset.scss": "1f12b04543bff2c3f50c5827af07f8434a1aee9c780aae5bf5b751c2d70446eb",
-      "https://themesguide.github.io/top-hat/dist/sunset/": "1f12b04543bff2c3f50c5827af07f8434a1aee9c780aae5bf5b751c2d70446eb",
-      "https://www.codeply.com/p/qhEml875ge": "1f12b04543bff2c3f50c5827af07f8434a1aee9c780aae5bf5b751c2d70446eb"
+      "https://github.com/dieghernan/chulapa/blob/main/_sass/skins/sunset.scss": "875b70886a3b4f4ed67948225eadd21e846dd9fe6ef82c2b9474c63f695aeda5",
+      "https://themesguide.github.io/top-hat/dist/sunset/": "875b70886a3b4f4ed67948225eadd21e846dd9fe6ef82c2b9474c63f695aeda5",
+      "https://www.codeply.com/p/qhEml875ge": "875b70886a3b4f4ed67948225eadd21e846dd9fe6ef82c2b9474c63f695aeda5"
     },
     "https://dieghernan.github.io/chulapa/docs/29-add-gallery": {},
     "https://dieghernan.github.io/chulapa/docs/30-add-carousel": {},
@@ -278,56 +278,56 @@
     "https://dieghernan.github.io/chulapa/docs/34-lunr-search": {},
     "https://dieghernan.github.io/chulapa/docs/35-simplesearch-search": {},
     "https://dieghernan.github.io/chulapa/docs/36-google-search": {
-      "https://programmablesearchengine.google.com/": "4ce60902c58ae4c8fcb93c48d91f27555f3a478d3e28e0520ec338cb44c59bd3"
+      "https://programmablesearchengine.google.com/": "7061754aefd9ee9fafae45d9cf3b47878a13e7cf4af187a24ed0c6eabbe5d66d"
     },
     "https://dieghernan.github.io/chulapa/docs/37-algolia-search": {
-      "https://github.com/algolia/jekyll-algolia/blob/main/docs-src/src/options.md": "7f111ca99ae2340db284c8225c8c24d1aaa0cd39076fafce9e5ffd6d1c5ea5a5",
-      "https://github.com/dieghernan/chulapa/blob/main/.github/workflows/algolia-search.yml": "7f111ca99ae2340db284c8225c8c24d1aaa0cd39076fafce9e5ffd6d1c5ea5a5",
-      "https://github.com/marketplace/actions/algolia-jekyll-action": "7f111ca99ae2340db284c8225c8c24d1aaa0cd39076fafce9e5ffd6d1c5ea5a5"
+      "https://github.com/algolia/jekyll-algolia/blob/main/docs-src/src/options.md": "fa67f25909d7f61f628bc30454d903cd29c8d416759dc5364e8e506ff9334558",
+      "https://github.com/dieghernan/chulapa/blob/main/.github/workflows/algolia-search.yml": "fa67f25909d7f61f628bc30454d903cd29c8d416759dc5364e8e506ff9334558",
+      "https://github.com/marketplace/actions/algolia-jekyll-action": "fa67f25909d7f61f628bc30454d903cd29c8d416759dc5364e8e506ff9334558"
     },
     "https://dieghernan.github.io/chulapa/docs/38-disqus-comments": {
-      "https://disqus.com/": "9e4cbf69beed99221528108ca6cdc85abc4bfd49e1b193391602c8874361a0e3"
+      "https://disqus.com/": "52a343ed81a4b4b3c4eded91cf8bf99ffc168e6de2b0d7adbffdbbb2fd46a4c9"
     },
     "https://dieghernan.github.io/chulapa/docs/39-cactus-comments": {
-      "https://cactus.chat/": "fb22c3085715f78cedc980d268d7d0cd8c8235e6d36d3f731dd8fd3dde1b2e25",
-      "https://cactus.chat/docs/client/introduction/": "fb22c3085715f78cedc980d268d7d0cd8c8235e6d36d3f731dd8fd3dde1b2e25",
-      "https://github.com/dieghernan/chulapa/blob/main/_includes/components/cactus.html": "fb22c3085715f78cedc980d268d7d0cd8c8235e6d36d3f731dd8fd3dde1b2e25"
+      "https://cactus.chat/": "2b15c7d728fcc08207b5feeb4cf3b9e57839dfc4e44da30074d3a9a0f2757c50",
+      "https://cactus.chat/docs/client/introduction/": "2b15c7d728fcc08207b5feeb4cf3b9e57839dfc4e44da30074d3a9a0f2757c50",
+      "https://github.com/dieghernan/chulapa/blob/main/_includes/components/cactus.html": "2b15c7d728fcc08207b5feeb4cf3b9e57839dfc4e44da30074d3a9a0f2757c50"
     },
     "https://dieghernan.github.io/chulapa/docs/40-welcomments-comments": {
-      "https://github.com/dieghernan/chulapa/blob/main/_includes/welcomments/comment_form.html": "b8c53a90d37ad2eaef5f4c11bc9879137579e8c1d672709dd6a7cc58c7b1d1dc",
-      "https://welcomments.io/": "b8c53a90d37ad2eaef5f4c11bc9879137579e8c1d672709dd6a7cc58c7b1d1dc"
+      "https://github.com/dieghernan/chulapa/blob/main/_includes/welcomments/comment_form.html": "423ed5a0db44babe4fe6080725edad83d73ef4d6e4e2e2010e533aa663065be6",
+      "https://welcomments.io/": "423ed5a0db44babe4fe6080725edad83d73ef4d6e4e2e2010e533aa663065be6"
     },
     "https://dieghernan.github.io/chulapa/docs/41-cusdis-comments": {
-      "https://github.com/djyde/cusdis": "22d9a93fe051fe6d34665793b4162bcdae635faa24b43a5c9f5ef647794d42f9"
+      "https://github.com/djyde/cusdis": "a7196f70d7b344c8aec6c683d1e2438aa3493813e06c4805db84ccc16c9767ab"
     },
     "https://dieghernan.github.io/chulapa/docs/42-unpublished-changes": {},
     "https://dieghernan.github.io/chulapa/docs/43-yaml-errors": {
-      "https://www.yamllint.com/": "f645c58257861b072fe5482bf3320c3c5af28f805bfdcffe7e022c45891ab95d"
+      "https://www.yamllint.com/": "9471f84f7c8a06874d3ebfdb67f6b5520eb00bf71ea966470a02c8ef1cabd2ae"
     },
     "https://dieghernan.github.io/chulapa/docs/44-custom-head": {},
     "https://dieghernan.github.io/chulapa/docs/45-custom-hooks": {},
     "https://dieghernan.github.io/chulapa/docs/46-migration-fields": {},
     "https://dieghernan.github.io/chulapa/docs/47-publishing-explained": {},
     "https://dieghernan.github.io/chulapa/docs/48-accessibility-reference": {
-      "https://github.com/dieghernan/chulapa/blob/main/test/accessibility-review.md": "1ad79f7d26b11d0b490c1e22760c60566f8f29b12db9d8e513be1b84e1288f1b"
+      "https://github.com/dieghernan/chulapa/blob/main/test/accessibility-review.md": "72a7af54ebac48e2654bf599cc2ab36c24448fef328788754b69433290b4efe0"
     },
     "https://dieghernan.github.io/chulapa/docs/49-add-alert": {
       "https://getbootstrap.com/docs/4.5/components/alerts/": "1cad00b19f9352981748d9a266bebd38ae7b2aced73a5c7555889c6b4c40796e",
-      "https://getbootstrap.com/docs/4.6/components/alerts/": "7593d6372cf35d8355bd42e981408650f816c549f422245e40bcffc82ec8c87e"
+      "https://getbootstrap.com/docs/4.6/components/alerts/": "e75d2c20c131342c25886c1ca20d3938612bb8c0ac759ca47e940979c5fa2136"
     },
     "https://dieghernan.github.io/chulapa/docs/50-add-caption": {},
     "https://dieghernan.github.io/chulapa/docs/51-add-footnote": {},
     "https://dieghernan.github.io/chulapa/docs/52-add-favicon": {
-      "https://realfavicongenerator.net/": "a4a63df8f59046b9a62116eb76f8793111e982c4ed4adf19281e45647a270afc"
+      "https://realfavicongenerator.net/": "7828a997ba470c9ed4667bf3d3976596299c0b57c56f52574671d19147d3ce67"
     },
     "https://dieghernan.github.io/chulapa/docs/53-chulapa-font": {},
     "https://dieghernan.github.io/chulapa/docs/54-add-icon": {
-      "https://fontawesome.com/search?ic=free": "055432f817bab1b82868dcceec53331033fb1fbd6b9a1bcac9464a3f2842c1bb"
+      "https://fontawesome.com/search?ic=free": "ea7d9b9fa9189d6234de3761f6d2c35a2c77640d482576348b0d31f659fd42c7"
     },
     "https://dieghernan.github.io/chulapa/docs/55-check-theme-version": {},
     "https://dieghernan.github.io/chulapa/docs/56-publish-feeds": {},
     "https://dieghernan.github.io/chulapa/docs/57-jekyll-feed": {
-      "https://github.com/jekyll/jekyll-feed": "856e94aa9bdf836dcb30801cd9bac8920cb3295b4bfa0da0e47827fb1ddb9e5f"
+      "https://github.com/jekyll/jekyll-feed": "8286a3b08dcf8f074b147039e82910dd7a299db29bbf0219fc9fcc696d851bd2"
     },
     "https://dieghernan.github.io/chulapa/docs/58-content-toc": {},
     "https://dieghernan.github.io/chulapa/docs/59-photo-page-tutorial": {},
@@ -336,54 +336,54 @@
     "https://dieghernan.github.io/chulapa/docs/62-canonical-article": {},
     "https://dieghernan.github.io/chulapa/docs/63-tag-category-clouds": {},
     "https://dieghernan.github.io/chulapa/docs/64-post-sharing": {
-      "https://github.com/dieghernan/chulapa/blob/main/docs/collections/_posts/2020-05-15-welcome.md": "ed1be48b49a9439d46d6433d84d992d72e3dd766327ab045f43a5f099e8fa1c5"
+      "https://github.com/dieghernan/chulapa/blob/main/docs/collections/_posts/2020-05-15-welcome.md": "e01b48cb8967d3167cc3066c63196d017cd00efa8b3bdab27403da6cfe82ff6b"
     },
     "https://dieghernan.github.io/chulapa/docs/65-search-visibility": {
-      "https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap": "261822378cdf3c22bafba35db0ef63cf5c940fdf5fe1e0a403df8e038f1ee0bf",
-      "https://github.com/algolia/jekyll-algolia/blob/main/docs-src/src/options.md": "261822378cdf3c22bafba35db0ef63cf5c940fdf5fe1e0a403df8e038f1ee0bf",
-      "https://github.com/dieghernan/chulapa/blob/main/docs/_pages/search.md": "261822378cdf3c22bafba35db0ef63cf5c940fdf5fe1e0a403df8e038f1ee0bf"
+      "https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap": "89bb4e40baf3971dbed753be76c6aa470b602e4489ad5c7d5e7420b91f44cc3a",
+      "https://github.com/algolia/jekyll-algolia/blob/main/docs-src/src/options.md": "89bb4e40baf3971dbed753be76c6aa470b602e4489ad5c7d5e7420b91f44cc3a",
+      "https://github.com/dieghernan/chulapa/blob/main/docs/_pages/search.md": "89bb4e40baf3971dbed753be76c6aa470b602e4489ad5c7d5e7420b91f44cc3a"
     },
     "https://dieghernan.github.io/chulapa/docs/components": {
-      "https://www.youtube.com/watch?v=1hXYuWTWVww": "97bb72b82615da745d6fa02f69128ad9c3104f78ef1d5041c84323b3c02e5e8f"
+      "https://www.youtube.com/watch?v=1hXYuWTWVww": "7b3edcaf581c802000a801aa36e25cf07ddc219468f0f0882e5cc84e34bce810"
     },
     "https://dieghernan.github.io/chulapa/docs/markdown-cheatsheet": {
       "https://kramdown.gettalong.org": "a622fdc7836e0da56c2a5118a48ac9a601cdd1171203388b05c5626bae48b7b9",
-      "https://kramdown.gettalong.org/quickref.html": "24a69dfe269466e999492078de3e652d781c00a515c04f1389b4630161546592",
+      "https://kramdown.gettalong.org/quickref.html": "c567fccb123d28b980a7bcee99906157b3762b9457e34dc49ab0e9c7aaf2c3a6",
       "https://www.markdownguide.org": "a622fdc7836e0da56c2a5118a48ac9a601cdd1171203388b05c5626bae48b7b9",
-      "https://www.markdownguide.org/basic-syntax/": "24a69dfe269466e999492078de3e652d781c00a515c04f1389b4630161546592"
+      "https://www.markdownguide.org/basic-syntax/": "c567fccb123d28b980a7bcee99906157b3762b9457e34dc49ab0e9c7aaf2c3a6"
     },
     "https://dieghernan.github.io/chulapa/docs/syntax-highlighting": {},
     "https://dieghernan.github.io/chulapa/docs/tags": {
-      "https://github.com/dieghernan/": "5ccf237b86ca7a26d4c5dfdda92e633fbfe74cc3c868d6c371109ee63ab5b444"
+      "https://github.com/dieghernan/": "b6b6613d05d2f7c254f737d00da4d90dc0d72aa0335ec2ee043ca766a4c7abd0"
     },
     "https://dieghernan.github.io/chulapa/docs/variable-dictionary": {
       "https://getbootstrap.com/docs/4.5/getting-started/theming/": "6b6ae71f69e85bb6b9d7975e0070532a7546e0c0a4da93050227290ae0a3fe71",
-      "https://getbootstrap.com/docs/4.6/getting-started/theming/": "4ea439d039a3f002ff70108bc6fd511be69c5542835db05b93656e5cdaf471d7",
-      "https://github.com/dieghernan/chulapa/blob/main/_sass/chulapa/_variables.scss": "4ea439d039a3f002ff70108bc6fd511be69c5542835db05b93656e5cdaf471d7",
-      "https://raw.githubusercontent.com/dieghernan/chulapa/main/_sass/bootstrap/_variables.scss": "4ea439d039a3f002ff70108bc6fd511be69c5542835db05b93656e5cdaf471d7"
+      "https://getbootstrap.com/docs/4.6/getting-started/theming/": "257ff868acc8866d30b809ea97a341204c3f2df44e7d6bfbbbf0a5ed80d931e5",
+      "https://github.com/dieghernan/chulapa/blob/main/_sass/chulapa/_variables.scss": "257ff868acc8866d30b809ea97a341204c3f2df44e7d6bfbbbf0a5ed80d931e5",
+      "https://raw.githubusercontent.com/dieghernan/chulapa/main/_sass/bootstrap/_variables.scss": "257ff868acc8866d30b809ea97a341204c3f2df44e7d6bfbbbf0a5ed80d931e5"
     },
     "https://dieghernan.github.io/chulapa/license": {
-      "http://jch.penibelst.de/": "67c3b8c65def16ca4cadb488d898e3cb38a0010720cbfd41993908ad1ef535a2",
-      "http://jwarby.github.io/jekyll-pygments-themes/languages/javascript.html": "67c3b8c65def16ca4cadb488d898e3cb38a0010720cbfd41993908ad1ef535a2",
-      "https://creativecommons.org/licenses/by/4.0/": "67c3b8c65def16ca4cadb488d898e3cb38a0010720cbfd41993908ad1ef535a2",
-      "https://ferpal.studio/work/ferpal-sans/": "67c3b8c65def16ca4cadb488d898e3cb38a0010720cbfd41993908ad1ef535a2",
-      "https://fontawesome.com/": "67c3b8c65def16ca4cadb488d898e3cb38a0010720cbfd41993908ad1ef535a2",
-      "https://fontawesome.com/license/free": "67c3b8c65def16ca4cadb488d898e3cb38a0010720cbfd41993908ad1ef535a2",
-      "https://github.com/allejo": "67c3b8c65def16ca4cadb488d898e3cb38a0010720cbfd41993908ad1ef535a2",
-      "https://github.com/allejo/jekyll-toc": "67c3b8c65def16ca4cadb488d898e3cb38a0010720cbfd41993908ad1ef535a2",
-      "https://github.com/allejo/jekyll-toc/blob/master/LICENSE.MIT.md": "67c3b8c65def16ca4cadb488d898e3cb38a0010720cbfd41993908ad1ef535a2",
-      "https://github.com/jwarby/": "67c3b8c65def16ca4cadb488d898e3cb38a0010720cbfd41993908ad1ef535a2",
-      "https://github.com/jwarby/jekyll-pygments-themes/blob/master/UNLICENSE.txt": "67c3b8c65def16ca4cadb488d898e3cb38a0010720cbfd41993908ad1ef535a2",
-      "https://github.com/mmistakes/minimal-mistakes/blob/master/LICENSE": "67c3b8c65def16ca4cadb488d898e3cb38a0010720cbfd41993908ad1ef535a2",
-      "https://github.com/olivernn/lunr.js/blob/master/LICENSE": "67c3b8c65def16ca4cadb488d898e3cb38a0010720cbfd41993908ad1ef535a2",
-      "https://github.com/penibelst": "67c3b8c65def16ca4cadb488d898e3cb38a0010720cbfd41993908ad1ef535a2",
-      "https://github.com/penibelst/jekyll-compress-html/blob/master/LICENSE": "67c3b8c65def16ca4cadb488d898e3cb38a0010720cbfd41993908ad1ef535a2",
+      "http://jch.penibelst.de/": "5b543a21435253eb755f13b1a55cba0b421b15a35c4e08c6d0bbc7b09edf505b",
+      "http://jwarby.github.io/jekyll-pygments-themes/languages/javascript.html": "5b543a21435253eb755f13b1a55cba0b421b15a35c4e08c6d0bbc7b09edf505b",
+      "https://creativecommons.org/licenses/by/4.0/": "5b543a21435253eb755f13b1a55cba0b421b15a35c4e08c6d0bbc7b09edf505b",
+      "https://ferpal.studio/work/ferpal-sans/": "5b543a21435253eb755f13b1a55cba0b421b15a35c4e08c6d0bbc7b09edf505b",
+      "https://fontawesome.com/": "5b543a21435253eb755f13b1a55cba0b421b15a35c4e08c6d0bbc7b09edf505b",
+      "https://fontawesome.com/license/free": "5b543a21435253eb755f13b1a55cba0b421b15a35c4e08c6d0bbc7b09edf505b",
+      "https://github.com/allejo": "5b543a21435253eb755f13b1a55cba0b421b15a35c4e08c6d0bbc7b09edf505b",
+      "https://github.com/allejo/jekyll-toc": "5b543a21435253eb755f13b1a55cba0b421b15a35c4e08c6d0bbc7b09edf505b",
+      "https://github.com/allejo/jekyll-toc/blob/master/LICENSE.MIT.md": "5b543a21435253eb755f13b1a55cba0b421b15a35c4e08c6d0bbc7b09edf505b",
+      "https://github.com/jwarby/": "5b543a21435253eb755f13b1a55cba0b421b15a35c4e08c6d0bbc7b09edf505b",
+      "https://github.com/jwarby/jekyll-pygments-themes/blob/master/UNLICENSE.txt": "5b543a21435253eb755f13b1a55cba0b421b15a35c4e08c6d0bbc7b09edf505b",
+      "https://github.com/mmistakes/minimal-mistakes/blob/master/LICENSE": "5b543a21435253eb755f13b1a55cba0b421b15a35c4e08c6d0bbc7b09edf505b",
+      "https://github.com/olivernn/lunr.js/blob/master/LICENSE": "5b543a21435253eb755f13b1a55cba0b421b15a35c4e08c6d0bbc7b09edf505b",
+      "https://github.com/penibelst": "5b543a21435253eb755f13b1a55cba0b421b15a35c4e08c6d0bbc7b09edf505b",
+      "https://github.com/penibelst/jekyll-compress-html/blob/master/LICENSE": "5b543a21435253eb755f13b1a55cba0b421b15a35c4e08c6d0bbc7b09edf505b",
       "https://github.com/twbs/bootstrap/blob/v4.5.0/LICENSE": "cce4e3cd6386cf67e50547ad0245a8f269cb84e7ac4cddbc51025b158e4668ad",
-      "https://github.com/twbs/bootstrap/blob/v4.6.2/LICENSE": "67c3b8c65def16ca4cadb488d898e3cb38a0010720cbfd41993908ad1ef535a2",
-      "https://lunrjs.com": "67c3b8c65def16ca4cadb488d898e3cb38a0010720cbfd41993908ad1ef535a2",
-      "https://mademistakes.com/": "67c3b8c65def16ca4cadb488d898e3cb38a0010720cbfd41993908ad1ef535a2",
-      "https://mmistakes.github.io/minimal-mistakes/": "67c3b8c65def16ca4cadb488d898e3cb38a0010720cbfd41993908ad1ef535a2",
-      "https://picsum.photos/": "67c3b8c65def16ca4cadb488d898e3cb38a0010720cbfd41993908ad1ef535a2"
+      "https://github.com/twbs/bootstrap/blob/v4.6.2/LICENSE": "5b543a21435253eb755f13b1a55cba0b421b15a35c4e08c6d0bbc7b09edf505b",
+      "https://lunrjs.com": "5b543a21435253eb755f13b1a55cba0b421b15a35c4e08c6d0bbc7b09edf505b",
+      "https://mademistakes.com/": "5b543a21435253eb755f13b1a55cba0b421b15a35c4e08c6d0bbc7b09edf505b",
+      "https://mmistakes.github.io/minimal-mistakes/": "5b543a21435253eb755f13b1a55cba0b421b15a35c4e08c6d0bbc7b09edf505b",
+      "https://picsum.photos/": "5b543a21435253eb755f13b1a55cba0b421b15a35c4e08c6d0bbc7b09edf505b"
     },
     "https://dieghernan.github.io/chulapa/showcase": {
       "https://andrevitali.github.io/g8-2024-website/": "8acb08f70d2545b87ffc951de609b67907b007dd9afe0a1a8e2a714a3eafed09",
@@ -417,415 +417,415 @@
       "https://themesguide.github.io/top-hat/dist/": "adf5c4068579d2ec358a67bc506cb1fc8c23c74c54805f948477f71bae27a239"
     },
     "https://dieghernan.github.io/chulapa/skins/academia": {
-      "https://github.com/dieghernan/": "6bbf1e01b1aa2914b5d2741d8defeb3c30d735a0bbc72ee0c097a87266840495",
-      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "6bbf1e01b1aa2914b5d2741d8defeb3c30d735a0bbc72ee0c097a87266840495",
-      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "6bbf1e01b1aa2914b5d2741d8defeb3c30d735a0bbc72ee0c097a87266840495",
-      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "6bbf1e01b1aa2914b5d2741d8defeb3c30d735a0bbc72ee0c097a87266840495",
-      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "6bbf1e01b1aa2914b5d2741d8defeb3c30d735a0bbc72ee0c097a87266840495",
-      "https://www.openstreetmap.org/": "6bbf1e01b1aa2914b5d2741d8defeb3c30d735a0bbc72ee0c097a87266840495",
-      "https://www.youtube.com/watch?v=1hXYuWTWVww": "6bbf1e01b1aa2914b5d2741d8defeb3c30d735a0bbc72ee0c097a87266840495"
+      "https://github.com/dieghernan/": "cbd83752853eaed3521dedad1c0cc367fb9a21e1e0f474eb609d9aae35ea89b7",
+      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "cbd83752853eaed3521dedad1c0cc367fb9a21e1e0f474eb609d9aae35ea89b7",
+      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "cbd83752853eaed3521dedad1c0cc367fb9a21e1e0f474eb609d9aae35ea89b7",
+      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "cbd83752853eaed3521dedad1c0cc367fb9a21e1e0f474eb609d9aae35ea89b7",
+      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "cbd83752853eaed3521dedad1c0cc367fb9a21e1e0f474eb609d9aae35ea89b7",
+      "https://www.openstreetmap.org/": "cbd83752853eaed3521dedad1c0cc367fb9a21e1e0f474eb609d9aae35ea89b7",
+      "https://www.youtube.com/watch?v=1hXYuWTWVww": "cbd83752853eaed3521dedad1c0cc367fb9a21e1e0f474eb609d9aae35ea89b7"
     },
     "https://dieghernan.github.io/chulapa/skins/butterfly": {
-      "https://github.com/dieghernan/": "a2630ff56c7b569acf1146308651dd112663028eee0a84818cbb4b010cff712d",
-      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "a2630ff56c7b569acf1146308651dd112663028eee0a84818cbb4b010cff712d",
-      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "a2630ff56c7b569acf1146308651dd112663028eee0a84818cbb4b010cff712d",
-      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "a2630ff56c7b569acf1146308651dd112663028eee0a84818cbb4b010cff712d",
-      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "a2630ff56c7b569acf1146308651dd112663028eee0a84818cbb4b010cff712d",
-      "https://www.openstreetmap.org/": "a2630ff56c7b569acf1146308651dd112663028eee0a84818cbb4b010cff712d",
-      "https://www.youtube.com/watch?v=1hXYuWTWVww": "a2630ff56c7b569acf1146308651dd112663028eee0a84818cbb4b010cff712d"
+      "https://github.com/dieghernan/": "feae374a46c4be70ddd2bc560224cabbdb14a871fe04e1cfb429e0735592aa78",
+      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "feae374a46c4be70ddd2bc560224cabbdb14a871fe04e1cfb429e0735592aa78",
+      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "feae374a46c4be70ddd2bc560224cabbdb14a871fe04e1cfb429e0735592aa78",
+      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "feae374a46c4be70ddd2bc560224cabbdb14a871fe04e1cfb429e0735592aa78",
+      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "feae374a46c4be70ddd2bc560224cabbdb14a871fe04e1cfb429e0735592aa78",
+      "https://www.openstreetmap.org/": "feae374a46c4be70ddd2bc560224cabbdb14a871fe04e1cfb429e0735592aa78",
+      "https://www.youtube.com/watch?v=1hXYuWTWVww": "feae374a46c4be70ddd2bc560224cabbdb14a871fe04e1cfb429e0735592aa78"
     },
     "https://dieghernan.github.io/chulapa/skins/butterfly-dark": {
-      "https://github.com/dieghernan/": "574482595c705a46d1a8e68833d9836f8dcd24540b8fb426e00e48a8f5e9cbdd",
-      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "574482595c705a46d1a8e68833d9836f8dcd24540b8fb426e00e48a8f5e9cbdd",
-      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "574482595c705a46d1a8e68833d9836f8dcd24540b8fb426e00e48a8f5e9cbdd",
-      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "574482595c705a46d1a8e68833d9836f8dcd24540b8fb426e00e48a8f5e9cbdd",
-      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "574482595c705a46d1a8e68833d9836f8dcd24540b8fb426e00e48a8f5e9cbdd",
-      "https://www.openstreetmap.org/": "574482595c705a46d1a8e68833d9836f8dcd24540b8fb426e00e48a8f5e9cbdd",
-      "https://www.youtube.com/watch?v=1hXYuWTWVww": "574482595c705a46d1a8e68833d9836f8dcd24540b8fb426e00e48a8f5e9cbdd"
+      "https://github.com/dieghernan/": "15fea7531de281c91e4f3f271196c98f17e48cab95114b0ca6a7745ef67896bd",
+      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "15fea7531de281c91e4f3f271196c98f17e48cab95114b0ca6a7745ef67896bd",
+      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "15fea7531de281c91e4f3f271196c98f17e48cab95114b0ca6a7745ef67896bd",
+      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "15fea7531de281c91e4f3f271196c98f17e48cab95114b0ca6a7745ef67896bd",
+      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "15fea7531de281c91e4f3f271196c98f17e48cab95114b0ca6a7745ef67896bd",
+      "https://www.openstreetmap.org/": "15fea7531de281c91e4f3f271196c98f17e48cab95114b0ca6a7745ef67896bd",
+      "https://www.youtube.com/watch?v=1hXYuWTWVww": "15fea7531de281c91e4f3f271196c98f17e48cab95114b0ca6a7745ef67896bd"
     },
     "https://dieghernan.github.io/chulapa/skins/butterfly-dim": {
-      "https://github.com/dieghernan/": "1530c5c0d5252b58b3cc63986275903707bef204fc4513b78910153cd3f587a2",
-      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "1530c5c0d5252b58b3cc63986275903707bef204fc4513b78910153cd3f587a2",
-      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "1530c5c0d5252b58b3cc63986275903707bef204fc4513b78910153cd3f587a2",
-      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "1530c5c0d5252b58b3cc63986275903707bef204fc4513b78910153cd3f587a2",
-      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "1530c5c0d5252b58b3cc63986275903707bef204fc4513b78910153cd3f587a2",
-      "https://www.openstreetmap.org/": "1530c5c0d5252b58b3cc63986275903707bef204fc4513b78910153cd3f587a2",
-      "https://www.youtube.com/watch?v=1hXYuWTWVww": "1530c5c0d5252b58b3cc63986275903707bef204fc4513b78910153cd3f587a2"
+      "https://github.com/dieghernan/": "f6a3c05937a0b6543d4991c29ba0673207a2c38b6a3f924eaa5b686ec013a3fa",
+      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "f6a3c05937a0b6543d4991c29ba0673207a2c38b6a3f924eaa5b686ec013a3fa",
+      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "f6a3c05937a0b6543d4991c29ba0673207a2c38b6a3f924eaa5b686ec013a3fa",
+      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "f6a3c05937a0b6543d4991c29ba0673207a2c38b6a3f924eaa5b686ec013a3fa",
+      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "f6a3c05937a0b6543d4991c29ba0673207a2c38b6a3f924eaa5b686ec013a3fa",
+      "https://www.openstreetmap.org/": "f6a3c05937a0b6543d4991c29ba0673207a2c38b6a3f924eaa5b686ec013a3fa",
+      "https://www.youtube.com/watch?v=1hXYuWTWVww": "f6a3c05937a0b6543d4991c29ba0673207a2c38b6a3f924eaa5b686ec013a3fa"
     },
     "https://dieghernan.github.io/chulapa/skins/cerulean": {
-      "https://bootswatch.com/cerulean/": "51600856e88137ae69c473ab431fc4a57db01c6e86bb48f00476fa6dde71fe79",
-      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "51600856e88137ae69c473ab431fc4a57db01c6e86bb48f00476fa6dde71fe79",
-      "https://github.com/thomaspark/bootswatch/tree/v4.6.2/dist/cerulean": "51600856e88137ae69c473ab431fc4a57db01c6e86bb48f00476fa6dde71fe79",
-      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "51600856e88137ae69c473ab431fc4a57db01c6e86bb48f00476fa6dde71fe79",
-      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "51600856e88137ae69c473ab431fc4a57db01c6e86bb48f00476fa6dde71fe79",
-      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "51600856e88137ae69c473ab431fc4a57db01c6e86bb48f00476fa6dde71fe79",
-      "https://www.openstreetmap.org/": "51600856e88137ae69c473ab431fc4a57db01c6e86bb48f00476fa6dde71fe79",
-      "https://www.youtube.com/watch?v=1hXYuWTWVww": "51600856e88137ae69c473ab431fc4a57db01c6e86bb48f00476fa6dde71fe79"
+      "https://bootswatch.com/cerulean/": "37dc6fbd791871850ef68d35b8abbc923017f036afadf802218f08e032215820",
+      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "37dc6fbd791871850ef68d35b8abbc923017f036afadf802218f08e032215820",
+      "https://github.com/thomaspark/bootswatch/tree/v4.6.2/dist/cerulean": "37dc6fbd791871850ef68d35b8abbc923017f036afadf802218f08e032215820",
+      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "37dc6fbd791871850ef68d35b8abbc923017f036afadf802218f08e032215820",
+      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "37dc6fbd791871850ef68d35b8abbc923017f036afadf802218f08e032215820",
+      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "37dc6fbd791871850ef68d35b8abbc923017f036afadf802218f08e032215820",
+      "https://www.openstreetmap.org/": "37dc6fbd791871850ef68d35b8abbc923017f036afadf802218f08e032215820",
+      "https://www.youtube.com/watch?v=1hXYuWTWVww": "37dc6fbd791871850ef68d35b8abbc923017f036afadf802218f08e032215820"
     },
     "https://dieghernan.github.io/chulapa/skins/chulapa": {
-      "https://github.com/dieghernan/": "de981381fe2995c0f17dbda66f3e0b901731cea8a91d78f9dcc794147f98a1aa",
-      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "de981381fe2995c0f17dbda66f3e0b901731cea8a91d78f9dcc794147f98a1aa",
-      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "de981381fe2995c0f17dbda66f3e0b901731cea8a91d78f9dcc794147f98a1aa",
-      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "de981381fe2995c0f17dbda66f3e0b901731cea8a91d78f9dcc794147f98a1aa",
-      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "de981381fe2995c0f17dbda66f3e0b901731cea8a91d78f9dcc794147f98a1aa",
-      "https://www.openstreetmap.org/": "de981381fe2995c0f17dbda66f3e0b901731cea8a91d78f9dcc794147f98a1aa",
-      "https://www.youtube.com/watch?v=1hXYuWTWVww": "de981381fe2995c0f17dbda66f3e0b901731cea8a91d78f9dcc794147f98a1aa"
+      "https://github.com/dieghernan/": "75a31152a1f5c6885d09b49ed86a1b33058462c1b4fa2e29c48f429f3a6ec504",
+      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "75a31152a1f5c6885d09b49ed86a1b33058462c1b4fa2e29c48f429f3a6ec504",
+      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "75a31152a1f5c6885d09b49ed86a1b33058462c1b4fa2e29c48f429f3a6ec504",
+      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "75a31152a1f5c6885d09b49ed86a1b33058462c1b4fa2e29c48f429f3a6ec504",
+      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "75a31152a1f5c6885d09b49ed86a1b33058462c1b4fa2e29c48f429f3a6ec504",
+      "https://www.openstreetmap.org/": "75a31152a1f5c6885d09b49ed86a1b33058462c1b4fa2e29c48f429f3a6ec504",
+      "https://www.youtube.com/watch?v=1hXYuWTWVww": "75a31152a1f5c6885d09b49ed86a1b33058462c1b4fa2e29c48f429f3a6ec504"
     },
     "https://dieghernan.github.io/chulapa/skins/current": {
-      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "6dfa5288ceacacfdabbf5444b1b5046224324f1a236d76173a816f10c6280e5e",
-      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "6dfa5288ceacacfdabbf5444b1b5046224324f1a236d76173a816f10c6280e5e",
-      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "6dfa5288ceacacfdabbf5444b1b5046224324f1a236d76173a816f10c6280e5e",
-      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "6dfa5288ceacacfdabbf5444b1b5046224324f1a236d76173a816f10c6280e5e",
-      "https://www.openstreetmap.org/": "6dfa5288ceacacfdabbf5444b1b5046224324f1a236d76173a816f10c6280e5e",
-      "https://www.youtube.com/watch?v=1hXYuWTWVww": "6dfa5288ceacacfdabbf5444b1b5046224324f1a236d76173a816f10c6280e5e"
+      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "fdae3421cecb2802c6a57e2fa56cd57aae6b92e4b790d05cb6a93863b61ce792",
+      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "fdae3421cecb2802c6a57e2fa56cd57aae6b92e4b790d05cb6a93863b61ce792",
+      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "fdae3421cecb2802c6a57e2fa56cd57aae6b92e4b790d05cb6a93863b61ce792",
+      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "fdae3421cecb2802c6a57e2fa56cd57aae6b92e4b790d05cb6a93863b61ce792",
+      "https://www.openstreetmap.org/": "fdae3421cecb2802c6a57e2fa56cd57aae6b92e4b790d05cb6a93863b61ce792",
+      "https://www.youtube.com/watch?v=1hXYuWTWVww": "fdae3421cecb2802c6a57e2fa56cd57aae6b92e4b790d05cb6a93863b61ce792"
     },
     "https://dieghernan.github.io/chulapa/skins/cyborg": {
-      "https://bootswatch.com/": "915d4395ef84290e1aa8c902282419892176233a1e2edb479ad0348c8896f27f",
-      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "915d4395ef84290e1aa8c902282419892176233a1e2edb479ad0348c8896f27f",
-      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "915d4395ef84290e1aa8c902282419892176233a1e2edb479ad0348c8896f27f",
-      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "915d4395ef84290e1aa8c902282419892176233a1e2edb479ad0348c8896f27f",
-      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "915d4395ef84290e1aa8c902282419892176233a1e2edb479ad0348c8896f27f",
-      "https://www.openstreetmap.org/": "915d4395ef84290e1aa8c902282419892176233a1e2edb479ad0348c8896f27f",
-      "https://www.youtube.com/watch?v=1hXYuWTWVww": "915d4395ef84290e1aa8c902282419892176233a1e2edb479ad0348c8896f27f"
+      "https://bootswatch.com/": "9689272391c63241f5c76511cd4f9d0dcf265e5db75ae96856fbbc899bbf56fd",
+      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "9689272391c63241f5c76511cd4f9d0dcf265e5db75ae96856fbbc899bbf56fd",
+      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "9689272391c63241f5c76511cd4f9d0dcf265e5db75ae96856fbbc899bbf56fd",
+      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "9689272391c63241f5c76511cd4f9d0dcf265e5db75ae96856fbbc899bbf56fd",
+      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "9689272391c63241f5c76511cd4f9d0dcf265e5db75ae96856fbbc899bbf56fd",
+      "https://www.openstreetmap.org/": "9689272391c63241f5c76511cd4f9d0dcf265e5db75ae96856fbbc899bbf56fd",
+      "https://www.youtube.com/watch?v=1hXYuWTWVww": "9689272391c63241f5c76511cd4f9d0dcf265e5db75ae96856fbbc899bbf56fd"
     },
     "https://dieghernan.github.io/chulapa/skins/darkly": {
-      "https://bootswatch.com/": "30546db3c7bf85529b5a999325c9bc36029f21e76e4ee7ef2cf3f84371ff8c84",
-      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "30546db3c7bf85529b5a999325c9bc36029f21e76e4ee7ef2cf3f84371ff8c84",
-      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "30546db3c7bf85529b5a999325c9bc36029f21e76e4ee7ef2cf3f84371ff8c84",
-      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "30546db3c7bf85529b5a999325c9bc36029f21e76e4ee7ef2cf3f84371ff8c84",
-      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "30546db3c7bf85529b5a999325c9bc36029f21e76e4ee7ef2cf3f84371ff8c84",
-      "https://www.openstreetmap.org/": "30546db3c7bf85529b5a999325c9bc36029f21e76e4ee7ef2cf3f84371ff8c84",
-      "https://www.youtube.com/watch?v=1hXYuWTWVww": "30546db3c7bf85529b5a999325c9bc36029f21e76e4ee7ef2cf3f84371ff8c84"
+      "https://bootswatch.com/": "931e6581247dae5c884acec348046ce74e686cd59360bc026c009caf5f9cbc9a",
+      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "931e6581247dae5c884acec348046ce74e686cd59360bc026c009caf5f9cbc9a",
+      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "931e6581247dae5c884acec348046ce74e686cd59360bc026c009caf5f9cbc9a",
+      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "931e6581247dae5c884acec348046ce74e686cd59360bc026c009caf5f9cbc9a",
+      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "931e6581247dae5c884acec348046ce74e686cd59360bc026c009caf5f9cbc9a",
+      "https://www.openstreetmap.org/": "931e6581247dae5c884acec348046ce74e686cd59360bc026c009caf5f9cbc9a",
+      "https://www.youtube.com/watch?v=1hXYuWTWVww": "931e6581247dae5c884acec348046ce74e686cd59360bc026c009caf5f9cbc9a"
     },
     "https://dieghernan.github.io/chulapa/skins/deeply": {
-      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "785b3c29b6ac2808b1ecd167a6daf758587ae3b279608fd645b8c68779ea92d1",
-      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "785b3c29b6ac2808b1ecd167a6daf758587ae3b279608fd645b8c68779ea92d1",
-      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "785b3c29b6ac2808b1ecd167a6daf758587ae3b279608fd645b8c68779ea92d1",
-      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "785b3c29b6ac2808b1ecd167a6daf758587ae3b279608fd645b8c68779ea92d1",
-      "https://themesguide.github.io/top-hat/dist/": "785b3c29b6ac2808b1ecd167a6daf758587ae3b279608fd645b8c68779ea92d1",
-      "https://www.openstreetmap.org/": "785b3c29b6ac2808b1ecd167a6daf758587ae3b279608fd645b8c68779ea92d1",
-      "https://www.youtube.com/watch?v=1hXYuWTWVww": "785b3c29b6ac2808b1ecd167a6daf758587ae3b279608fd645b8c68779ea92d1"
+      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "e725fb50c0083678d4797163b2cc2c6bcdb66dc1a618d44a7f96db1b49501be2",
+      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "e725fb50c0083678d4797163b2cc2c6bcdb66dc1a618d44a7f96db1b49501be2",
+      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "e725fb50c0083678d4797163b2cc2c6bcdb66dc1a618d44a7f96db1b49501be2",
+      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "e725fb50c0083678d4797163b2cc2c6bcdb66dc1a618d44a7f96db1b49501be2",
+      "https://themesguide.github.io/top-hat/dist/": "e725fb50c0083678d4797163b2cc2c6bcdb66dc1a618d44a7f96db1b49501be2",
+      "https://www.openstreetmap.org/": "e725fb50c0083678d4797163b2cc2c6bcdb66dc1a618d44a7f96db1b49501be2",
+      "https://www.youtube.com/watch?v=1hXYuWTWVww": "e725fb50c0083678d4797163b2cc2c6bcdb66dc1a618d44a7f96db1b49501be2"
     },
     "https://dieghernan.github.io/chulapa/skins/electro": {
-      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "e9227de2ee02213db2a1f6659a3ddf66770d640dcc2d8fe5009889b3a19b62cb",
-      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "e9227de2ee02213db2a1f6659a3ddf66770d640dcc2d8fe5009889b3a19b62cb",
-      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "e9227de2ee02213db2a1f6659a3ddf66770d640dcc2d8fe5009889b3a19b62cb",
-      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "e9227de2ee02213db2a1f6659a3ddf66770d640dcc2d8fe5009889b3a19b62cb",
-      "https://themesguide.github.io/top-hat/dist/": "e9227de2ee02213db2a1f6659a3ddf66770d640dcc2d8fe5009889b3a19b62cb",
-      "https://www.openstreetmap.org/": "e9227de2ee02213db2a1f6659a3ddf66770d640dcc2d8fe5009889b3a19b62cb",
-      "https://www.youtube.com/watch?v=1hXYuWTWVww": "e9227de2ee02213db2a1f6659a3ddf66770d640dcc2d8fe5009889b3a19b62cb"
+      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "bb8560de0281a7f34a37c2c08730452e82c912bedbe34fd4c94c20eacdd6e327",
+      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "bb8560de0281a7f34a37c2c08730452e82c912bedbe34fd4c94c20eacdd6e327",
+      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "bb8560de0281a7f34a37c2c08730452e82c912bedbe34fd4c94c20eacdd6e327",
+      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "bb8560de0281a7f34a37c2c08730452e82c912bedbe34fd4c94c20eacdd6e327",
+      "https://themesguide.github.io/top-hat/dist/": "bb8560de0281a7f34a37c2c08730452e82c912bedbe34fd4c94c20eacdd6e327",
+      "https://www.openstreetmap.org/": "bb8560de0281a7f34a37c2c08730452e82c912bedbe34fd4c94c20eacdd6e327",
+      "https://www.youtube.com/watch?v=1hXYuWTWVww": "bb8560de0281a7f34a37c2c08730452e82c912bedbe34fd4c94c20eacdd6e327"
     },
     "https://dieghernan.github.io/chulapa/skins/flatly": {
-      "https://bootswatch.com/": "1a2b702e0819ecbdb9504c1a31b868c4ac5ff2bc2a1b3fc5df25daecfcb8b191",
-      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "1a2b702e0819ecbdb9504c1a31b868c4ac5ff2bc2a1b3fc5df25daecfcb8b191",
-      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "1a2b702e0819ecbdb9504c1a31b868c4ac5ff2bc2a1b3fc5df25daecfcb8b191",
-      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "1a2b702e0819ecbdb9504c1a31b868c4ac5ff2bc2a1b3fc5df25daecfcb8b191",
-      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "1a2b702e0819ecbdb9504c1a31b868c4ac5ff2bc2a1b3fc5df25daecfcb8b191",
-      "https://www.openstreetmap.org/": "1a2b702e0819ecbdb9504c1a31b868c4ac5ff2bc2a1b3fc5df25daecfcb8b191",
-      "https://www.youtube.com/watch?v=1hXYuWTWVww": "1a2b702e0819ecbdb9504c1a31b868c4ac5ff2bc2a1b3fc5df25daecfcb8b191"
+      "https://bootswatch.com/": "174b0545f05fd50120d13779bd45ee1c0e8b3263b487fb3f18c7fb0f57db884c",
+      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "174b0545f05fd50120d13779bd45ee1c0e8b3263b487fb3f18c7fb0f57db884c",
+      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "174b0545f05fd50120d13779bd45ee1c0e8b3263b487fb3f18c7fb0f57db884c",
+      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "174b0545f05fd50120d13779bd45ee1c0e8b3263b487fb3f18c7fb0f57db884c",
+      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "174b0545f05fd50120d13779bd45ee1c0e8b3263b487fb3f18c7fb0f57db884c",
+      "https://www.openstreetmap.org/": "174b0545f05fd50120d13779bd45ee1c0e8b3263b487fb3f18c7fb0f57db884c",
+      "https://www.youtube.com/watch?v=1hXYuWTWVww": "174b0545f05fd50120d13779bd45ee1c0e8b3263b487fb3f18c7fb0f57db884c"
     },
     "https://dieghernan.github.io/chulapa/skins/focal": {
-      "https://github.com/dieghernan/": "3813cec292abbcedaf235762d5cd7ac52097d7422dffb6f90819dac71568a76c",
-      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "3813cec292abbcedaf235762d5cd7ac52097d7422dffb6f90819dac71568a76c",
-      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "3813cec292abbcedaf235762d5cd7ac52097d7422dffb6f90819dac71568a76c",
-      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "3813cec292abbcedaf235762d5cd7ac52097d7422dffb6f90819dac71568a76c",
-      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "3813cec292abbcedaf235762d5cd7ac52097d7422dffb6f90819dac71568a76c",
-      "https://www.openstreetmap.org/": "3813cec292abbcedaf235762d5cd7ac52097d7422dffb6f90819dac71568a76c",
-      "https://www.youtube.com/watch?v=1hXYuWTWVww": "3813cec292abbcedaf235762d5cd7ac52097d7422dffb6f90819dac71568a76c"
+      "https://github.com/dieghernan/": "bc1519471764e0b65d0c876a4391ed690486822c07a5350db982f476166dcaa4",
+      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "bc1519471764e0b65d0c876a4391ed690486822c07a5350db982f476166dcaa4",
+      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "bc1519471764e0b65d0c876a4391ed690486822c07a5350db982f476166dcaa4",
+      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "bc1519471764e0b65d0c876a4391ed690486822c07a5350db982f476166dcaa4",
+      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "bc1519471764e0b65d0c876a4391ed690486822c07a5350db982f476166dcaa4",
+      "https://www.openstreetmap.org/": "bc1519471764e0b65d0c876a4391ed690486822c07a5350db982f476166dcaa4",
+      "https://www.youtube.com/watch?v=1hXYuWTWVww": "bc1519471764e0b65d0c876a4391ed690486822c07a5350db982f476166dcaa4"
     },
     "https://dieghernan.github.io/chulapa/skins/gitdev": {
-      "https://github.com/dieghernan/": "89eca84d047b7ddfa193d38d830a3738e76bc1c09e11aa8b066e5bb1dba5f140",
-      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "89eca84d047b7ddfa193d38d830a3738e76bc1c09e11aa8b066e5bb1dba5f140",
-      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "89eca84d047b7ddfa193d38d830a3738e76bc1c09e11aa8b066e5bb1dba5f140",
-      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "89eca84d047b7ddfa193d38d830a3738e76bc1c09e11aa8b066e5bb1dba5f140",
-      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "89eca84d047b7ddfa193d38d830a3738e76bc1c09e11aa8b066e5bb1dba5f140",
-      "https://www.openstreetmap.org/": "89eca84d047b7ddfa193d38d830a3738e76bc1c09e11aa8b066e5bb1dba5f140",
-      "https://www.youtube.com/watch?v=1hXYuWTWVww": "89eca84d047b7ddfa193d38d830a3738e76bc1c09e11aa8b066e5bb1dba5f140"
+      "https://github.com/dieghernan/": "76640f4540efdef544a0a2d490015cb3569d10cef3d37f6f3741f1cc37c21f8c",
+      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "76640f4540efdef544a0a2d490015cb3569d10cef3d37f6f3741f1cc37c21f8c",
+      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "76640f4540efdef544a0a2d490015cb3569d10cef3d37f6f3741f1cc37c21f8c",
+      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "76640f4540efdef544a0a2d490015cb3569d10cef3d37f6f3741f1cc37c21f8c",
+      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "76640f4540efdef544a0a2d490015cb3569d10cef3d37f6f3741f1cc37c21f8c",
+      "https://www.openstreetmap.org/": "76640f4540efdef544a0a2d490015cb3569d10cef3d37f6f3741f1cc37c21f8c",
+      "https://www.youtube.com/watch?v=1hXYuWTWVww": "76640f4540efdef544a0a2d490015cb3569d10cef3d37f6f3741f1cc37c21f8c"
     },
     "https://dieghernan.github.io/chulapa/skins/gitdev-dark": {
-      "https://github.com/dieghernan/": "2c1df41776415a6ddab3371b6c5174fa8c71bbdc73731945829deb8fe8292270",
-      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "2c1df41776415a6ddab3371b6c5174fa8c71bbdc73731945829deb8fe8292270",
-      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "2c1df41776415a6ddab3371b6c5174fa8c71bbdc73731945829deb8fe8292270",
-      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "2c1df41776415a6ddab3371b6c5174fa8c71bbdc73731945829deb8fe8292270",
-      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "2c1df41776415a6ddab3371b6c5174fa8c71bbdc73731945829deb8fe8292270",
-      "https://www.openstreetmap.org/": "2c1df41776415a6ddab3371b6c5174fa8c71bbdc73731945829deb8fe8292270",
-      "https://www.youtube.com/watch?v=1hXYuWTWVww": "2c1df41776415a6ddab3371b6c5174fa8c71bbdc73731945829deb8fe8292270"
+      "https://github.com/dieghernan/": "a59185030b6e400909663ce80e3d3b094fea68e3431edacd37783d75b9ff5552",
+      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "a59185030b6e400909663ce80e3d3b094fea68e3431edacd37783d75b9ff5552",
+      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "a59185030b6e400909663ce80e3d3b094fea68e3431edacd37783d75b9ff5552",
+      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "a59185030b6e400909663ce80e3d3b094fea68e3431edacd37783d75b9ff5552",
+      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "a59185030b6e400909663ce80e3d3b094fea68e3431edacd37783d75b9ff5552",
+      "https://www.openstreetmap.org/": "a59185030b6e400909663ce80e3d3b094fea68e3431edacd37783d75b9ff5552",
+      "https://www.youtube.com/watch?v=1hXYuWTWVww": "a59185030b6e400909663ce80e3d3b094fea68e3431edacd37783d75b9ff5552"
     },
     "https://dieghernan.github.io/chulapa/skins/graymor": {
-      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "0c1fca925165a0e3e9027b035d05cff6e5833858e878ae3327f50650db83b3cf",
-      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "0c1fca925165a0e3e9027b035d05cff6e5833858e878ae3327f50650db83b3cf",
-      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "0c1fca925165a0e3e9027b035d05cff6e5833858e878ae3327f50650db83b3cf",
-      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "0c1fca925165a0e3e9027b035d05cff6e5833858e878ae3327f50650db83b3cf",
-      "https://themesguide.github.io/top-hat/dist/": "0c1fca925165a0e3e9027b035d05cff6e5833858e878ae3327f50650db83b3cf",
-      "https://www.openstreetmap.org/": "0c1fca925165a0e3e9027b035d05cff6e5833858e878ae3327f50650db83b3cf",
-      "https://www.youtube.com/watch?v=1hXYuWTWVww": "0c1fca925165a0e3e9027b035d05cff6e5833858e878ae3327f50650db83b3cf"
+      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "a3c380402fb57b94c8d6d19564f21c2f1cb6641b9a646096bf40e4256906568d",
+      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "a3c380402fb57b94c8d6d19564f21c2f1cb6641b9a646096bf40e4256906568d",
+      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "a3c380402fb57b94c8d6d19564f21c2f1cb6641b9a646096bf40e4256906568d",
+      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "a3c380402fb57b94c8d6d19564f21c2f1cb6641b9a646096bf40e4256906568d",
+      "https://themesguide.github.io/top-hat/dist/": "a3c380402fb57b94c8d6d19564f21c2f1cb6641b9a646096bf40e4256906568d",
+      "https://www.openstreetmap.org/": "a3c380402fb57b94c8d6d19564f21c2f1cb6641b9a646096bf40e4256906568d",
+      "https://www.youtube.com/watch?v=1hXYuWTWVww": "a3c380402fb57b94c8d6d19564f21c2f1cb6641b9a646096bf40e4256906568d"
     },
     "https://dieghernan.github.io/chulapa/skins/hootstrap": {
-      "http://themes.guide/": "9e06a509e1204ca7b9ff943d797965424f0f697ceca5166d5d5c59e6ba72e3e1",
-      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "9e06a509e1204ca7b9ff943d797965424f0f697ceca5166d5d5c59e6ba72e3e1",
-      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "9e06a509e1204ca7b9ff943d797965424f0f697ceca5166d5d5c59e6ba72e3e1",
-      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "9e06a509e1204ca7b9ff943d797965424f0f697ceca5166d5d5c59e6ba72e3e1",
-      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "9e06a509e1204ca7b9ff943d797965424f0f697ceca5166d5d5c59e6ba72e3e1",
-      "https://www.openstreetmap.org/": "9e06a509e1204ca7b9ff943d797965424f0f697ceca5166d5d5c59e6ba72e3e1",
-      "https://www.youtube.com/watch?v=1hXYuWTWVww": "9e06a509e1204ca7b9ff943d797965424f0f697ceca5166d5d5c59e6ba72e3e1"
+      "http://themes.guide/": "e5d004128a2133ca2c11efda11c08583aab3c49f988476d2f0b8a1d6d87ed71a",
+      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "e5d004128a2133ca2c11efda11c08583aab3c49f988476d2f0b8a1d6d87ed71a",
+      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "e5d004128a2133ca2c11efda11c08583aab3c49f988476d2f0b8a1d6d87ed71a",
+      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "e5d004128a2133ca2c11efda11c08583aab3c49f988476d2f0b8a1d6d87ed71a",
+      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "e5d004128a2133ca2c11efda11c08583aab3c49f988476d2f0b8a1d6d87ed71a",
+      "https://www.openstreetmap.org/": "e5d004128a2133ca2c11efda11c08583aab3c49f988476d2f0b8a1d6d87ed71a",
+      "https://www.youtube.com/watch?v=1hXYuWTWVww": "e5d004128a2133ca2c11efda11c08583aab3c49f988476d2f0b8a1d6d87ed71a"
     },
     "https://dieghernan.github.io/chulapa/skins/journal": {
-      "https://bootswatch.com/": "454e5f8faa6ee094f4f9eaf5304f998857b25a613fe22116cfd328144c7650cd",
-      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "454e5f8faa6ee094f4f9eaf5304f998857b25a613fe22116cfd328144c7650cd",
-      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "454e5f8faa6ee094f4f9eaf5304f998857b25a613fe22116cfd328144c7650cd",
-      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "454e5f8faa6ee094f4f9eaf5304f998857b25a613fe22116cfd328144c7650cd",
-      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "454e5f8faa6ee094f4f9eaf5304f998857b25a613fe22116cfd328144c7650cd",
-      "https://www.openstreetmap.org/": "454e5f8faa6ee094f4f9eaf5304f998857b25a613fe22116cfd328144c7650cd",
-      "https://www.youtube.com/watch?v=1hXYuWTWVww": "454e5f8faa6ee094f4f9eaf5304f998857b25a613fe22116cfd328144c7650cd"
+      "https://bootswatch.com/": "335981b7caf817855129b7427efe9e494ce4e26a6754ca71082f5d6aff2b1232",
+      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "335981b7caf817855129b7427efe9e494ce4e26a6754ca71082f5d6aff2b1232",
+      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "335981b7caf817855129b7427efe9e494ce4e26a6754ca71082f5d6aff2b1232",
+      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "335981b7caf817855129b7427efe9e494ce4e26a6754ca71082f5d6aff2b1232",
+      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "335981b7caf817855129b7427efe9e494ce4e26a6754ca71082f5d6aff2b1232",
+      "https://www.openstreetmap.org/": "335981b7caf817855129b7427efe9e494ce4e26a6754ca71082f5d6aff2b1232",
+      "https://www.youtube.com/watch?v=1hXYuWTWVww": "335981b7caf817855129b7427efe9e494ce4e26a6754ca71082f5d6aff2b1232"
     },
     "https://dieghernan.github.io/chulapa/skins/listen": {
-      "https://github.com/dieghernan/": "1260e20db283ed2a042e95886ccb117973390a13e7cf75a3db43d991006f74c7",
-      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "1260e20db283ed2a042e95886ccb117973390a13e7cf75a3db43d991006f74c7",
-      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "1260e20db283ed2a042e95886ccb117973390a13e7cf75a3db43d991006f74c7",
-      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "1260e20db283ed2a042e95886ccb117973390a13e7cf75a3db43d991006f74c7",
-      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "1260e20db283ed2a042e95886ccb117973390a13e7cf75a3db43d991006f74c7",
-      "https://www.openstreetmap.org/": "1260e20db283ed2a042e95886ccb117973390a13e7cf75a3db43d991006f74c7",
-      "https://www.youtube.com/watch?v=1hXYuWTWVww": "1260e20db283ed2a042e95886ccb117973390a13e7cf75a3db43d991006f74c7"
+      "https://github.com/dieghernan/": "4eaab4a41ae51c95155660f713503cee359cdb2712343b6c4d276752678d50df",
+      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "4eaab4a41ae51c95155660f713503cee359cdb2712343b6c4d276752678d50df",
+      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "4eaab4a41ae51c95155660f713503cee359cdb2712343b6c4d276752678d50df",
+      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "4eaab4a41ae51c95155660f713503cee359cdb2712343b6c4d276752678d50df",
+      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "4eaab4a41ae51c95155660f713503cee359cdb2712343b6c4d276752678d50df",
+      "https://www.openstreetmap.org/": "4eaab4a41ae51c95155660f713503cee359cdb2712343b6c4d276752678d50df",
+      "https://www.youtube.com/watch?v=1hXYuWTWVww": "4eaab4a41ae51c95155660f713503cee359cdb2712343b6c4d276752678d50df"
     },
     "https://dieghernan.github.io/chulapa/skins/litera": {
-      "https://bootswatch.com/litera/": "8dd408750acb0215c76780dc4d9c87d50753b0cadc6ad4e07d241ed16734ad9d",
-      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "8dd408750acb0215c76780dc4d9c87d50753b0cadc6ad4e07d241ed16734ad9d",
-      "https://github.com/thomaspark/bootswatch/tree/v4.6.2/dist/litera": "8dd408750acb0215c76780dc4d9c87d50753b0cadc6ad4e07d241ed16734ad9d",
-      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "8dd408750acb0215c76780dc4d9c87d50753b0cadc6ad4e07d241ed16734ad9d",
-      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "8dd408750acb0215c76780dc4d9c87d50753b0cadc6ad4e07d241ed16734ad9d",
-      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "8dd408750acb0215c76780dc4d9c87d50753b0cadc6ad4e07d241ed16734ad9d",
-      "https://www.openstreetmap.org/": "8dd408750acb0215c76780dc4d9c87d50753b0cadc6ad4e07d241ed16734ad9d",
-      "https://www.youtube.com/watch?v=1hXYuWTWVww": "8dd408750acb0215c76780dc4d9c87d50753b0cadc6ad4e07d241ed16734ad9d"
+      "https://bootswatch.com/litera/": "93bcf8b9417988c6b03b2f1860efdabcea2412a0816537845fc600d58794daec",
+      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "93bcf8b9417988c6b03b2f1860efdabcea2412a0816537845fc600d58794daec",
+      "https://github.com/thomaspark/bootswatch/tree/v4.6.2/dist/litera": "93bcf8b9417988c6b03b2f1860efdabcea2412a0816537845fc600d58794daec",
+      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "93bcf8b9417988c6b03b2f1860efdabcea2412a0816537845fc600d58794daec",
+      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "93bcf8b9417988c6b03b2f1860efdabcea2412a0816537845fc600d58794daec",
+      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "93bcf8b9417988c6b03b2f1860efdabcea2412a0816537845fc600d58794daec",
+      "https://www.openstreetmap.org/": "93bcf8b9417988c6b03b2f1860efdabcea2412a0816537845fc600d58794daec",
+      "https://www.youtube.com/watch?v=1hXYuWTWVww": "93bcf8b9417988c6b03b2f1860efdabcea2412a0816537845fc600d58794daec"
     },
     "https://dieghernan.github.io/chulapa/skins/lux": {
-      "https://bootswatch.com/": "71e1a86429eced28a2d993ef536f7a220342defdcc644015648d55f387db4fae",
-      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "71e1a86429eced28a2d993ef536f7a220342defdcc644015648d55f387db4fae",
-      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "71e1a86429eced28a2d993ef536f7a220342defdcc644015648d55f387db4fae",
-      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "71e1a86429eced28a2d993ef536f7a220342defdcc644015648d55f387db4fae",
-      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "71e1a86429eced28a2d993ef536f7a220342defdcc644015648d55f387db4fae",
-      "https://www.openstreetmap.org/": "71e1a86429eced28a2d993ef536f7a220342defdcc644015648d55f387db4fae",
-      "https://www.youtube.com/watch?v=1hXYuWTWVww": "71e1a86429eced28a2d993ef536f7a220342defdcc644015648d55f387db4fae"
+      "https://bootswatch.com/": "37d5ebc31d83fcd30af2e3b745dba2c94ad1d6517aca1ec557ff5c74b12b6486",
+      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "37d5ebc31d83fcd30af2e3b745dba2c94ad1d6517aca1ec557ff5c74b12b6486",
+      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "37d5ebc31d83fcd30af2e3b745dba2c94ad1d6517aca1ec557ff5c74b12b6486",
+      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "37d5ebc31d83fcd30af2e3b745dba2c94ad1d6517aca1ec557ff5c74b12b6486",
+      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "37d5ebc31d83fcd30af2e3b745dba2c94ad1d6517aca1ec557ff5c74b12b6486",
+      "https://www.openstreetmap.org/": "37d5ebc31d83fcd30af2e3b745dba2c94ad1d6517aca1ec557ff5c74b12b6486",
+      "https://www.youtube.com/watch?v=1hXYuWTWVww": "37d5ebc31d83fcd30af2e3b745dba2c94ad1d6517aca1ec557ff5c74b12b6486"
     },
     "https://dieghernan.github.io/chulapa/skins/lymcha": {
-      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "194233f8ea551c0bbbad75f99c244b16b446f352e4ffeeaf490875bcfa63d34c",
-      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "194233f8ea551c0bbbad75f99c244b16b446f352e4ffeeaf490875bcfa63d34c",
-      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "194233f8ea551c0bbbad75f99c244b16b446f352e4ffeeaf490875bcfa63d34c",
-      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "194233f8ea551c0bbbad75f99c244b16b446f352e4ffeeaf490875bcfa63d34c",
-      "https://themesguide.github.io/top-hat/dist/": "194233f8ea551c0bbbad75f99c244b16b446f352e4ffeeaf490875bcfa63d34c",
-      "https://www.openstreetmap.org/": "194233f8ea551c0bbbad75f99c244b16b446f352e4ffeeaf490875bcfa63d34c",
-      "https://www.youtube.com/watch?v=1hXYuWTWVww": "194233f8ea551c0bbbad75f99c244b16b446f352e4ffeeaf490875bcfa63d34c"
+      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "1935e3f2a823988e6eec016502f39f4ab93cd5174817fe336cc40475ee206b7b",
+      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "1935e3f2a823988e6eec016502f39f4ab93cd5174817fe336cc40475ee206b7b",
+      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "1935e3f2a823988e6eec016502f39f4ab93cd5174817fe336cc40475ee206b7b",
+      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "1935e3f2a823988e6eec016502f39f4ab93cd5174817fe336cc40475ee206b7b",
+      "https://themesguide.github.io/top-hat/dist/": "1935e3f2a823988e6eec016502f39f4ab93cd5174817fe336cc40475ee206b7b",
+      "https://www.openstreetmap.org/": "1935e3f2a823988e6eec016502f39f4ab93cd5174817fe336cc40475ee206b7b",
+      "https://www.youtube.com/watch?v=1hXYuWTWVww": "1935e3f2a823988e6eec016502f39f4ab93cd5174817fe336cc40475ee206b7b"
     },
     "https://dieghernan.github.io/chulapa/skins/materia": {
-      "https://bootswatch.com/": "d5409e5b75e38ae5d07390509a40abcab5e366ae97b8f8acd7f4d417817910a0",
-      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "d5409e5b75e38ae5d07390509a40abcab5e366ae97b8f8acd7f4d417817910a0",
-      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "d5409e5b75e38ae5d07390509a40abcab5e366ae97b8f8acd7f4d417817910a0",
-      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "d5409e5b75e38ae5d07390509a40abcab5e366ae97b8f8acd7f4d417817910a0",
-      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "d5409e5b75e38ae5d07390509a40abcab5e366ae97b8f8acd7f4d417817910a0",
-      "https://www.openstreetmap.org/": "d5409e5b75e38ae5d07390509a40abcab5e366ae97b8f8acd7f4d417817910a0",
-      "https://www.youtube.com/watch?v=1hXYuWTWVww": "d5409e5b75e38ae5d07390509a40abcab5e366ae97b8f8acd7f4d417817910a0"
+      "https://bootswatch.com/": "611e71015623d9ac6282c859c698bc5bba74c75b86654012fada1c001f2a69e5",
+      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "611e71015623d9ac6282c859c698bc5bba74c75b86654012fada1c001f2a69e5",
+      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "611e71015623d9ac6282c859c698bc5bba74c75b86654012fada1c001f2a69e5",
+      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "611e71015623d9ac6282c859c698bc5bba74c75b86654012fada1c001f2a69e5",
+      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "611e71015623d9ac6282c859c698bc5bba74c75b86654012fada1c001f2a69e5",
+      "https://www.openstreetmap.org/": "611e71015623d9ac6282c859c698bc5bba74c75b86654012fada1c001f2a69e5",
+      "https://www.youtube.com/watch?v=1hXYuWTWVww": "611e71015623d9ac6282c859c698bc5bba74c75b86654012fada1c001f2a69e5"
     },
     "https://dieghernan.github.io/chulapa/skins/media": {
-      "https://github.com/dieghernan/": "4c98bdde8107f58e1f418108443d0aa1065b207725eb479d713aee5aeb6ca231",
-      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "4c98bdde8107f58e1f418108443d0aa1065b207725eb479d713aee5aeb6ca231",
-      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "4c98bdde8107f58e1f418108443d0aa1065b207725eb479d713aee5aeb6ca231",
-      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "4c98bdde8107f58e1f418108443d0aa1065b207725eb479d713aee5aeb6ca231",
-      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "4c98bdde8107f58e1f418108443d0aa1065b207725eb479d713aee5aeb6ca231",
-      "https://www.openstreetmap.org/": "4c98bdde8107f58e1f418108443d0aa1065b207725eb479d713aee5aeb6ca231",
-      "https://www.youtube.com/watch?v=1hXYuWTWVww": "4c98bdde8107f58e1f418108443d0aa1065b207725eb479d713aee5aeb6ca231"
+      "https://github.com/dieghernan/": "4c577aa3d42bfc1c34bfa42176cf5d8b09d60e80c9197d5ab80c9451a7f7c55a",
+      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "4c577aa3d42bfc1c34bfa42176cf5d8b09d60e80c9197d5ab80c9451a7f7c55a",
+      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "4c577aa3d42bfc1c34bfa42176cf5d8b09d60e80c9197d5ab80c9451a7f7c55a",
+      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "4c577aa3d42bfc1c34bfa42176cf5d8b09d60e80c9197d5ab80c9451a7f7c55a",
+      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "4c577aa3d42bfc1c34bfa42176cf5d8b09d60e80c9197d5ab80c9451a7f7c55a",
+      "https://www.openstreetmap.org/": "4c577aa3d42bfc1c34bfa42176cf5d8b09d60e80c9197d5ab80c9451a7f7c55a",
+      "https://www.youtube.com/watch?v=1hXYuWTWVww": "4c577aa3d42bfc1c34bfa42176cf5d8b09d60e80c9197d5ab80c9451a7f7c55a"
     },
     "https://dieghernan.github.io/chulapa/skins/mickie": {
-      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "c68bf4fe529771b79cfdac8e3d3157cbbd0d948dace8f22274141b59ff84b02b",
-      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "c68bf4fe529771b79cfdac8e3d3157cbbd0d948dace8f22274141b59ff84b02b",
-      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "c68bf4fe529771b79cfdac8e3d3157cbbd0d948dace8f22274141b59ff84b02b",
-      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "c68bf4fe529771b79cfdac8e3d3157cbbd0d948dace8f22274141b59ff84b02b",
-      "https://themesguide.github.io/top-hat/dist/": "c68bf4fe529771b79cfdac8e3d3157cbbd0d948dace8f22274141b59ff84b02b",
-      "https://www.openstreetmap.org/": "c68bf4fe529771b79cfdac8e3d3157cbbd0d948dace8f22274141b59ff84b02b",
-      "https://www.youtube.com/watch?v=1hXYuWTWVww": "c68bf4fe529771b79cfdac8e3d3157cbbd0d948dace8f22274141b59ff84b02b"
+      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "7c43ccf550cf2415663d950f8087fc0eef24552fbeb8c0a29344049c74b32b65",
+      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "7c43ccf550cf2415663d950f8087fc0eef24552fbeb8c0a29344049c74b32b65",
+      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "7c43ccf550cf2415663d950f8087fc0eef24552fbeb8c0a29344049c74b32b65",
+      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "7c43ccf550cf2415663d950f8087fc0eef24552fbeb8c0a29344049c74b32b65",
+      "https://themesguide.github.io/top-hat/dist/": "7c43ccf550cf2415663d950f8087fc0eef24552fbeb8c0a29344049c74b32b65",
+      "https://www.openstreetmap.org/": "7c43ccf550cf2415663d950f8087fc0eef24552fbeb8c0a29344049c74b32b65",
+      "https://www.youtube.com/watch?v=1hXYuWTWVww": "7c43ccf550cf2415663d950f8087fc0eef24552fbeb8c0a29344049c74b32b65"
     },
     "https://dieghernan.github.io/chulapa/skins/minco": {
-      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "5dd364aebdad0b126d3acae22ceace66e431c52dd4953fa771b86538a8b26e99",
-      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "5dd364aebdad0b126d3acae22ceace66e431c52dd4953fa771b86538a8b26e99",
-      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "5dd364aebdad0b126d3acae22ceace66e431c52dd4953fa771b86538a8b26e99",
-      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "5dd364aebdad0b126d3acae22ceace66e431c52dd4953fa771b86538a8b26e99",
-      "https://themesguide.github.io/top-hat/dist/": "5dd364aebdad0b126d3acae22ceace66e431c52dd4953fa771b86538a8b26e99",
-      "https://www.openstreetmap.org/": "5dd364aebdad0b126d3acae22ceace66e431c52dd4953fa771b86538a8b26e99",
-      "https://www.youtube.com/watch?v=1hXYuWTWVww": "5dd364aebdad0b126d3acae22ceace66e431c52dd4953fa771b86538a8b26e99"
+      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "59de9d5c48174e58f7cb5ef86e77cc22e70bc0ee4ad6de0ed284a0a053569ae1",
+      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "59de9d5c48174e58f7cb5ef86e77cc22e70bc0ee4ad6de0ed284a0a053569ae1",
+      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "59de9d5c48174e58f7cb5ef86e77cc22e70bc0ee4ad6de0ed284a0a053569ae1",
+      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "59de9d5c48174e58f7cb5ef86e77cc22e70bc0ee4ad6de0ed284a0a053569ae1",
+      "https://themesguide.github.io/top-hat/dist/": "59de9d5c48174e58f7cb5ef86e77cc22e70bc0ee4ad6de0ed284a0a053569ae1",
+      "https://www.openstreetmap.org/": "59de9d5c48174e58f7cb5ef86e77cc22e70bc0ee4ad6de0ed284a0a053569ae1",
+      "https://www.youtube.com/watch?v=1hXYuWTWVww": "59de9d5c48174e58f7cb5ef86e77cc22e70bc0ee4ad6de0ed284a0a053569ae1"
     },
     "https://dieghernan.github.io/chulapa/skins/minty": {
-      "https://bootswatch.com/": "439a2052279987391a33e4253954c312ef622917d566d03e753c065fba634469",
-      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "439a2052279987391a33e4253954c312ef622917d566d03e753c065fba634469",
-      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "439a2052279987391a33e4253954c312ef622917d566d03e753c065fba634469",
-      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "439a2052279987391a33e4253954c312ef622917d566d03e753c065fba634469",
-      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "439a2052279987391a33e4253954c312ef622917d566d03e753c065fba634469",
-      "https://www.openstreetmap.org/": "439a2052279987391a33e4253954c312ef622917d566d03e753c065fba634469",
-      "https://www.youtube.com/watch?v=1hXYuWTWVww": "439a2052279987391a33e4253954c312ef622917d566d03e753c065fba634469"
+      "https://bootswatch.com/": "84d9fa6d32098230312bf689e9e8adad0f577038c1983c0f8ecb72a60919c66e",
+      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "84d9fa6d32098230312bf689e9e8adad0f577038c1983c0f8ecb72a60919c66e",
+      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "84d9fa6d32098230312bf689e9e8adad0f577038c1983c0f8ecb72a60919c66e",
+      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "84d9fa6d32098230312bf689e9e8adad0f577038c1983c0f8ecb72a60919c66e",
+      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "84d9fa6d32098230312bf689e9e8adad0f577038c1983c0f8ecb72a60919c66e",
+      "https://www.openstreetmap.org/": "84d9fa6d32098230312bf689e9e8adad0f577038c1983c0f8ecb72a60919c66e",
+      "https://www.youtube.com/watch?v=1hXYuWTWVww": "84d9fa6d32098230312bf689e9e8adad0f577038c1983c0f8ecb72a60919c66e"
     },
     "https://dieghernan.github.io/chulapa/skins/monotone": {
-      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "667be80c5de9b8f917b5ec5ca025e249967a384a55ea119d927a607e79962b08",
-      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "667be80c5de9b8f917b5ec5ca025e249967a384a55ea119d927a607e79962b08",
-      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "667be80c5de9b8f917b5ec5ca025e249967a384a55ea119d927a607e79962b08",
-      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "667be80c5de9b8f917b5ec5ca025e249967a384a55ea119d927a607e79962b08",
-      "https://themesguide.github.io/top-hat/dist/": "667be80c5de9b8f917b5ec5ca025e249967a384a55ea119d927a607e79962b08",
-      "https://www.openstreetmap.org/": "667be80c5de9b8f917b5ec5ca025e249967a384a55ea119d927a607e79962b08",
-      "https://www.youtube.com/watch?v=1hXYuWTWVww": "667be80c5de9b8f917b5ec5ca025e249967a384a55ea119d927a607e79962b08"
+      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "5285aedbac8b3470d944cc9b0e1fe3e839b61efa24e76a3399cd978b96785227",
+      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "5285aedbac8b3470d944cc9b0e1fe3e839b61efa24e76a3399cd978b96785227",
+      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "5285aedbac8b3470d944cc9b0e1fe3e839b61efa24e76a3399cd978b96785227",
+      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "5285aedbac8b3470d944cc9b0e1fe3e839b61efa24e76a3399cd978b96785227",
+      "https://themesguide.github.io/top-hat/dist/": "5285aedbac8b3470d944cc9b0e1fe3e839b61efa24e76a3399cd978b96785227",
+      "https://www.openstreetmap.org/": "5285aedbac8b3470d944cc9b0e1fe3e839b61efa24e76a3399cd978b96785227",
+      "https://www.youtube.com/watch?v=1hXYuWTWVww": "5285aedbac8b3470d944cc9b0e1fe3e839b61efa24e76a3399cd978b96785227"
     },
     "https://dieghernan.github.io/chulapa/skins/navi": {
-      "https://github.com/dieghernan/": "0a789dae905ffcd7a63a3a0e528ff4e9fb574908885756575712a2fd748fb565",
-      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "0a789dae905ffcd7a63a3a0e528ff4e9fb574908885756575712a2fd748fb565",
-      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "0a789dae905ffcd7a63a3a0e528ff4e9fb574908885756575712a2fd748fb565",
-      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "0a789dae905ffcd7a63a3a0e528ff4e9fb574908885756575712a2fd748fb565",
-      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "0a789dae905ffcd7a63a3a0e528ff4e9fb574908885756575712a2fd748fb565",
-      "https://www.openstreetmap.org/": "0a789dae905ffcd7a63a3a0e528ff4e9fb574908885756575712a2fd748fb565",
-      "https://www.youtube.com/watch?v=1hXYuWTWVww": "0a789dae905ffcd7a63a3a0e528ff4e9fb574908885756575712a2fd748fb565"
+      "https://github.com/dieghernan/": "a5eb5d13c259fe657a9bc2214cbc571cf5035a73085119f0aac83801398db14e",
+      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "a5eb5d13c259fe657a9bc2214cbc571cf5035a73085119f0aac83801398db14e",
+      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "a5eb5d13c259fe657a9bc2214cbc571cf5035a73085119f0aac83801398db14e",
+      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "a5eb5d13c259fe657a9bc2214cbc571cf5035a73085119f0aac83801398db14e",
+      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "a5eb5d13c259fe657a9bc2214cbc571cf5035a73085119f0aac83801398db14e",
+      "https://www.openstreetmap.org/": "a5eb5d13c259fe657a9bc2214cbc571cf5035a73085119f0aac83801398db14e",
+      "https://www.youtube.com/watch?v=1hXYuWTWVww": "a5eb5d13c259fe657a9bc2214cbc571cf5035a73085119f0aac83801398db14e"
     },
     "https://dieghernan.github.io/chulapa/skins/pear": {
-      "https://github.com/dieghernan/": "0a3f17fd317a63d06a7fba884e4cca054ca2f02713af58b304989dbaf3e66ba3",
-      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "0a3f17fd317a63d06a7fba884e4cca054ca2f02713af58b304989dbaf3e66ba3",
-      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "0a3f17fd317a63d06a7fba884e4cca054ca2f02713af58b304989dbaf3e66ba3",
-      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "0a3f17fd317a63d06a7fba884e4cca054ca2f02713af58b304989dbaf3e66ba3",
-      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "0a3f17fd317a63d06a7fba884e4cca054ca2f02713af58b304989dbaf3e66ba3",
-      "https://www.openstreetmap.org/": "0a3f17fd317a63d06a7fba884e4cca054ca2f02713af58b304989dbaf3e66ba3",
-      "https://www.youtube.com/watch?v=1hXYuWTWVww": "0a3f17fd317a63d06a7fba884e4cca054ca2f02713af58b304989dbaf3e66ba3"
+      "https://github.com/dieghernan/": "1e1465301780f86b3b86fe391987f1f24f91fc08c480d982b53a86d640ac5b4f",
+      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "1e1465301780f86b3b86fe391987f1f24f91fc08c480d982b53a86d640ac5b4f",
+      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "1e1465301780f86b3b86fe391987f1f24f91fc08c480d982b53a86d640ac5b4f",
+      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "1e1465301780f86b3b86fe391987f1f24f91fc08c480d982b53a86d640ac5b4f",
+      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "1e1465301780f86b3b86fe391987f1f24f91fc08c480d982b53a86d640ac5b4f",
+      "https://www.openstreetmap.org/": "1e1465301780f86b3b86fe391987f1f24f91fc08c480d982b53a86d640ac5b4f",
+      "https://www.youtube.com/watch?v=1hXYuWTWVww": "1e1465301780f86b3b86fe391987f1f24f91fc08c480d982b53a86d640ac5b4f"
     },
     "https://dieghernan.github.io/chulapa/skins/preptor": {
-      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "924824ef97948cb69970bc2e8a1b4e5df65b24c8cd214b8138476f43360e4aa3",
-      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "924824ef97948cb69970bc2e8a1b4e5df65b24c8cd214b8138476f43360e4aa3",
-      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "924824ef97948cb69970bc2e8a1b4e5df65b24c8cd214b8138476f43360e4aa3",
-      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "924824ef97948cb69970bc2e8a1b4e5df65b24c8cd214b8138476f43360e4aa3",
-      "https://themesguide.github.io/top-hat/dist/": "924824ef97948cb69970bc2e8a1b4e5df65b24c8cd214b8138476f43360e4aa3",
-      "https://www.openstreetmap.org/": "924824ef97948cb69970bc2e8a1b4e5df65b24c8cd214b8138476f43360e4aa3",
-      "https://www.youtube.com/watch?v=1hXYuWTWVww": "924824ef97948cb69970bc2e8a1b4e5df65b24c8cd214b8138476f43360e4aa3"
+      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "ed5f34c1a1e738838e742310f594dc044e06e24883f2bb5c7b9ce8fef36bc79f",
+      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "ed5f34c1a1e738838e742310f594dc044e06e24883f2bb5c7b9ce8fef36bc79f",
+      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "ed5f34c1a1e738838e742310f594dc044e06e24883f2bb5c7b9ce8fef36bc79f",
+      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "ed5f34c1a1e738838e742310f594dc044e06e24883f2bb5c7b9ce8fef36bc79f",
+      "https://themesguide.github.io/top-hat/dist/": "ed5f34c1a1e738838e742310f594dc044e06e24883f2bb5c7b9ce8fef36bc79f",
+      "https://www.openstreetmap.org/": "ed5f34c1a1e738838e742310f594dc044e06e24883f2bb5c7b9ce8fef36bc79f",
+      "https://www.youtube.com/watch?v=1hXYuWTWVww": "ed5f34c1a1e738838e742310f594dc044e06e24883f2bb5c7b9ce8fef36bc79f"
     },
     "https://dieghernan.github.io/chulapa/skins/pulse": {
-      "https://bootswatch.com/pulse/": "8a40ffd1cfe89d43e286b531485a1d55acc6fb8bee932cce0b73279477536955",
-      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "8a40ffd1cfe89d43e286b531485a1d55acc6fb8bee932cce0b73279477536955",
-      "https://github.com/thomaspark/bootswatch/tree/v4.6.2/dist/pulse": "8a40ffd1cfe89d43e286b531485a1d55acc6fb8bee932cce0b73279477536955",
-      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "8a40ffd1cfe89d43e286b531485a1d55acc6fb8bee932cce0b73279477536955",
-      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "8a40ffd1cfe89d43e286b531485a1d55acc6fb8bee932cce0b73279477536955",
-      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "8a40ffd1cfe89d43e286b531485a1d55acc6fb8bee932cce0b73279477536955",
-      "https://www.openstreetmap.org/": "8a40ffd1cfe89d43e286b531485a1d55acc6fb8bee932cce0b73279477536955",
-      "https://www.youtube.com/watch?v=1hXYuWTWVww": "8a40ffd1cfe89d43e286b531485a1d55acc6fb8bee932cce0b73279477536955"
+      "https://bootswatch.com/pulse/": "4657591f01ff7c743ed4c8eb2300d04cebcda017771679dfa5e67fa1976b71ae",
+      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "4657591f01ff7c743ed4c8eb2300d04cebcda017771679dfa5e67fa1976b71ae",
+      "https://github.com/thomaspark/bootswatch/tree/v4.6.2/dist/pulse": "4657591f01ff7c743ed4c8eb2300d04cebcda017771679dfa5e67fa1976b71ae",
+      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "4657591f01ff7c743ed4c8eb2300d04cebcda017771679dfa5e67fa1976b71ae",
+      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "4657591f01ff7c743ed4c8eb2300d04cebcda017771679dfa5e67fa1976b71ae",
+      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "4657591f01ff7c743ed4c8eb2300d04cebcda017771679dfa5e67fa1976b71ae",
+      "https://www.openstreetmap.org/": "4657591f01ff7c743ed4c8eb2300d04cebcda017771679dfa5e67fa1976b71ae",
+      "https://www.youtube.com/watch?v=1hXYuWTWVww": "4657591f01ff7c743ed4c8eb2300d04cebcda017771679dfa5e67fa1976b71ae"
     },
     "https://dieghernan.github.io/chulapa/skins/skeeblu": {
-      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "da4b19e417d847fce947a3fd34db9bbd51d72c7e736fe3721eed522bbea8c88e",
-      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "da4b19e417d847fce947a3fd34db9bbd51d72c7e736fe3721eed522bbea8c88e",
-      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "da4b19e417d847fce947a3fd34db9bbd51d72c7e736fe3721eed522bbea8c88e",
-      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "da4b19e417d847fce947a3fd34db9bbd51d72c7e736fe3721eed522bbea8c88e",
-      "https://themesguide.github.io/top-hat/dist/": "da4b19e417d847fce947a3fd34db9bbd51d72c7e736fe3721eed522bbea8c88e",
-      "https://www.openstreetmap.org/": "da4b19e417d847fce947a3fd34db9bbd51d72c7e736fe3721eed522bbea8c88e",
-      "https://www.youtube.com/watch?v=1hXYuWTWVww": "da4b19e417d847fce947a3fd34db9bbd51d72c7e736fe3721eed522bbea8c88e"
+      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "c43a6692286abfe66ef4c4a037b7f68fcafd42601b5a751fe29520f3c102fe4e",
+      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "c43a6692286abfe66ef4c4a037b7f68fcafd42601b5a751fe29520f3c102fe4e",
+      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "c43a6692286abfe66ef4c4a037b7f68fcafd42601b5a751fe29520f3c102fe4e",
+      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "c43a6692286abfe66ef4c4a037b7f68fcafd42601b5a751fe29520f3c102fe4e",
+      "https://themesguide.github.io/top-hat/dist/": "c43a6692286abfe66ef4c4a037b7f68fcafd42601b5a751fe29520f3c102fe4e",
+      "https://www.openstreetmap.org/": "c43a6692286abfe66ef4c4a037b7f68fcafd42601b5a751fe29520f3c102fe4e",
+      "https://www.youtube.com/watch?v=1hXYuWTWVww": "c43a6692286abfe66ef4c4a037b7f68fcafd42601b5a751fe29520f3c102fe4e"
     },
     "https://dieghernan.github.io/chulapa/skins/sketchy": {
-      "https://bootswatch.com/": "4766e896214a782d82c06e46e68a151f4ceb70dfdca06209accd6d6fd37379fe",
-      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "4766e896214a782d82c06e46e68a151f4ceb70dfdca06209accd6d6fd37379fe",
-      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "4766e896214a782d82c06e46e68a151f4ceb70dfdca06209accd6d6fd37379fe",
-      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "4766e896214a782d82c06e46e68a151f4ceb70dfdca06209accd6d6fd37379fe",
-      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "4766e896214a782d82c06e46e68a151f4ceb70dfdca06209accd6d6fd37379fe",
-      "https://www.openstreetmap.org/": "4766e896214a782d82c06e46e68a151f4ceb70dfdca06209accd6d6fd37379fe",
-      "https://www.youtube.com/watch?v=1hXYuWTWVww": "4766e896214a782d82c06e46e68a151f4ceb70dfdca06209accd6d6fd37379fe"
+      "https://bootswatch.com/": "57617ad88977cf7f4c369f2d779f40f2f7f50d8c6cda514fc60ca994a565fd55",
+      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "57617ad88977cf7f4c369f2d779f40f2f7f50d8c6cda514fc60ca994a565fd55",
+      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "57617ad88977cf7f4c369f2d779f40f2f7f50d8c6cda514fc60ca994a565fd55",
+      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "57617ad88977cf7f4c369f2d779f40f2f7f50d8c6cda514fc60ca994a565fd55",
+      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "57617ad88977cf7f4c369f2d779f40f2f7f50d8c6cda514fc60ca994a565fd55",
+      "https://www.openstreetmap.org/": "57617ad88977cf7f4c369f2d779f40f2f7f50d8c6cda514fc60ca994a565fd55",
+      "https://www.youtube.com/watch?v=1hXYuWTWVww": "57617ad88977cf7f4c369f2d779f40f2f7f50d8c6cda514fc60ca994a565fd55"
     },
     "https://dieghernan.github.io/chulapa/skins/slate": {
-      "https://bootswatch.com/": "875aa4216b276d079fa986a785740e7b345702e2c4a602ba15c7102320ca84a1",
-      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "875aa4216b276d079fa986a785740e7b345702e2c4a602ba15c7102320ca84a1",
-      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "875aa4216b276d079fa986a785740e7b345702e2c4a602ba15c7102320ca84a1",
-      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "875aa4216b276d079fa986a785740e7b345702e2c4a602ba15c7102320ca84a1",
-      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "875aa4216b276d079fa986a785740e7b345702e2c4a602ba15c7102320ca84a1",
-      "https://www.openstreetmap.org/": "875aa4216b276d079fa986a785740e7b345702e2c4a602ba15c7102320ca84a1",
-      "https://www.youtube.com/watch?v=1hXYuWTWVww": "875aa4216b276d079fa986a785740e7b345702e2c4a602ba15c7102320ca84a1"
+      "https://bootswatch.com/": "8196317cc2cb7c4908d5ec16eb76399dad75d420ceefd240e5e13d45b567e492",
+      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "8196317cc2cb7c4908d5ec16eb76399dad75d420ceefd240e5e13d45b567e492",
+      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "8196317cc2cb7c4908d5ec16eb76399dad75d420ceefd240e5e13d45b567e492",
+      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "8196317cc2cb7c4908d5ec16eb76399dad75d420ceefd240e5e13d45b567e492",
+      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "8196317cc2cb7c4908d5ec16eb76399dad75d420ceefd240e5e13d45b567e492",
+      "https://www.openstreetmap.org/": "8196317cc2cb7c4908d5ec16eb76399dad75d420ceefd240e5e13d45b567e492",
+      "https://www.youtube.com/watch?v=1hXYuWTWVww": "8196317cc2cb7c4908d5ec16eb76399dad75d420ceefd240e5e13d45b567e492"
     },
     "https://dieghernan.github.io/chulapa/skins/solar": {
-      "https://bootswatch.com/": "fa9ee5d6695fc40bafadd8631e2de0b0f46e06a0a324d6a03ff8b5e5ab8d79ab",
-      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "fa9ee5d6695fc40bafadd8631e2de0b0f46e06a0a324d6a03ff8b5e5ab8d79ab",
-      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "fa9ee5d6695fc40bafadd8631e2de0b0f46e06a0a324d6a03ff8b5e5ab8d79ab",
-      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "fa9ee5d6695fc40bafadd8631e2de0b0f46e06a0a324d6a03ff8b5e5ab8d79ab",
-      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "fa9ee5d6695fc40bafadd8631e2de0b0f46e06a0a324d6a03ff8b5e5ab8d79ab",
-      "https://www.openstreetmap.org/": "fa9ee5d6695fc40bafadd8631e2de0b0f46e06a0a324d6a03ff8b5e5ab8d79ab",
-      "https://www.youtube.com/watch?v=1hXYuWTWVww": "fa9ee5d6695fc40bafadd8631e2de0b0f46e06a0a324d6a03ff8b5e5ab8d79ab"
+      "https://bootswatch.com/": "d3d265c87ee1517f49094aa5026dd6168948cefcf1669367e5171f181d75bdcd",
+      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "d3d265c87ee1517f49094aa5026dd6168948cefcf1669367e5171f181d75bdcd",
+      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "d3d265c87ee1517f49094aa5026dd6168948cefcf1669367e5171f181d75bdcd",
+      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "d3d265c87ee1517f49094aa5026dd6168948cefcf1669367e5171f181d75bdcd",
+      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "d3d265c87ee1517f49094aa5026dd6168948cefcf1669367e5171f181d75bdcd",
+      "https://www.openstreetmap.org/": "d3d265c87ee1517f49094aa5026dd6168948cefcf1669367e5171f181d75bdcd",
+      "https://www.youtube.com/watch?v=1hXYuWTWVww": "d3d265c87ee1517f49094aa5026dd6168948cefcf1669367e5171f181d75bdcd"
     },
     "https://dieghernan.github.io/chulapa/skins/sunset": {
-      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "d1337ea0c13dd275da85b9b7338d5b697b13947c2df54c275009f665e35b96e9",
-      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "d1337ea0c13dd275da85b9b7338d5b697b13947c2df54c275009f665e35b96e9",
-      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "d1337ea0c13dd275da85b9b7338d5b697b13947c2df54c275009f665e35b96e9",
-      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "d1337ea0c13dd275da85b9b7338d5b697b13947c2df54c275009f665e35b96e9",
-      "https://themesguide.github.io/top-hat/dist/": "d1337ea0c13dd275da85b9b7338d5b697b13947c2df54c275009f665e35b96e9",
-      "https://www.openstreetmap.org/": "d1337ea0c13dd275da85b9b7338d5b697b13947c2df54c275009f665e35b96e9",
-      "https://www.youtube.com/watch?v=1hXYuWTWVww": "d1337ea0c13dd275da85b9b7338d5b697b13947c2df54c275009f665e35b96e9"
+      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "8be538e86e05622a72da93bd73b276034faf35b079f26181de5c23231d8c1617",
+      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "8be538e86e05622a72da93bd73b276034faf35b079f26181de5c23231d8c1617",
+      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "8be538e86e05622a72da93bd73b276034faf35b079f26181de5c23231d8c1617",
+      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "8be538e86e05622a72da93bd73b276034faf35b079f26181de5c23231d8c1617",
+      "https://themesguide.github.io/top-hat/dist/": "8be538e86e05622a72da93bd73b276034faf35b079f26181de5c23231d8c1617",
+      "https://www.openstreetmap.org/": "8be538e86e05622a72da93bd73b276034faf35b079f26181de5c23231d8c1617",
+      "https://www.youtube.com/watch?v=1hXYuWTWVww": "8be538e86e05622a72da93bd73b276034faf35b079f26181de5c23231d8c1617"
     },
     "https://dieghernan.github.io/chulapa/skins/towards": {
-      "https://github.com/dieghernan/": "71bba61ac85ac6b0cf3797880bb3ef3ad7fb07d13a31ad72573dab9a10e317c4",
-      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "71bba61ac85ac6b0cf3797880bb3ef3ad7fb07d13a31ad72573dab9a10e317c4",
-      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "71bba61ac85ac6b0cf3797880bb3ef3ad7fb07d13a31ad72573dab9a10e317c4",
-      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "71bba61ac85ac6b0cf3797880bb3ef3ad7fb07d13a31ad72573dab9a10e317c4",
-      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "71bba61ac85ac6b0cf3797880bb3ef3ad7fb07d13a31ad72573dab9a10e317c4",
-      "https://www.openstreetmap.org/": "71bba61ac85ac6b0cf3797880bb3ef3ad7fb07d13a31ad72573dab9a10e317c4",
-      "https://www.youtube.com/watch?v=1hXYuWTWVww": "71bba61ac85ac6b0cf3797880bb3ef3ad7fb07d13a31ad72573dab9a10e317c4"
+      "https://github.com/dieghernan/": "d17b68ade867d23de80e7032f96712f4666f0c869c4e1ea47fb22b0ca53ec1c7",
+      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "d17b68ade867d23de80e7032f96712f4666f0c869c4e1ea47fb22b0ca53ec1c7",
+      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "d17b68ade867d23de80e7032f96712f4666f0c869c4e1ea47fb22b0ca53ec1c7",
+      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "d17b68ade867d23de80e7032f96712f4666f0c869c4e1ea47fb22b0ca53ec1c7",
+      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "d17b68ade867d23de80e7032f96712f4666f0c869c4e1ea47fb22b0ca53ec1c7",
+      "https://www.openstreetmap.org/": "d17b68ade867d23de80e7032f96712f4666f0c869c4e1ea47fb22b0ca53ec1c7",
+      "https://www.youtube.com/watch?v=1hXYuWTWVww": "d17b68ade867d23de80e7032f96712f4666f0c869c4e1ea47fb22b0ca53ec1c7"
     },
     "https://dieghernan.github.io/chulapa/skins/twitter": {
-      "https://github.com/dieghernan/": "47208514b3be58d547ead27d2d27ba19460e73bf18d0804821bc861d6e76bd35",
-      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "47208514b3be58d547ead27d2d27ba19460e73bf18d0804821bc861d6e76bd35",
-      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "47208514b3be58d547ead27d2d27ba19460e73bf18d0804821bc861d6e76bd35",
-      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "47208514b3be58d547ead27d2d27ba19460e73bf18d0804821bc861d6e76bd35",
-      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "47208514b3be58d547ead27d2d27ba19460e73bf18d0804821bc861d6e76bd35",
-      "https://www.openstreetmap.org/": "47208514b3be58d547ead27d2d27ba19460e73bf18d0804821bc861d6e76bd35",
-      "https://www.youtube.com/watch?v=1hXYuWTWVww": "47208514b3be58d547ead27d2d27ba19460e73bf18d0804821bc861d6e76bd35"
+      "https://github.com/dieghernan/": "f7166d83bbab41fffe48966cd584a6d0c824e7ba2700e22288b71828aee299a8",
+      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "f7166d83bbab41fffe48966cd584a6d0c824e7ba2700e22288b71828aee299a8",
+      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "f7166d83bbab41fffe48966cd584a6d0c824e7ba2700e22288b71828aee299a8",
+      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "f7166d83bbab41fffe48966cd584a6d0c824e7ba2700e22288b71828aee299a8",
+      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "f7166d83bbab41fffe48966cd584a6d0c824e7ba2700e22288b71828aee299a8",
+      "https://www.openstreetmap.org/": "f7166d83bbab41fffe48966cd584a6d0c824e7ba2700e22288b71828aee299a8",
+      "https://www.youtube.com/watch?v=1hXYuWTWVww": "f7166d83bbab41fffe48966cd584a6d0c824e7ba2700e22288b71828aee299a8"
     },
     "https://dieghernan.github.io/chulapa/skins/twitter-dim": {
-      "https://github.com/dieghernan/": "bd4cd842ff55be4fcd720d1c44592efeb85c05c5aad0447cf0d175d8b3ce6c34",
-      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "bd4cd842ff55be4fcd720d1c44592efeb85c05c5aad0447cf0d175d8b3ce6c34",
-      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "bd4cd842ff55be4fcd720d1c44592efeb85c05c5aad0447cf0d175d8b3ce6c34",
-      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "bd4cd842ff55be4fcd720d1c44592efeb85c05c5aad0447cf0d175d8b3ce6c34",
-      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "bd4cd842ff55be4fcd720d1c44592efeb85c05c5aad0447cf0d175d8b3ce6c34",
-      "https://www.openstreetmap.org/": "bd4cd842ff55be4fcd720d1c44592efeb85c05c5aad0447cf0d175d8b3ce6c34",
-      "https://www.youtube.com/watch?v=1hXYuWTWVww": "bd4cd842ff55be4fcd720d1c44592efeb85c05c5aad0447cf0d175d8b3ce6c34"
+      "https://github.com/dieghernan/": "02142253e03e0629fbfd89604d1677f16c7264efdcccea0481be2cbc124eafa3",
+      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "02142253e03e0629fbfd89604d1677f16c7264efdcccea0481be2cbc124eafa3",
+      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "02142253e03e0629fbfd89604d1677f16c7264efdcccea0481be2cbc124eafa3",
+      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "02142253e03e0629fbfd89604d1677f16c7264efdcccea0481be2cbc124eafa3",
+      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "02142253e03e0629fbfd89604d1677f16c7264efdcccea0481be2cbc124eafa3",
+      "https://www.openstreetmap.org/": "02142253e03e0629fbfd89604d1677f16c7264efdcccea0481be2cbc124eafa3",
+      "https://www.youtube.com/watch?v=1hXYuWTWVww": "02142253e03e0629fbfd89604d1677f16c7264efdcccea0481be2cbc124eafa3"
     },
     "https://dieghernan.github.io/chulapa/skins/twitter-lights-out": {
-      "https://github.com/dieghernan/": "07943590e99b954940a12e58168bc8fa3664f3d4a123dc9de595a75110c04168",
-      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "07943590e99b954940a12e58168bc8fa3664f3d4a123dc9de595a75110c04168",
-      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "07943590e99b954940a12e58168bc8fa3664f3d4a123dc9de595a75110c04168",
-      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "07943590e99b954940a12e58168bc8fa3664f3d4a123dc9de595a75110c04168",
-      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "07943590e99b954940a12e58168bc8fa3664f3d4a123dc9de595a75110c04168",
-      "https://www.openstreetmap.org/": "07943590e99b954940a12e58168bc8fa3664f3d4a123dc9de595a75110c04168",
-      "https://www.youtube.com/watch?v=1hXYuWTWVww": "07943590e99b954940a12e58168bc8fa3664f3d4a123dc9de595a75110c04168"
+      "https://github.com/dieghernan/": "98c5184fcd0d201dd93180380517c447e951867076829115f4889f930aa29b94",
+      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "98c5184fcd0d201dd93180380517c447e951867076829115f4889f930aa29b94",
+      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "98c5184fcd0d201dd93180380517c447e951867076829115f4889f930aa29b94",
+      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "98c5184fcd0d201dd93180380517c447e951867076829115f4889f930aa29b94",
+      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "98c5184fcd0d201dd93180380517c447e951867076829115f4889f930aa29b94",
+      "https://www.openstreetmap.org/": "98c5184fcd0d201dd93180380517c447e951867076829115f4889f930aa29b94",
+      "https://www.youtube.com/watch?v=1hXYuWTWVww": "98c5184fcd0d201dd93180380517c447e951867076829115f4889f930aa29b94"
     },
     "https://dieghernan.github.io/chulapa/skins/united": {
-      "https://bootswatch.com/": "d1ff8255cb503f267d9fb666ba3441762b105d447389eb4eb46318bbc31eb3bd",
-      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "d1ff8255cb503f267d9fb666ba3441762b105d447389eb4eb46318bbc31eb3bd",
-      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "d1ff8255cb503f267d9fb666ba3441762b105d447389eb4eb46318bbc31eb3bd",
-      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "d1ff8255cb503f267d9fb666ba3441762b105d447389eb4eb46318bbc31eb3bd",
-      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "d1ff8255cb503f267d9fb666ba3441762b105d447389eb4eb46318bbc31eb3bd",
-      "https://www.openstreetmap.org/": "d1ff8255cb503f267d9fb666ba3441762b105d447389eb4eb46318bbc31eb3bd",
-      "https://www.youtube.com/watch?v=1hXYuWTWVww": "d1ff8255cb503f267d9fb666ba3441762b105d447389eb4eb46318bbc31eb3bd"
+      "https://bootswatch.com/": "4a346bddb6d7fdc7a7c9a4c62a5ffc2de99b084f31c694b653ab2cf5d13cb320",
+      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "4a346bddb6d7fdc7a7c9a4c62a5ffc2de99b084f31c694b653ab2cf5d13cb320",
+      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "4a346bddb6d7fdc7a7c9a4c62a5ffc2de99b084f31c694b653ab2cf5d13cb320",
+      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "4a346bddb6d7fdc7a7c9a4c62a5ffc2de99b084f31c694b653ab2cf5d13cb320",
+      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "4a346bddb6d7fdc7a7c9a4c62a5ffc2de99b084f31c694b653ab2cf5d13cb320",
+      "https://www.openstreetmap.org/": "4a346bddb6d7fdc7a7c9a4c62a5ffc2de99b084f31c694b653ab2cf5d13cb320",
+      "https://www.youtube.com/watch?v=1hXYuWTWVww": "4a346bddb6d7fdc7a7c9a4c62a5ffc2de99b084f31c694b653ab2cf5d13cb320"
     },
     "https://dieghernan.github.io/chulapa/skins/universal": {
-      "https://github.com/dieghernan/": "b3cd9d2d41855b4b8c61c224c2d380500932ae4f5b24e3be5dd41bd3748a58a7",
-      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "b3cd9d2d41855b4b8c61c224c2d380500932ae4f5b24e3be5dd41bd3748a58a7",
-      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "b3cd9d2d41855b4b8c61c224c2d380500932ae4f5b24e3be5dd41bd3748a58a7",
-      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "b3cd9d2d41855b4b8c61c224c2d380500932ae4f5b24e3be5dd41bd3748a58a7",
-      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "b3cd9d2d41855b4b8c61c224c2d380500932ae4f5b24e3be5dd41bd3748a58a7",
-      "https://www.openstreetmap.org/": "b3cd9d2d41855b4b8c61c224c2d380500932ae4f5b24e3be5dd41bd3748a58a7",
-      "https://www.youtube.com/watch?v=1hXYuWTWVww": "b3cd9d2d41855b4b8c61c224c2d380500932ae4f5b24e3be5dd41bd3748a58a7"
+      "https://github.com/dieghernan/": "dcf172cf7fb76accf28a9f3e5be4c2987a696ab12c22bba720367e9356eb790c",
+      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "dcf172cf7fb76accf28a9f3e5be4c2987a696ab12c22bba720367e9356eb790c",
+      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "dcf172cf7fb76accf28a9f3e5be4c2987a696ab12c22bba720367e9356eb790c",
+      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "dcf172cf7fb76accf28a9f3e5be4c2987a696ab12c22bba720367e9356eb790c",
+      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "dcf172cf7fb76accf28a9f3e5be4c2987a696ab12c22bba720367e9356eb790c",
+      "https://www.openstreetmap.org/": "dcf172cf7fb76accf28a9f3e5be4c2987a696ab12c22bba720367e9356eb790c",
+      "https://www.youtube.com/watch?v=1hXYuWTWVww": "dcf172cf7fb76accf28a9f3e5be4c2987a696ab12c22bba720367e9356eb790c"
     },
     "https://dieghernan.github.io/chulapa/skins/wandoo": {
-      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "b12f26ea22aeb6cf27c4d24a609534af0ea2e4e20ddb835351790b2c934b603f",
-      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "b12f26ea22aeb6cf27c4d24a609534af0ea2e4e20ddb835351790b2c934b603f",
-      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "b12f26ea22aeb6cf27c4d24a609534af0ea2e4e20ddb835351790b2c934b603f",
-      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "b12f26ea22aeb6cf27c4d24a609534af0ea2e4e20ddb835351790b2c934b603f",
-      "https://themesguide.github.io/top-hat/dist/": "b12f26ea22aeb6cf27c4d24a609534af0ea2e4e20ddb835351790b2c934b603f",
-      "https://www.openstreetmap.org/": "b12f26ea22aeb6cf27c4d24a609534af0ea2e4e20ddb835351790b2c934b603f",
-      "https://www.youtube.com/watch?v=1hXYuWTWVww": "b12f26ea22aeb6cf27c4d24a609534af0ea2e4e20ddb835351790b2c934b603f"
+      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "1cd87aea36e2ebcdbc4b29ba94a58070ca5b2628eba38b07ebd36f0362b4294e",
+      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "1cd87aea36e2ebcdbc4b29ba94a58070ca5b2628eba38b07ebd36f0362b4294e",
+      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "1cd87aea36e2ebcdbc4b29ba94a58070ca5b2628eba38b07ebd36f0362b4294e",
+      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "1cd87aea36e2ebcdbc4b29ba94a58070ca5b2628eba38b07ebd36f0362b4294e",
+      "https://themesguide.github.io/top-hat/dist/": "1cd87aea36e2ebcdbc4b29ba94a58070ca5b2628eba38b07ebd36f0362b4294e",
+      "https://www.openstreetmap.org/": "1cd87aea36e2ebcdbc4b29ba94a58070ca5b2628eba38b07ebd36f0362b4294e",
+      "https://www.youtube.com/watch?v=1hXYuWTWVww": "1cd87aea36e2ebcdbc4b29ba94a58070ca5b2628eba38b07ebd36f0362b4294e"
     },
     "https://dieghernan.github.io/chulapa/skins/yeti": {
-      "https://bootswatch.com/": "99b3c74264783b700435fa85f6b4076818bb33985b7a8c4c38c636e47831d8f6",
-      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "99b3c74264783b700435fa85f6b4076818bb33985b7a8c4c38c636e47831d8f6",
-      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "99b3c74264783b700435fa85f6b4076818bb33985b7a8c4c38c636e47831d8f6",
-      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "99b3c74264783b700435fa85f6b4076818bb33985b7a8c4c38c636e47831d8f6",
-      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "99b3c74264783b700435fa85f6b4076818bb33985b7a8c4c38c636e47831d8f6",
-      "https://www.openstreetmap.org/": "99b3c74264783b700435fa85f6b4076818bb33985b7a8c4c38c636e47831d8f6",
-      "https://www.youtube.com/watch?v=1hXYuWTWVww": "99b3c74264783b700435fa85f6b4076818bb33985b7a8c4c38c636e47831d8f6"
+      "https://bootswatch.com/": "57b572a11a4ed95928da82f3cc2435f61bb375d221b72bf96633939b8908cb65",
+      "https://github.com/dieghernan/chulapa/blob/master/CHANGELOG.md": "57b572a11a4ed95928da82f3cc2435f61bb375d221b72bf96633939b8908cb65",
+      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "57b572a11a4ed95928da82f3cc2435f61bb375d221b72bf96633939b8908cb65",
+      "https://open.spotify.com/playlist/5tr0xVMrZnw7PLC9Kpkr3E": "57b572a11a4ed95928da82f3cc2435f61bb375d221b72bf96633939b8908cb65",
+      "https://open.spotify.com/track/51UMKmK4msZFxtUhOu06zs": "57b572a11a4ed95928da82f3cc2435f61bb375d221b72bf96633939b8908cb65",
+      "https://www.openstreetmap.org/": "57b572a11a4ed95928da82f3cc2435f61bb375d221b72bf96633939b8908cb65",
+      "https://www.youtube.com/watch?v=1hXYuWTWVww": "57b572a11a4ed95928da82f3cc2435f61bb375d221b72bf96633939b8908cb65"
     },
     "https://dieghernan.github.io/chulapa/subscribe/": {},
     "https://dieghernan.github.io/chulapa/tags": {
-      "https://github.com/dieghernan/": "7470d20e30437b47a4b18d29ff474fda008d744d6c1dfd02cf589a31f1c7ce3f"
+      "https://github.com/dieghernan/": "c5488964b9075300ca93fa9351d131b544526ba3b60dc73c719d53b007286bc0"
     },
     "https://dieghernan.github.io/chulapa/tutorials/": {}
   },
