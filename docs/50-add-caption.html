@@ -317,7 +317,16 @@ The riverside path in spring.
 <p>Replace the path with your uploaded file and both descriptions with text about
 your photograph. Keep <code class="language-plaintext highlighter-rouge">relative_url</code> for a repository-based site. The caption is
 visible to readers; it does not replace the alternative text in square brackets.
-Keep a blank line before the caption and no blank line between it and <code class="language-plaintext highlighter-rouge">{: .caption}</code>.</p><h2 id="publish-and-verify" aria-label="Publish and verify">Publish and verify<a href="#publish-and-verify" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Publish and verify</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
+Keep a blank line before the caption and no blank line between it and <code class="language-plaintext highlighter-rouge">{: .caption}</code>.</p>
+<p>In the development version, the <code class="language-plaintext highlighter-rouge">default</code> and <code class="language-plaintext highlighter-rouge">landingpage</code> layouts turn an
+image alone in its paragraph, optionally linked, and the caption right after it
+into a Bootstrap figure (<code class="language-plaintext highlighter-rouge">.figure</code>, <code class="language-plaintext highlighter-rouge">.figure-img</code> and <code class="language-plaintext highlighter-rouge">.figure-caption</code>). The
+caption is then associated with its image, starts at the
+image’s left edge and wraps to its width; under a narrow image it keeps a
+readable width. A caption placed before its image, or after an image that has a
+class or shares its paragraph, stays as written. Custom CSS for <code class="language-plaintext highlighter-rouge">p.caption</code> or
+for the image’s paragraph should also target <code class="language-plaintext highlighter-rouge">.chulapa-figure</code> and
+<code class="language-plaintext highlighter-rouge">.figure-caption</code>.</p><h2 id="publish-and-verify" aria-label="Publish and verify">Publish and verify<a href="#publish-and-verify" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Publish and verify</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Commit on the publishing branch, wait for <strong>Actions</strong> to succeed and open the
 article on your website. Check that the image loads and that the caption appears
 below it with caption styling. Check it on a narrow screen.</p>
