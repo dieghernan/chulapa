@@ -32,7 +32,7 @@
     "section": "layouts",
     "doc": "04_layouts.md",
     "question": "How do I add video metadata, and will that make YouTube load immediately?",
-    "expected": "In v2.3.0, supported video includes generate structured data automatically. Supply accurate name, thumbnail_url, upload_date, description and duration as available. Only deferred YouTube can use its preview automatically. For immediate YouTube playback use nolazy=true; metadata does not change loading. Link /docs/04-layouts#optional-video-metadata."
+    "expected": "In v2.3.0, supported video includes generate structured data automatically. Supply accurate name, thumbnail_url, upload_date, description and duration as available. In the development version, JSON-LD is added only with name, a thumbnail and upload_date; microdata remains without them. Only deferred YouTube can use its preview automatically. For immediate YouTube playback use nolazy=true; metadata does not change loading. Link /docs/04-layouts#optional-video-metadata."
   },
   {
     "id": "layouts-jsonld-primary-image-1",

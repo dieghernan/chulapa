@@ -24,7 +24,11 @@ Dir.mktmpdir("chulapa-video-jsonld-") do |source|
   providers.each do |key, (snippet, args, *_rest)|
     body += "<section id='#{key}'>{% include snippets/#{snippet}.html #{args} name=page.video_name description=page.video_description duration='PT1M30S' upload_date='2024-01-02T10:00:00+01:00' thumbnail_url='/thumb.jpg' %}</section>"
   end
-  {"bare" => "provider='vimeo' id='bare'", "spaces" => "provider='youtube' id='spaces' name='  ' description=' ' duration=' ' upload_date=' '", "default-thumb" => "provider='youtube' id='thumb' video_res='hqdefault'", "eager-bare" => "provider='youtube' id='clip' nolazy=true", "unknown" => "provider='unknown' id='abc'", "missing" => "provider='vimeo'", "empty-file" => "fileurl=' ' provider='youtube' id='ignored'"}.each do |key, args|
+  {"bare" => "provider='vimeo' id='bare'", "spaces" => "provider='youtube' id='spaces' name='  ' description=' ' duration=' ' upload_date=' '", "default-thumb" => "provider='youtube' id='thumb' video_res='hqdefault'", "eager-bare" => "provider='youtube' id='clip' nolazy=true", "unknown" => "provider='unknown' id='abc'", "missing" => "provider='vimeo'", "empty-file" => "fileurl=' ' provider='youtube' id='ignored'",
+    "complete-default-thumb" => "provider='youtube' id='thumb' video_res='hqdefault' name='Clip' upload_date='2024-01-02'",
+    "no-thumb" => "provider='vimeo' id='nothumb' name='Clip' upload_date='2024-01-02'",
+    "no-date" => "provider='vimeo' id='nodate' name='Clip' thumbnail_url='/thumb.jpg' upload_date=' '",
+    "no-name" => "provider='vimeo' id='noname' name=' ' thumbnail_url='/thumb.jpg' upload_date='2024-01-02'"}.each do |key, args|
     body += "<section id='#{key}'>{% include snippets/video.html #{args} %}</section>"
   end
   body += "<section id='direct-missing'>{% include snippets/youtube.html id=' ' %}</section>"
@@ -56,13 +60,16 @@ Dir.mktmpdir("chulapa-video-jsonld-") do |source|
         source_node = wrapper.at_css("[itemprop='#{property}']")
         raise "Player metadata URL differs: #{key}" unless source_node["href"] == expected_url || source_node["src"] == expected_url
       end
-      raise "Repeated video got another ID" unless read.call("repeat")["@id"] == read.call("vimeo")["@id"]
-      %w[bare spaces eager-bare repeat].each do |key|
-        video = read.call(key)
-        raise "Inherited metadata: #{key}" if %w[name description duration uploadDate].any? { |field| video.key?(field) }
+      raise "Repeated video got another ID" unless doc.at_css("#repeat [itemscope]")["itemid"] == read.call("vimeo")["@id"]
+      # Without a name, a thumbnail and an upload date, Google cannot use the
+      # JSON-LD, so only the player and its microdata remain.
+      %w[bare spaces default-thumb eager-bare repeat no-thumb no-date no-name].each do |key|
+        raise "JSON-LD without required fields: #{key}" if read.call(key)
+        wrapper = doc.at_css("##{key} [itemscope][itemtype='https://schema.org/VideoObject']")
+        raise "Player or microdata lost: #{key}" unless wrapper && wrapper["itemid"] && wrapper.at_css("[itemprop='embedUrl']")
+        raise "Inherited metadata: #{key}" if %w[description duration].any? { |field| wrapper.at_css("[itemprop='#{field}']") }
       end
-      raise "Unexpected eager thumbnail" if read.call("eager-bare").key?("thumbnailUrl")
-      raise "Wrong deferred thumbnail" unless read.call("default-thumb")["thumbnailUrl"] == "https://img.youtube.com/vi/thumb/hqdefault.jpg"
+      raise "Wrong deferred thumbnail" unless read.call("complete-default-thumb")["thumbnailUrl"] == "https://img.youtube.com/vi/thumb/hqdefault.jpg"
       %w[unknown missing empty-file direct-missing].each do |key|
         invalid = doc.at_css("##{key}")
         raise "Unexpected video markup for #{key}" unless invalid.element_children.empty?

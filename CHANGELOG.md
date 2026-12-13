@@ -49,6 +49,8 @@
 
 -   Add `rel="me"` to author card profile links only on the home page and only for the site author. Articles, including guest posts, keep the links as `u-url` without claiming them as the site's identity (#235).
 
+-   Add `VideoObject` JSON-LD to video embeds only when they have a `name`, a thumbnail and an `upload_date`, which Google requires for video results. The player and its microdata are unchanged (#235).
+
 -   Keep code blocks with line numbers (`linenos`) intact when the HTML is compressed. The `compress` layout no longer drops the outer `<pre>` or the markup after the inner line-number blocks (#235).
 
 -   Remove entry thumbnails in tag and category clouds, archives, simple lists and card indexes from the Tab order and the accessibility tree, so each entry has a single link through its title (#235).

@@ -177,7 +177,7 @@ Include snippets/video.html. Hosted providers: youtube, vimeo, dailymotion, goog
 {% include snippets/video.html id="YOUR_VIDEO_ID" provider="youtube" %}
 fileurl wins: local=root-relative path, no relative_url/baseurl prefix; external=full HTTPS URL. Snippet applies absolute_url:
 {% include snippets/video.html fileurl="/assets/mp4/sample.mp4" %}
-YouTube click-to-load; nolazy=true skips click, retains browser lazy loading. video_res="hqdefault" for missing previews. thumbnail_url: metadata only, never preview/player/poster. Inputs name/thumbnail_url/upload_date/description/duration: accurate, no inference/validation/fetching/cropping. ISO 8601: PT5M, 2026-10-08T12:00:00Z; not 5:00. Names/noscript link: v2.2.0, not v2.1.0 (name metadata existed). verify playback/baseurl; not chat uploads.
+YouTube click-to-load; nolazy=true skips click, retains browser lazy loading. video_res="hqdefault" for missing previews. thumbnail_url: metadata only, never preview/player/poster. Inputs name/thumbnail_url/upload_date/description/duration: accurate, no inference/fetching. Dev: JSON-LD needs name+thumbnail+upload_date. ISO 8601: PT5M, 2026-10-08T12:00:00Z. Names/noscript link: v2.2.0, not v2.1.0. verify playback/baseurl; not chat uploads.
 v2.3.0: supported video includes add structured data automatically. Supply the actual title, upload date and thumbnail. Only deferred YouTube can use its preview automatically. Blank values are omitted. Playback still follows the include settings.
 ## Image galleries and carousels
 Source: https://dieghernan.github.io/chulapa/docs/30-add-carousel

@@ -827,6 +827,13 @@ Supply values on each include. The snippets omit blank inputs and use dates
 and durations as entered. `thumbnail_url` supplies metadata. For the visible
 YouTube preview, use `video_res`.
 
+In the development version, the `VideoObject` JSON-LD is added only when the
+video has a `name`, a thumbnail and an `upload_date`, the fields Google
+requires for video results. Without them, the player and its Schema.org
+microdata still describe the video, and Search Console no longer reports an
+incomplete JSON-LD block. The microdata alone may still be reported as
+incomplete.
+
 Replace the sample values with your video's metadata.
 
 {% raw %}

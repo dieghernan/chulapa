@@ -1,4 +1,11 @@
-{%- if video_schema_id -%}
+{%- comment -%}
+  Emit VideoObject JSON-LD only with the fields Google requires for video
+  results: name, thumbnailUrl and uploadDate. Without them, the player and
+  its Schema.org microdata still describe the video.
+{%- endcomment -%}
+{%- assign video_jsonld_name = include.name | strip -%}
+{%- assign video_jsonld_date = include.upload_date | strip -%}
+{%- if video_schema_id and video_jsonld_name != empty and video_jsonld_date != empty and video_schema_thumbnail != empty -%}
 {%- include snippets/canonical-url.html url=page.url canonical=page.canonical_url -%}
 <script type="application/ld+json">
 {
