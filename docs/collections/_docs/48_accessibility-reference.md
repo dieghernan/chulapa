@@ -62,6 +62,12 @@ in menus, links, badges, buttons and cards. After changing colors, check text,
 focus and hover states on the published page. Explicit navigation text and
 custom semantic colors still apply.
 
+In the development version, the white title and subtitle of `hero` and
+`splash` headers with a `header_img` have a dark halo that keeps them at 3:1
+or more over a white photo, in every skin. Earlier versions use an offset
+shadow that can fall below that on light photos. Busy photos can still make
+text harder to read; check the published header.
+
 Since v2.2.0, cycling carousels have a play/pause button and start paused
 when visitors prefer reduced motion. Hovering pauses temporarily. Using the
 slide controls stops cycling until visitors restart it. Set `interval=0`

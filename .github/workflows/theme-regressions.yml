@@ -127,6 +127,7 @@ jobs:
           node test/check_skin_contrast_browser.js
           node test/check_skin_contrast_states_browser.js
           node test/check_shared_component_contrast_browser.js
+          node test/check_photo_header_halo_browser.js
           node test/check_flatly_alerts_browser.js
           node test/check_bootswatch_originals_browser.js
           node test/check_bootswatch_adaptations_browser.js

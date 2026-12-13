@@ -438,6 +438,17 @@ colors are kept and checked against the `sharedComponentExceptions` floors in
 `skin-contrast-identity.json`. Pass `--report` to list every state below 4.5:1
 without failing.
 
+For white text over header photos:
+
+```sh
+CHULAPA_CHROMIUM=/usr/bin/chromium node test/check_photo_header_halo_browser.js
+```
+
+Renders the `hero` and `splash` headers with a white photo behind the overlay
+for every skin at 390px and 1280px. It requires 3:1, the large-text minimum,
+for 90% of the pixels within 3px of the title and subtitle glyphs. Pass
+`--report` to print every measurement.
+
 For semantic foregrounds, filled/outline buttons and linked badge CSS states
 across every skin:
 

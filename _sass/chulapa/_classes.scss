@@ -367,6 +367,8 @@
   }
 }
 
+$chulapa-photo-text-halo: 0 0 0.125rem $black, 0 0 0.5rem $black, 0 0 1.5rem rgba($black, 0.7);
+
 .hero-chulapa-image {
   @extend .hero-chulapa;
   background-position: center;
@@ -377,7 +379,9 @@
   h1,
   p {
     color: $white;
-    text-shadow: 0.1rem 0.1rem 0.2rem $black;
+    // A centered halo keeps white text readable on light photos, where the
+    // header's overlay barely darkens the photo at the title's height.
+    text-shadow: $chulapa-photo-text-halo;
   }
 
   hr {
@@ -438,7 +442,9 @@
   h1,
   p {
     color: $white;
-    text-shadow: 0.1rem 0.1rem 0.2rem $black;
+    // A centered halo keeps white text readable on light photos, where the
+    // header's overlay barely darkens the photo at the title's height.
+    text-shadow: $chulapa-photo-text-halo;
   }
 
   hr {
