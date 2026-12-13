@@ -9,12 +9,13 @@ layout: compress
 	<body {% if page.mermaid == true %}data-mermaid="true" {% endif %}class="d-flex flex-column" id="body">
 	<a class="sr-only sr-only-focusable chulapa-skip-link" href="#chulapa-content">Skip to content</a>
 	{% include_cached navbar.html pageurl=page.url %}
+	{%- comment -%} The skip link lands before the editorial header, so it keeps the page title. {%- endcomment %}
+			<div id="chulapa-content" tabindex="-1"></div>
 	{% if page.show_header == true %}
 	  {% unless layout.header_in_content %}
 	    {% include components/headers.html headertype=page.header_type imghero=page.header_img projects=page.project_links %}
 	  {% endunless %}
 	{% endif %}
-			<div id="chulapa-content" tabindex="-1"></div>
 			{{- content -}}
 	{%- include_cached footer.html show_comments=page.show_comments pageurl=page.url pageid=page.id pagetitle = page.title -%}
 	<!-- JS, Popper.js, and jQuery -->

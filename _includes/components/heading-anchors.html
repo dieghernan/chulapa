@@ -2,6 +2,7 @@
   Add a permalink to each heading with an id in include.html.
   Build tables of contents from the original content before calling this
   include, so the anchor markup is not copied into their entries.
-  Headings with the `no_anchor` class are skipped.
+  Headings with the `no_anchor` class are skipped. aria-label keeps the
+  heading's accessible name to its own text, without the permalink's.
 {%- endcomment -%}
-{%- include vendor/anchor_headings.html html=include.html anchorClass="chulapa-header-link ml-2 chulapaDateSocial" anchorTitle="Permalink" anchorBody='<span class="sr-only">Permalink to %heading%</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i>' -%}
+{%- include vendor/anchor_headings.html html=include.html headerAttrs='aria-label="%heading%"' anchorClass="chulapa-header-link ml-2 chulapaDateSocial" anchorTitle="Permalink" anchorBody='<span class="sr-only">Permalink to %heading%</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i>' -%}

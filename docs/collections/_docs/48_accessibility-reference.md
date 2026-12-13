@@ -21,7 +21,7 @@ score establishes WCAG compliance for a complete site.
 
 | Component | Expected behavior in v2.2.0 |
 | --- | --- |
-| Skip link | First Tab stop, bypassing repeated navigation. On `default` pages, the main landmark includes the page heading and body. |
+| Skip link | First Tab stop, bypassing repeated navigation. On `default` pages, the main landmark includes the page heading and body. In the development version, on `minimal` pages with `show_header: true` it lands before the header instead of after it. |
 | Previous/Next documents | Available destinations are Tab-reachable; missing neighbors have no interactive link. |
 | Floating menu | Enter/Space opens; Escape closes and returns focus to its button. Following a link closes it. Closed links are outside the Tab order. |
 | Dropdowns | Native buttons; font inherits the surrounding menu styling. |

@@ -15,7 +15,7 @@
     -   The index leaves out pages without a `title`, pages with `robots: noindex`, dates and the series navigation, which `snippets/series-chapters.html` marks with `<!-- chulapa-search-skip -->`. Titles are plain text.
     -   `search/lunr.html`, `search/fusejs.html` and the `lunr-store.js` and `fusejs-store.js` scripts remain for copied search pages and use the same index.
 
--   Generate heading permalinks when the site is built instead of with JavaScript, so they work without scripts. Each link names its section for screen readers, and headings with the `no_anchor` class are skipped (#234).
+-   Generate heading permalinks when the site is built instead of with JavaScript, so they work without scripts. Each link names its section for screen readers, while the heading keeps its own text as its accessible name, and headings with the `no_anchor` class are skipped (#234).
 
 -   Use the skin's `primary` color for `callout-important` and `danger` for `callout-caution`, so the strongest warning gets the alarm color.
 
@@ -42,6 +42,8 @@
 -   Write a comma before the ampersand in APA citations with two authors, and keep balanced braces in BibTeX values, such as `R for {GIS}`, so they protect capitalization. Unbalanced braces are still escaped (#235).
 
 -   Describe gallery and carousel images with the `image_alts` include parameter, a map from each image's site-relative path or URL to its alternative text, for example `image_alts=site.data.gallery_alts`. Images without an entry get an empty alternative instead of a numbered placeholder such as `Masonry Item #1`. Name each carousel with `label`, `Images` by default (#235).
+
+-   Land **Skip to content** before the optional header of `minimal` pages with `show_header: true`, so it no longer skips the page title (#235).
 
 -   Keep code blocks with line numbers (`linenos`) intact when the HTML is compressed. The `compress` layout no longer drops the outer `<pre>` or the markup after the inner line-number blocks (#235).
 

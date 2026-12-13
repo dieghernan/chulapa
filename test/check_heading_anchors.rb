@@ -18,6 +18,10 @@ body = <<~MARKDOWN
 
   <h2>No id</h2>
 
+  <h2 id="quotes">Using "strict" &amp; quotes</h2>
+
+  <h2 id="custom" aria-label="Custom label">Shown text</h2>
+
   ```html
   <h2 id="inside-code">x</h2>
   ```
@@ -38,10 +42,17 @@ Dir.mktmpdir("chulapa-heading-anchors-") do |source|
       raise "#{toc} missing: #{layout}" unless list
       raise "#{toc} copied a permalink: #{layout}" if list.at_css(".chulapa-header-link")
       hrefs = list.css("a").map { |a| a["href"] }
-      raise "#{toc} entries: #{layout}, #{hrefs}" unless hrefs == ["#first-quoted-code", "#sub-emph", "#skipped"]
+      raise "#{toc} entries: #{layout}, #{hrefs}" unless hrefs == ["#first-quoted-code", "#sub-emph", "#skipped", "#quotes", "#custom"]
     end
     links = main.css(".chulapa-header-link")
-    raise "Permalink count: #{layout}, #{links.size}" unless links.size == 2
+    raise "Permalink count: #{layout}, #{links.size}" unless links.size == 4
+    labels = main.css("h2[id], h3[id]").to_h { |h| [h["id"], h["aria-label"]] }
+    expected = {"first-quoted-code" => "First “quoted” code", "sub-emph" => "Sub emph", "skipped" => nil,
+      "quotes" => 'Using "strict" & quotes', "custom" => "Custom label"}
+    raise "Heading names: #{layout}, #{labels}" unless labels == expected
+    html = File.read(File.join(config["destination"], "#{layout}.html"))
+    raise "Heading label not escaped: #{layout}" unless html.include?('aria-label="Using &quot;strict&quot; &amp; quotes"')
+    raise "Authored heading label duplicated: #{layout}" unless html.scan(/<h2 id="custom"[^>]*>/).first.scan("aria-label").size == 1
     first = main.at_css("h2#first-quoted-code .chulapa-header-link")
     raise "First permalink href: #{layout}" unless first && first["href"] == "#first-quoted-code"
     raise "Permalink classes: #{layout}" unless first["class"].split == %w[chulapa-header-link ml-2 chulapaDateSocial]

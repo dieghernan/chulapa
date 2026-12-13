@@ -47,6 +47,9 @@ Dir.mktmpdir("chulapa-minimal-header-") do |source|
       raise "Project URL: #{name}" unless header.at_css("a")["href"] == "https://example.com#{baseurl}/project"
       raise "Image URL: #{name}" unless header.to_html.include?("https://example.com#{baseurl}/header.jpg")
       raise "Content position: #{name}" unless doc.to_html.index("<header") < doc.to_html.index('id="wide"')
+      skip = doc.at_css('a.chulapa-skip-link')["href"]
+      raise "Skip link target: #{name}" unless skip == "#chulapa-content" && doc.css("#chulapa-content").size == 1
+      raise "Skip link lands after the header: #{name}" unless doc.to_html.index('id="chulapa-content"') < doc.to_html.index("<header")
     end
     landing = Nokogiri::HTML(File.read(File.join(config["destination"], "landing.html")))
     raise "Landing background lost" unless landing.at_css(".chulapa-bg-landingpage header")
