@@ -12,6 +12,17 @@
   {%- assign profile_url = site.author.url | strip -%}
 {%- endif -%}
 {%- assign avatar = avatar | strip -%}
+{%- comment -%}
+  rel="me" says the linked profile represents the same person as this page.
+  Declare it only for the site author's card on the home page, never for
+  articles or guest authors, whose profiles stay as u-url.
+{%- endcomment -%}
+{%- assign rel_me = '' -%}
+{%- if page.url == '/' -%}
+  {%- if page.author == nil or page.author.name == site.author.name -%}
+    {%- assign rel_me = ' rel="me"' -%}
+  {%- endif -%}
+{%- endif -%}
                <div class="h-card p-author chulapa-post-author">
 				{%- if profile_url != empty -%}
 				<a class="u-url d-none" href="{{ profile_url | absolute_url | escape }}">{{ name | escape }}</a>
@@ -37,11 +48,11 @@
 							{%- for item in links -%}
 							{%- assign urlslice = item.url | slice: 0,4 -%}
 							{%- if urlslice == "http" -%}
-							<a class="mr-2 mx-lg-1 u-url" rel="me" href="{{ item.url }}" title="{{ item.label | default: item.icon }}" aria-label="{{ item.label | default: item.icon }}" ><i class="{{ item.icon }} fa-lg" aria-hidden="true"></i></a>
+							<a class="mr-2 mx-lg-1 u-url"{{ rel_me }} href="{{ item.url }}" title="{{ item.label | default: item.icon }}" aria-label="{{ item.label | default: item.icon }}" ><i class="{{ item.icon }} fa-lg" aria-hidden="true"></i></a>
 							{%- elsif item.url contains "@" -%}
 							<a class="mr-2 mx-lg-1 u-email" href="mailto:{{ item.url }}?subject={{ site.title | append: ' web - ' | append: page.title | strip_html | uri_escape  }}" title="{{ item.label | default: 'Email' }}" aria-label="{{ item.label | default: 'Email' }}" ><i class="{{ item.icon }} fa-lg" aria-hidden="true"></i></a>
 							{% else %}
-							<a class="mr-2 mx-lg-1 u-url" rel="me" href="{{ item.url }}" title="{{ item.label | default: item.icon }}" aria-label="{{ item.label | default: item.icon }}"><i class="{{ item.icon }} fa-lg" aria-hidden="true"></i></a>
+							<a class="mr-2 mx-lg-1 u-url"{{ rel_me }} href="{{ item.url }}" title="{{ item.label | default: item.icon }}" aria-label="{{ item.label | default: item.icon }}"><i class="{{ item.icon }} fa-lg" aria-hidden="true"></i></a>
 							{%- endif -%}
 							{%- endfor -%}
 						</div>

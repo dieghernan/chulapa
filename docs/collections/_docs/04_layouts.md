@@ -120,6 +120,12 @@ project_links:
   For a guest author, set their own profile URL; it does not inherit the site
   author's URL.
 
+  In the development version, the card's profile links carry `rel="me"` only
+  on the home page and only for the site author, so a guest post no longer
+  claims the guest's profiles as the site's identity. To verify the site with
+  a service such as Mastodon, show the site author's card on the home page
+  with `show_author: true`.
+
   In v2.3.0, `show_author: false` hides the card while keeping
   author information available to services that read Microformats2.
   On narrow screens, the visible card puts the location and links below the

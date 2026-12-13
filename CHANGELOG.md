@@ -47,6 +47,8 @@
 
 -   Give the white title and subtitle of `hero` and `splash` headers with a photo a centered dark halo instead of an offset shadow, so they stay readable on light photos (#235).
 
+-   Add `rel="me"` to author card profile links only on the home page and only for the site author. Articles, including guest posts, keep the links as `u-url` without claiming them as the site's identity (#235).
+
 -   Keep code blocks with line numbers (`linenos`) intact when the HTML is compressed. The `compress` layout no longer drops the outer `<pre>` or the markup after the inner line-number blocks (#235).
 
 -   Remove entry thumbnails in tag and category clouds, archives, simple lists and card indexes from the Tab order and the accessibility tree, so each entry has a single link through its title (#235).
