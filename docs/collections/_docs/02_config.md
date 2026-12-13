@@ -409,6 +409,23 @@ collections and pagination are specific to this documentation site.
 - For Markdown examples and kramdown options used by articles, see
   [Markdown cheatsheet](./markdown-cheatsheet) and
   [Add a table of contents inside an article](./58-content-toc).
+- Keep Kramdown as the Markdown processor, with GitHub-flavored input. Heading
+  permalinks, tables of contents, footnotes and fenced code blocks depend on
+  its HTML. A few Kramdown and Liquid options change what the theme reads:
+  - `auto_ids: false`: headings lose their `id`, so they get no permalink and
+    pages show no table of contents.
+  - `parse_block_html: true`: breaks the theme's snippet markup. To use
+    Markdown inside one HTML block, give it `markdown="1"` instead.
+  - `input: kramdown`: drops fenced code blocks, so code shows as plain text.
+  - `math_engine`: keep the default, `mathjax`. With `nil`, MathJax no longer
+    reads inline math.
+  - `liquid.strict_variables: true`: stops the build, since the theme's
+    includes read optional settings.
+
+  `header_links: true` works with the theme from the development version:
+  headings keep a single permalink and table of contents entries a single
+  link. The theme already adds a permalink to every content heading, so the
+  option adds nothing.
 - Keep the starter's Sass and HTML output settings unless you need to change
   the build. See the [compression guide](https://jch.penibelst.de/) for HTML
   options.

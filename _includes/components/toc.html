@@ -112,6 +112,15 @@
 
         {% capture _hAttrToStrip %}{{ _workspace[0] | split: '>' | first }}>{% endcapture %}
         {% assign header = _workspace[0] | replace: _hAttrToStrip, '' %}
+        {% comment %}
+            Chulapa change: Kramdown's header_links option starts each heading
+            with an empty <a href="#id"></a>. Drop it so TOC entries do not
+            nest a link inside their own link.
+        {% endcomment %}
+        {% if htmlID %}
+            {% capture _kramdownLink %}<a href="#{{ htmlID }}"></a>{% endcapture %}
+            {% assign header = header | replace_first: _kramdownLink, '' %}
+        {% endif %}
 
         {% if include.item_class and include.item_class != blank %}
             {% capture listItemClass %} class="{{ include.item_class | replace: '%level%', currLevel | split: '.' | join: ' ' }}"{% endcapture %}

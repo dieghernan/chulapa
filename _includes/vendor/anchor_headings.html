@@ -77,6 +77,8 @@
         anchor, so headings without a permalink keep their original text.
       - Escape the heading text in attributes, and leave headerAttrs out of
         headings that already set aria-label or aria-labelledby.
+      - Drop the empty <a href="#id"></a> that Kramdown's header_links option
+        adds, so headings with a permalink keep a single link.
     {% endcomment %}
     {% assign html_id = false %}
 
@@ -137,6 +139,8 @@
         {% capture _hAttrToStrip %}{{ _hAttrToStrip | split: '>' | first }} {{ h_attrs | strip | replace: '%heading%', attr_header | replace: '%html_id%', html_id }}>{% endcapture %}
       {% endunless %}{% endif %}
 
+      {% capture _kramdownLink %}<a href="#{{ html_id }}"></a>{% endcapture %}
+      {% assign header = header | replace_first: _kramdownLink, '' %}
       {% capture anchor %}href="#{{ html_id }}"{% endcapture %}
 
       {% if include.anchorClass %}
