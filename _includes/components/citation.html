@@ -28,8 +28,7 @@
     {%- for citation_apa_name in citation_apa_names -%}
       {%- unless forloop.first -%}
         {%- if forloop.last -%}
-          {%- if forloop.length > 2 -%},{%- endif -%}
-          {{- ' &amp; ' -}}
+          {{- ', &amp; ' -}}
         {%- else -%}
           {{- ', ' -}}
         {%- endif -%}

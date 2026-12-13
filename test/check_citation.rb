@@ -36,6 +36,8 @@ Dir.mktmpdir("chulapa-citation-") do |source|
       }
     },
     "journal-no-container" => { "citation" => { "type" => "article-journal" } },
+    "braces" => { "citation" => { "title" => "R for {GIS} and {a {nested} case}", "author" => ["Ana One", "Ben Two", "Cy Three"] } },
+    "unbalanced" => { "citation" => { "title" => "Open { brace", "container-title" => "Swapped }{ braces" } },
     "minimal" => { "layout" => "minimal", "citation" => true, "google-scholar" => true },
     "web-override" => { "title" => "What is hillshading?", "citation" => { "type" => "webpage", "author" => "Plain Name", "issued" => "2022" } },
     "unknown" => { "citation" => { "type" => "book", "author" => [" ", ""] }, "author" => {} },
@@ -119,18 +121,24 @@ Dir.mktmpdir("chulapa-citation-") do |source|
     "citation_online_date" => ["2022/03/15"], "citation_issn" => ["0123-4567"],
     "citation_language" => ["en"]
   }, "Journal scholarly metadata")
-  check(citation.at_css(".citation-text").text.include?("García López, A. M. & Maps & More."), "APA initials")
+  check(citation.at_css(".citation-text").text.include?("García López, A. M., & Maps & More."), "APA initials or comma before the ampersand")
   check(citation.css(".citation-text cite, .citation-text em").map(&:text) == ["Terrain Studies", "4"], "Journal and volume italics")
   check(citation.at_css("a")["href"] == "https://doi.org/10.1234/hills", "DOI preferred in APA")
   exported = bib.call(journal)
   check(exported.start_with?("@article{Hill:2022,\n"), "Explicit key or type lost")
   check(exported.include?('author = {García López, Ana María and {Maps \& More}}'), "Full names in BibTeX")
-  check(exported.include?('title = {Hillshade \& \{R\}}'), "BibTeX title escaping")
+  check(exported.include?('title = {Hillshade \& {R}}'), "BibTeX title escaping or balanced braces")
   check(exported.include?("year = {2022},") && exported.include?("month = mar,") && !exported.include?("day ="), "Partial date")
   check(exported.include?("journal = {Terrain Studies},") && exported.include?("pages = {15--21},"), "Journal fields")
   check(exported.include?("url = {https://journal.example/article?a=1&b=2},"), "URL lost or altered")
 
   check(!bib.call(read.call("journal-no-container")).include?("journal ="), "Invented journal name")
+  braces = read.call("braces")
+  check(braces.at_css(".citation-text").text.split.join(" ").start_with?("Ana One, Ben Two, & Cy Three."), "APA comma before the ampersand with three authors")
+  check(bib.call(braces).include?("title = {R for {GIS} and {a {nested} case}},"), "Balanced BibTeX braces were escaped")
+  unbalanced = bib.call(read.call("unbalanced"))
+  check(unbalanced.include?('title = {Open \{ brace},'), "Unbalanced opening brace kept")
+  check(unbalanced.include?('howpublished = {Swapped \}\{ braces},'), "Misordered braces kept")
   web_override = read.call("web-override")
   check(web_override.at_css(".citation-text").text.split.join(" ").start_with?("Plain Name. (2022)."), "Plain author or year-only date")
   check(web_override.css(".citation-text cite, .citation-text em").map(&:text) == ["What is hillshading?"], "Standalone webpage italics")

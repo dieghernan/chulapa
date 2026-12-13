@@ -1,1 +1,22 @@
-{%- assign citation_bib_value = include.value | normalize_whitespace | replace: '\', '\textbackslash ' | replace: '{', '\{' | replace: '}', '\}' | replace: '&', '\\&' | replace: '%', '\%' | replace: '$', '\$' | replace: '#', '\#' | replace: '_', '\_' | replace: '~', '\textasciitilde{}' | replace: '^', '\textasciicircum{}' -%}{{- citation_bib_value | escape -}}
+{%- comment -%}
+  A BibTeX field value with LaTeX's special characters escaped, then
+  HTML-escaped for the page. Balanced braces stay, since BibTeX uses them to
+  protect capitalization, as in {GIS}; unbalanced ones are escaped so the
+  entry stays valid. Liquid's replace is Ruby's gsub, where \& in a
+  replacement stands for the whole match, so writing \& takes \\&.
+{%- endcomment -%}
+{%- assign citation_bib_value = include.value | normalize_whitespace -%}
+{%- assign citation_bib_balanced = true -%}
+{%- if citation_bib_value contains '{' or citation_bib_value contains '}' -%}
+  {%- assign citation_bib_depth = 0 -%}
+  {%- assign citation_bib_chars = citation_bib_value | split: '' -%}
+  {%- for citation_bib_char in citation_bib_chars -%}
+    {%- if citation_bib_char == '{' -%}{%- assign citation_bib_depth = citation_bib_depth | plus: 1 -%}
+    {%- elsif citation_bib_char == '}' -%}{%- assign citation_bib_depth = citation_bib_depth | minus: 1 -%}{%- endif -%}
+    {%- if citation_bib_depth < 0 -%}{%- break -%}{%- endif -%}
+  {%- endfor -%}
+  {%- if citation_bib_depth != 0 -%}{%- assign citation_bib_balanced = false -%}{%- endif -%}
+{%- endif -%}
+{%- assign citation_bib_value = citation_bib_value | replace: '\', '\textbackslash ' -%}
+{%- unless citation_bib_balanced -%}{%- assign citation_bib_value = citation_bib_value | replace: '{', '\{' | replace: '}', '\}' -%}{%- endunless -%}
+{%- assign citation_bib_value = citation_bib_value | replace: '&', '\\&' | replace: '%', '\%' | replace: '$', '\$' | replace: '#', '\#' | replace: '_', '\_' | replace: '~', '\textasciitilde{}' | replace: '^', '\textasciicircum{}' -%}{{- citation_bib_value | escape -}}

@@ -320,6 +320,9 @@ Without `citation.url`, the theme uses the Jekyll canonical URL.
 
 The reference uses simplified English APA and BibTeX with separate year and
 month fields. The theme strips formatting from titles and publication names.
+APA writes a comma before the ampersand for two or more authors. In the
+development version, BibTeX keeps balanced braces, such as `R for {GIS}`, to
+protect capitalization, and escapes unbalanced ones.
 
 ##### Add Google Scholar metadata
 

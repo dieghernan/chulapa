@@ -39,6 +39,8 @@
 
 -   Use no build date for collection documents without a `date` in the page header, `article:published_time`, JSON-LD `datePublished`, citations and feeds. With `show_date`, the header shows only `last_modified_at`. Citations use `n.d.`. Tag and category clouds and related and random cards list them after dated documents instead of first. Feeds include such a document only when it sets `last_modified_at`, which becomes its feed date and order; Atom and JSON Feed omit its publication date (#235).
 
+-   Write a comma before the ampersand in APA citations with two authors, and keep balanced braces in BibTeX values, such as `R for {GIS}`, so they protect capitalization. Unbalanced braces are still escaped (#235).
+
 -   Keep code blocks with line numbers (`linenos`) intact when the HTML is compressed. The `compress` layout no longer drops the outer `<pre>` or the markup after the inner line-number blocks (#235).
 
 -   Remove entry thumbnails in tag and category clouds, archives, simple lists and card indexes from the Tab order and the accessibility tree, so each entry has a single link through its title (#235).
