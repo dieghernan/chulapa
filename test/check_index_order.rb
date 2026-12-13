@@ -54,7 +54,11 @@ images = [
 end
 puts "Internal gallery sorting and external image order passed."
 
-docs_site = Jekyll::Site.new(Jekyll.configuration("config" => File.join(root, "docs/_config.yml"), "source" => File.join(root, "docs"), "destination" => "/tmp/chulapa-index-check", "quiet" => true, "plugins" => [], "theme" => nil, "remote_theme" => nil))
+docs_config = Jekyll.configuration("config" => File.join(root, "docs/_config.yml"), "source" => File.join(root, "docs"), "destination" => "/tmp/chulapa-index-check", "quiet" => true, "plugins" => [])
+# docs/_config.yml sets the theme gem. Jekyll 3 ignores nil overrides, so
+# remove the theme after merging: this check renders the root includes.
+docs_config.delete("theme")
+docs_site = Jekyll::Site.new(docs_config)
 docs_site.read
 demo = docs_site.pages.find { |page| page.data["permalink"] == "/demo" }
 html = Liquid::Template.parse(source).render!(
