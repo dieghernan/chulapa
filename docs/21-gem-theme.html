@@ -228,7 +228,8 @@
 			</ul>
 		</nav>
 	</div>
-			<div id="chulapa-content" tabindex="-1"></div><div class="h-entry d-flex flex-column flex-fill">
+			<div id="chulapa-content" tabindex="-1"></div>
+	<div class="h-entry d-flex flex-column flex-fill">
     <a class="u-url d-none" href="https://dieghernan.github.io/chulapa/docs/21-gem-theme">Invisible link to canonical for Microformats</a>
     <img class="u-photo u-featured d-none" src="https://dieghernan.github.io/chulapa/assets/img/site/banner-docs.png" alt="Install using the theme gem">
 	<main class="d-flex flex-column flex-fill">
@@ -279,7 +280,7 @@ For a first website without local installation, follow <a href="./00-start">the 
 Use gem version 2.2.0 or later for the features marked <strong>v2.2.0</strong>.</p>
 <p>Upgrade to <strong>v2.3.1</strong> once it appears on
 <a href="https://rubygems.org/gems/chulapa-jekyll">RubyGems</a>. Before upgrading, review the
-<a href="./07-migration#upgrade-to-v230">migration guide</a>.</p><h2 id="configure-the-gem">Configure the gem<a href="#configure-the-gem" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Configure the gem</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
+<a href="./07-migration#upgrade-to-v230">migration guide</a>.</p><h2 id="configure-the-gem" aria-label="Configure the gem">Configure the gem<a href="#configure-the-gem" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Configure the gem</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Work in a branch or save a backup. Add this entry to your existing <code class="language-plaintext highlighter-rouge">Gemfile</code>,
 or edit it if already present:</p>
 <div class="language-ruby highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">gem</span> <span class="s2">"chulapa-jekyll"</span>
@@ -307,7 +308,7 @@ if nothing else in your site needs it.</p>
 post or page. Restart the preview after changing <code class="language-plaintext highlighter-rouge">_config.yml</code>.</p>
 <p class="alert alert-warning p-3 mx-2 mb-3">Local layouts, includes and matching assets override the installed theme.
 Review copied files when changing or updating themes; installing a gem does
-not replace those copies. See <a href="./04-layouts#javascript-assets-and-local-overrides">local override guidance</a>.</p><h2 id="publish-and-check">Publish and check<a href="#publish-and-check" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Publish and check</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
+not replace those copies. See <a href="./04-layouts#javascript-assets-and-local-overrides">local override guidance</a>.</p><h2 id="publish-and-check" aria-label="Publish and check">Publish and check<a href="#publish-and-check" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Publish and check</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Commit your configuration and dependency changes, including <code class="language-plaintext highlighter-rouge">Gemfile.lock</code> if
 your repository tracks it. Use a publishing workflow that installs your bundle
 and builds with Jekyll. If setting up GitHub Actions, follow the

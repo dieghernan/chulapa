@@ -228,7 +228,8 @@
 			</ul>
 		</nav>
 	</div>
-			<div id="chulapa-content" tabindex="-1"></div><div class="h-entry d-flex flex-column flex-fill">
+			<div id="chulapa-content" tabindex="-1"></div>
+	<div class="h-entry d-flex flex-column flex-fill">
     <a class="u-url d-none" href="https://dieghernan.github.io/chulapa/docs/20-remote-theme">Invisible link to canonical for Microformats</a>
     <img class="u-photo u-featured d-none" src="https://dieghernan.github.io/chulapa/assets/img/site/banner-docs.png" alt="Install using a remote theme">
 	<main class="d-flex flex-column flex-fill">
@@ -277,7 +278,7 @@
 			<div class="e-content"><p>Use this guide when you already have a working Jekyll site, a <code class="language-plaintext highlighter-rouge">Gemfile</code> and
 Bundler available. For your first website, use <a href="./00-start">the browser tutorial</a>.
 If you are replacing another theme, follow the <a href="./07-migration">migration checklist</a>
-to review content and old customizations as well.</p><h2 id="update-your-theme-and-dependencies">Update your theme and dependencies<a href="#update-your-theme-and-dependencies" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Update your theme and dependencies</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
+to review content and old customizations as well.</p><h2 id="update-your-theme-and-dependencies" aria-label="Update your theme and dependencies">Update your theme and dependencies<a href="#update-your-theme-and-dependencies" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Update your theme and dependencies</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Work in a branch or save a backup. In <code class="language-plaintext highlighter-rouge">_config.yml</code>, remove the old <code class="language-plaintext highlighter-rouge">theme</code> entry
 and replace any existing <code class="language-plaintext highlighter-rouge">remote_theme</code> entry with:</p>
 <div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="na">remote_theme</span><span class="pi">:</span> <span class="s">dieghernan/chulapa@v2.3.0</span>
@@ -318,7 +319,7 @@ once if absent, and retain other plugins your site needs:</p>
 post or page. Restart the preview after changing <code class="language-plaintext highlighter-rouge">_config.yml</code>.</p>
 <p class="alert alert-warning p-3 mx-2 mb-3">Local layouts, includes and matching assets override the theme. Review old
 copies if the design or behavior has not changed; downloading a new theme
-version does not replace them. See <a href="./04-layouts#javascript-assets-and-local-overrides">local override guidance</a>.</p><h2 id="publish-and-check">Publish and check<a href="#publish-and-check" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Publish and check</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
+version does not replace them. See <a href="./04-layouts#javascript-assets-and-local-overrides">local override guidance</a>.</p><h2 id="publish-and-check" aria-label="Publish and check">Publish and check<a href="#publish-and-check" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Publish and check</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>For a site that already publishes successfully, retain its workflow and check
 that its build installs the dependencies from your <code class="language-plaintext highlighter-rouge">Gemfile</code>.</p>
 <p>For a new GitHub Actions publishing setup, choose <strong>Settings &gt; Pages &gt; GitHub

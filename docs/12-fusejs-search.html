@@ -228,7 +228,8 @@
 			</ul>
 		</nav>
 	</div>
-			<div id="chulapa-content" tabindex="-1"></div><div class="h-entry d-flex flex-column flex-fill">
+			<div id="chulapa-content" tabindex="-1"></div>
+	<div class="h-entry d-flex flex-column flex-fill">
     <a class="u-url d-none" href="https://dieghernan.github.io/chulapa/docs/12-fusejs-search">Invisible link to canonical for Microformats</a>
     <img class="u-photo u-featured d-none" src="https://dieghernan.github.io/chulapa/assets/img/site/banner-docs.png" alt="Enable local search">
 	<main class="d-flex flex-column flex-fill">
@@ -278,7 +279,7 @@
 or extra Jekyll plugin. We recommend MiniSearch or Fuse.js. MiniSearch is
 available in the development version; v2.3.0 offers Fuse.js. The
 personal-blog template already uses Fuse.js. Reuse its search page if you
-switch providers.</p><h2 id="configure-the-search-page">Configure the search page<a href="#configure-the-search-page" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Configure the search page</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
+switch providers.</p><h2 id="configure-the-search-page" aria-label="Configure the search page">Configure the search page<a href="#configure-the-search-page" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Configure the search page</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <ol>
  <li>
    <p>In <code class="language-plaintext highlighter-rouge">_config.yml</code>, edit the existing <code class="language-plaintext highlighter-rouge">search</code> section, or add it once if absent:</p>
@@ -317,7 +318,7 @@ development version, the classic navbar and desktop <code class="language-plaint
 Search link whenever a provider is configured. In v2.3.0, those navbar modes
 also require <code class="language-plaintext highlighter-rouge">navbar.nav</code> or an enabled theme selector. Use the search page’s
 direct address when the link is absent.
-The <code class="language-plaintext highlighter-rouge">search</code> layout supplies its own interface; extra page-body text is not displayed.</p><h2 id="check-a-result">Check a result<a href="#check-a-result" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Check a result</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
+The <code class="language-plaintext highlighter-rouge">search</code> layout supplies its own interface; extra page-body text is not displayed.</p><h2 id="check-a-result" aria-label="Check a result">Check a result<a href="#check-a-result" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Check a result</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Search for a distinctive word from a published article’s title. Follow the result
 and check that it opens the correct article, including on a repository-based site.
 Clear the search field and check that the results clear.</p>
@@ -329,7 +330,7 @@ changes enter the search index during the next site build; republish after edits
 Try the demos for <a href="../demo/search_minisearch">MiniSearch</a>, <a href="../demo/search_fusejs">Fuse.js</a>,
 <a href="../demo/search_lunr">Lunr.js</a> or <a href="../demo/search_simple">Simple-Jekyll-Search</a>.
 For hosted providers, see <a href="./36-google-search">Google Custom Search</a> or
-<a href="./37-algolia-search">Algolia</a>.</p><h2 id="how-results-match">How results match<a href="#how-results-match" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to How results match</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
+<a href="./37-algolia-search">Algolia</a>.</p><h2 id="how-results-match" aria-label="How results match">How results match<a href="#how-results-match" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to How results match</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>In the development version, MiniSearch, Fuse.js and Lunr.js share one index,
 <code class="language-plaintext highlighter-rouge">/assets/search.json</code>, and the same results page:</p>
 <ul>
@@ -354,7 +355,7 @@ with <code class="language-plaintext highlighter-rouge">include_on_search: false
 search box, so search needs a network connection. Browsers check the
 library’s integrity, and a later search tries again if the library failed
 to load. Search works in current browsers, including Safari 16.4 or later.</li>
-</ul><h2 id="copied-search-pages">Copied search pages<a href="#copied-search-pages" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Copied search pages</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
+</ul><h2 id="copied-search-pages" aria-label="Copied search pages">Copied search pages<a href="#copied-search-pages" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Copied search pages</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>If you copied a search layout or page into your site, compare it with the
 current demo source, for example
 <a href="https://github.com/dieghernan/chulapa/blob/main/docs/_pages/demo_searchminisearch.html">MiniSearch</a>.

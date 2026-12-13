@@ -228,7 +228,8 @@
 			</ul>
 		</nav>
 	</div>
-			<div id="chulapa-content" tabindex="-1"></div><div class="h-entry d-flex flex-column flex-fill">
+			<div id="chulapa-content" tabindex="-1"></div>
+	<div class="h-entry d-flex flex-column flex-fill">
     <a class="u-url d-none" href="https://dieghernan.github.io/chulapa/docs/09-run-starter">Invisible link to canonical for Microformats</a>
     <img class="u-photo u-featured d-none" src="https://dieghernan.github.io/chulapa/assets/img/site/banner-docs.png" alt="Run and publish a starter example">
 	<main class="d-flex flex-column flex-fill">
@@ -285,7 +286,7 @@ For a first site without installing software, use <a href="./00-start">the brows
 <p>The project example’s “Getting started” section is placeholder copy for the
 project you are presenting, not an installation procedure for this theme.
 The demos show annotated sources inside the documentation site; your copy uses
-the example’s own skin and generates its own article/project links.</p><h2 id="prepare-your-copy">Prepare your copy<a href="#prepare-your-copy" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Prepare your copy</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
+the example’s own skin and generates its own article/project links.</p><h2 id="prepare-your-copy" aria-label="Prepare your copy">Prepare your copy<a href="#prepare-your-copy" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Prepare your copy</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <ol>
  <li>Copy the <strong>contents</strong> of your selected example folder into your own site
 repository. Keep <code class="language-plaintext highlighter-rouge">_posts</code> or <code class="language-plaintext highlighter-rouge">_projects</code> at the site root, alongside <code class="language-plaintext highlighter-rouge">_config.yml</code>.</li>
@@ -298,7 +299,7 @@ to <code class="language-plaintext highlighter-rouge">/my-blog</code> for that r
 Keep the supplied <code class="language-plaintext highlighter-rouge">@v2.3.0</code> pin in <code class="language-plaintext highlighter-rouge">remote_theme</code> for reproducible builds.
 Change the tag when you want to upgrade the theme.
 Mermaid is available in v2.2.0 and later; it is absent from v2.1.0.</li>
-</ol><h2 id="preview-the-site">Preview the site<a href="#preview-the-site" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Preview the site</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
+</ol><h2 id="preview-the-site" aria-label="Preview the site">Preview the site<a href="#preview-the-site" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Preview the site</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>From your copied site’s directory, run:</p>
 <div class="language-sh highlighter-rouge"><div class="highlight"><pre class="highlight"><code>bundle <span class="nb">install
 </span>bundle <span class="nb">exec </span>jekyll serve <span class="nt">--url</span> http://localhost:4000 <span class="nt">--baseurl</span> <span class="s2">""</span>
@@ -311,7 +312,7 @@ rendered diagram, equation and TOC links. Mermaid requires a modern browser with
 JavaScript modules/ES2024 support and access to jsDelivr; it is not included in
 v2.1.0. See <a href="./04-layouts#mermaid-diagrams">diagram requirements</a> and
 <a href="./04-layouts#options">page feature options</a>. For the portfolio, open both project cards;
-for the project landing page, check both buttons after replacing placeholder links.</p><h2 id="publish-the-site">Publish the site<a href="#publish-the-site" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Publish the site</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
+for the project landing page, check both buttons after replacing placeholder links.</p><h2 id="publish-the-site" aria-label="Publish the site">Publish the site<a href="#publish-the-site" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Publish the site</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Follow <a href="./20-remote-theme#publish-and-check">remote-theme publishing</a> to configure
 GitHub Actions for your copy. The example folders do not include a publishing
 workflow; copying them does not publish a site.</p>

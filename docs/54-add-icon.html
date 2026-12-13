@@ -237,7 +237,8 @@
 			</ul>
 		</nav>
 	</div>
-			<div id="chulapa-content" tabindex="-1"></div><div class="h-entry d-flex flex-column flex-fill">
+			<div id="chulapa-content" tabindex="-1"></div>
+	<div class="h-entry d-flex flex-column flex-fill">
     <a class="u-url d-none" href="https://dieghernan.github.io/chulapa/docs/54-add-icon">Invisible link to canonical for Microformats</a>
     <img class="u-photo u-featured d-none" src="https://dieghernan.github.io/chulapa/assets/img/site/banner-docs.png" alt="Add a Font Awesome icon to an article">
 	<main class="d-flex flex-column flex-fill">
@@ -304,7 +305,7 @@
 </div>
 <!-- /chulapa-search-skip -->
 <p>Use this guide on an existing site using the theme’s stylesheets. Font Awesome
-is already loaded; do not add another script or stylesheet to the article.</p><h2 id="insert-the-icon">Insert the icon<a href="#insert-the-icon" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Insert the icon</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
+is already loaded; do not add another script or stylesheet to the article.</p><h2 id="insert-the-icon" aria-label="Insert the icon">Insert the icon<a href="#insert-the-icon" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Insert the icon</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Edit a post or page’s <code class="language-plaintext highlighter-rouge">.md</code> file. Below its front matter (the settings between
 <code class="language-plaintext highlighter-rouge">---</code> lines), paste this complete example, keeping the surrounding text:</p>
 <div class="language-html highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nt">&lt;i</span> <span class="na">class=</span><span class="s">"fas fa-exclamation-circle"</span> <span class="na">aria-hidden=</span><span class="s">"true"</span><span class="nt">&gt;&lt;/i&gt;</span> Check the publication date.
@@ -316,7 +317,7 @@ accessible name with an icon alone.</p>
 <p>To choose another icon, use the <a href="https://fontawesome.com/search?ic=free">Font Awesome catalog</a>.
 Copy the classes for a free icon available in your configured version; a paid
 icon or a class from a different version may not display. Replace only the
-example’s classes and text, retaining <code class="language-plaintext highlighter-rouge">aria-hidden="true"</code> for decorative icons.</p><h2 id="publish-and-check">Publish and check<a href="#publish-and-check" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Publish and check</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
+example’s classes and text, retaining <code class="language-plaintext highlighter-rouge">aria-hidden="true"</code> for decorative icons.</p><h2 id="publish-and-check" aria-label="Publish and check">Publish and check<a href="#publish-and-check" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Publish and check</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Commit the article on the publishing branch, wait for <strong>Actions</strong> to succeed and
 open the published page. The GitHub Markdown preview does not establish that
 the site’s icon stylesheet loaded. Check that the icon and its explanatory text
