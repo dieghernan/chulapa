@@ -108,6 +108,23 @@ def markdown_pages(directory: Path) -> list[str]:
 print(markdown_pages(Path("docs")))
 ```
 
+The same code with line numbers and lines 6 and 7 marked:
+
+{% highlight python linenos mark_lines="6 7" %}
+from pathlib import Path
+
+
+def markdown_pages(directory: Path) -> list[str]:
+    # Exclude files whose names start with an underscore.
+    return sorted(
+        page.name for page in directory.glob("*.md")
+        if not page.name.startswith("_")
+    )
+
+
+print(markdown_pages(Path("docs")))
+{% endhighlight %}
+
 ## CSS
 
 ```css

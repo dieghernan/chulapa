@@ -74,11 +74,6 @@ table {
     overflow-x: visible;
 }
 
-// Rouge line-number tables keep their natural width inside the wrapper.
-.table-responsive > .rouge-table {
-    width: auto;
-}
-
 hr {
     height: 0.125rem;
     border-width: 0;
@@ -138,6 +133,65 @@ pre {
 // Could be overriden by highlight css
 .highlight pre {
     background-color: $pre-chulapa-bg-color;
+}
+
+// With linenos or Kramdown's line_numbers, Rouge nests a table of two pre
+// elements inside the block. Undo the content table styles: the inner pre
+// elements take the block's font size and leave the padding to it. Kramdown
+// names the cells .rouge-gutter and .rouge-code instead of .gutter and .code.
+.highlight .table-responsive {
+    margin-bottom: 0;
+}
+
+.highlight .rouge-table,
+.table-responsive > .rouge-table {
+    width: 100%;
+    margin: 0;
+    color: inherit;
+    background-color: transparent;
+
+    td {
+        padding: 0;
+        border: 0;
+        vertical-align: top;
+    }
+
+    // Every pre gets .p-2, whose padding is !important.
+    pre {
+        padding: 0 !important;
+        margin: 0;
+        font-size: inherit;
+        background-color: transparent;
+    }
+
+    // The gutter fits its numbers in the code's color, with a faint rule.
+    .gutter,
+    .rouge-gutter {
+        width: 1%;
+        padding-right: $spacer * .75;
+        white-space: nowrap;
+        border-right: $border-width solid;
+        border-right-color: rgba($body-color, .3);
+        border-right-color: color-mix(in srgb, currentColor 30%, transparent);
+        user-select: none;
+    }
+
+    .code,
+    .rouge-code {
+        padding-left: $spacer * .75;
+    }
+}
+
+// mark_lines wraps each marked line in .hll. The mark spans the whole line.
+// Palettes color it with `.highlight .hll`; the plain `.hll` fallback, with
+// lower specificity, tints the line for palettes that leave it out.
+.highlight .hll {
+    display: block;
+}
+
+.hll {
+    background-color: rgba($body-color, .1);
+    background-color: color-mix(in srgb, currentColor 10%, transparent);
 }
 
 .task-list {

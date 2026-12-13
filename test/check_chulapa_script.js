@@ -213,8 +213,13 @@ function clipboardContext(writeText) {
   const context = {
     document: {
       getElementById(id) {
-        if (id === "clipboard_btn0") return button;
-        if (id === "clipboard_code0") return { textContent: "a < b & c\n" };
+        if (id === "clipboard_btn0" || id === "clipboard_btn1") return button;
+        if (id === "clipboard_code0") return { textContent: "a < b & c\n", querySelector() { return null; } };
+        // With line numbers, Rouge puts the gutter and the code in a table.
+        if (id === "clipboard_code1") return {
+          textContent: "1\n2\nx = 1\ny = 2\n",
+          querySelector(selector) { return selector.includes(".code pre") ? { textContent: "x = 1\ny = 2\n" } : null; }
+        };
         return null;
       },
       createElement: element
@@ -435,6 +440,10 @@ test("native copying and accessible feedback work without jQuery or Bootstrap", 
     else context.$ = () => ({});
     await context.ch_copy_cliboard(0)();
     assert.deepEqual(writes, ["a < b & c\n"]);
+    if (remove === "jquery") {
+      await context.ch_copy_cliboard(1)();
+      assert.deepEqual(writes.pop(), "x = 1\ny = 2\n", "line numbers are not copied");
+    }
     assert.equal(button.getAttribute("aria-label"), "Copied!");
     timers.forEach(timer => timer.callback());
     await Promise.resolve();

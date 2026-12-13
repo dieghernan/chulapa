@@ -27,6 +27,29 @@ chulapa-skin:
 Keep your skin and other settings. `default` is the default highlighting style.
 The preview selector changes only the demo, not your site's configuration.
 
+## Number or mark lines
+
+Write the block with Jekyll's `highlight` tag and add `linenos` to number its
+lines. Add `mark_lines` to mark some of them:
+
+{% raw %}
+```liquid
+{% highlight python linenos mark_lines="2 3" %}
+total = 0
+for value in values:
+    total += value
+{% endhighlight %}
+```
+{% endraw %}
+
+The numbers sit in a column beside the code, and the copy button leaves them
+out. Marked lines span the block; styles without their own marked-line color
+get a light tint. `mark_lines` requires Jekyll 4, so GitHub Pages' built-in
+Jekyll 3.10 build ignores it. To number every fenced block instead, set
+`line_numbers: true` under `kramdown: syntax_highlighter_opts: block:` in
+`_config.yml`. See [the highlighting previews](./syntax-highlighting) for an
+example.
+
 ## Publish and check
 
 Use [the publishing checklist](./42-unpublished-changes) to open the updated site.
