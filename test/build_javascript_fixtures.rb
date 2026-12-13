@@ -53,7 +53,7 @@ output = File.expand_path(ARGV.fetch(0))
       [1, 2].each do |part|
         File.write(File.join(source, "walk-#{part}.md"), "---\nlayout: default\ntitle: Walk stop #{part}\nseries:\n  - id: walk\n    order: #{part}\n---\n{% include snippets/series-chapters.html %}\n\nThe own text of stop #{part}.")
       end
-      File.write(File.join(source, "video.md"), "---\nlayout: default\ntitle: Video\n---\n{% include snippets/youtube.html id='first-video' name='First video' %}\n{% include snippets/youtube.html id='second-video' name='Second video' %}\n\n```ruby\nputs 'hello'\n```\n")
+      File.write(File.join(source, "video.md"), "---\nlayout: default\ntitle: Video\n---\n{% include snippets/youtube.html id='first-video' name='First video' upload_date='2024-01-02' %}\n{% include snippets/youtube.html id='second-video' name='Second video' upload_date='2024-01-03' %}\n\n```ruby\nputs 'hello'\n```\n")
       FileUtils.cp(File.join(root, "docs/_pages/404.md"), source)
       config = Jekyll.configuration("source" => source, "destination" => File.join(output, name), "url" => "http://127.0.0.1:8770", "baseurl" => baseurl, "quiet" => true, "title" => "JavaScript fixture", "plugins" => ["jekyll-include-cache"], "search" => {"provider" => provider}, "series" => {"walk" => {"label" => "Market walk"}}, "navbar" => {"style" => "fab", "brand" => {"title" => "Fixture", "url" => "/video.html"}})
       Dir.chdir(source) { Jekyll::Site.new(config).process }
