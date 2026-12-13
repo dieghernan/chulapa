@@ -3,8 +3,9 @@
 This directory contains the source of the [<span class="chulapa">Chulapa</span> documentation site](https://dieghernan.github.io/chulapa/), including the guides in `collections/_docs`, layout demos and skin previews. These Markdown files are maintained sources, not generated output.
 
 The theme source lives in the parent directory. The documentation site uses
-its own `_config.yml` and Gemfile, with a remote theme pointing to this
-repository's default branch.
+its own `_config.yml` and Gemfile, which loads the theme from the parent
+directory as the `chulapa-jekyll` gem. The site therefore always shows the
+theme from the same commit.
 
 To preview the documentation, run these commands from `docs/`:
 
@@ -13,9 +14,11 @@ bundle install
 bundle exec jekyll serve
 ```
 
-The remote theme supplies layouts, includes and Sass files. Editing those
-files in the parent directory does not change the remote theme used by this
-preview. See `test/README.md` for checks that use the local theme includes.
+Changes to the theme's layouts, includes, Sass files and assets in the parent
+directory appear in this preview. Restart `jekyll serve` to pick them up, since
+it watches only `docs/`. The root `_config.yml` is a template for users and
+`ignore_theme_config: true` keeps it out of this site. See `test/README.md`
+for the theme's own checks.
 
 ## Documentation assistant
 

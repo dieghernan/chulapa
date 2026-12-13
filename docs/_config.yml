@@ -4,7 +4,11 @@
 # Installation
 github: [metadata]
 
-remote_theme: dieghernan/chulapa
+# The theme from the parent folder, loaded through docs/Gemfile, so the site
+# always shows the theme of the same commit. The root _config.yml is a
+# template for users, not settings for this site.
+theme: chulapa-jekyll
+ignore_theme_config: true
 
 # A. Site settings/SEO
 # General site settings
@@ -396,7 +400,6 @@ plugins:
 - jekyll-paginate
 - jekyll-include-cache
 - jekyll-sitemap
-- jekyll-remote-theme
 - jekyll-redirect-from
 
 # XX.3. Files to exclude or include

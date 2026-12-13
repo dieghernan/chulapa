@@ -1,5 +1,7 @@
 source 'https://rubygems.org'	
 gem "jekyll", "~> 4.4.1"
+# The theme from the parent folder; see chulapa-jekyll.gemspec.
+gem "chulapa-jekyll", path: ".."
 # Liquid 4 needs an explicit bigdecimal dependency with Ruby 3.4.
 gem "bigdecimal"
 
@@ -13,7 +15,6 @@ end
 
 # Hard dependencies
 gem 'jekyll-paginate'
-gem 'jekyll-remote-theme'
 gem 'kramdown-parser-gfm'
 
 # Additional dependencies
