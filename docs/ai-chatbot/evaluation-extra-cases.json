@@ -56,6 +56,13 @@
     "expected": "v2.3.0 default layout. Use a citation.author list with a name object containing given and family; one source gives initials in simplified APA and the full given name in BibTeX. The post byline uses the top-level author. Cite /docs/04-layouts#make-a-post-citable."
   },
   {
+    "id": "post-citation-scholar-inherited-layout",
+    "section": "layouts",
+    "doc": "04_layouts.md",
+    "question": "My post uses a custom layout that inherits default and has a visible citation. How do I add the Google Scholar tags, and will author: Ana set the name in them?",
+    "expected": "In the development version, keep citation: true or a citation map and set top-level google-scholar: true. Tags follow the rendered citation, including inherited default layouts. A top-level author string uses the site author. For a guest byline use author.name, or use citation.author for a bibliographic name only. Link /docs/04-layouts#add-google-scholar-metadata."
+  },
+  {
     "id": "authored-custom-navbar-background",
     "section": "accessibility",
     "doc": "48_accessibility-reference.md",

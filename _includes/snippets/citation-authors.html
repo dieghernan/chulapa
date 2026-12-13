@@ -1,7 +1,12 @@
 {%- assign citation_apa_names = '' | split: ',' -%}
 {%- assign citation_bib_names = citation_apa_names -%}
 {%- assign citation_full_names = citation_apa_names -%}
-{%- assign citation_author_sources = citation_apa_names | push: page.citation.author | push: page.author | push: site.author -%}
+{%- comment -%}
+  citation.author takes Quarto-style names and lists. Otherwise the citation
+  names the page's author map, then the site author, as the byline does.
+{%- endcomment -%}
+{%- include snippets/page-author.html author=page.author -%}
+{%- assign citation_author_sources = citation_apa_names | push: page.citation.author | push: page_author | push: site.author | push: site.github.owner_name -%}
 {%- for citation_author_source in citation_author_sources -%}
   {%- assign citation_authors = citation_author_source -%}
   {%- assign citation_author_source_type = citation_author_source | jsonify | slice: 0 -%}

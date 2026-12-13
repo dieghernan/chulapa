@@ -94,7 +94,7 @@ Retain indentation/entries; no duplicate navbar or repository prefix. Commit bot
 Sources: https://dieghernan.github.io/chulapa/docs/02-config
 https://dieghernan.github.io/chulapa/docs/14-site-details
 Edit existing _config.yml; preserve unrelated fields and restart local Jekyll. Rename with title/description/author.name; keep url/baseurl/repository/permalinks. Chulapa 101 home heading uses index.html title; keep filename. Check browser title/heading. Page authors/footer.copyright stay separate; description is metadata.
-url: origin; baseurl: /repository or ""; repository: owner/repo; locale: HTML language. author: name/url/avatar/location/links; url absolute or /about/ via url/baseurl. Cards select author; guests inherit no URL; socials: author.links.
+url: origin; baseurl: /repository or ""; repository: owner/repo; locale: HTML language. author: name/url/avatar/location/links; url absolute or /about/ via url/baseurl. Guest maps use their own URLs and links. Dev: string or empty map uses site author.
 ## Publisher, analytics and icon configuration
 Source: https://dieghernan.github.io/chulapa/docs/02-config
 v2.3.0 JSON-LD: site author URL=home via url/baseurl, no About. Guest: author.url, sorted HTTP(S) links, else page-local ID. sameAs: profiles; no inherited guest avatar/location. Publisher separate.
@@ -169,7 +169,7 @@ Source: https://dieghernan.github.io/chulapa/docs/04-layouts
 Default layout: posts, pages and collections. Set options in front matter or defaults.
 ## Post citations (v2.3.0)
 Source: https://dieghernan.github.io/chulapa/docs/04-layouts#make-a-post-citable
-Default layout: add citation: true to post front matter for English simplified APA and expandable BibTeX. citation: false disables. A citation map can override author, title, issued (quoted YYYY, YYYY-MM, YYYY-MM-DD), url, container-title and id. Author fallback: post, then site; structured citation.author entries use name.given and name.family for APA initials and full BibTeX names; name.literal preserves group authors. Byline unchanged. Journals: type: article-journal, optional volume, issue, page and doi. DOI wins for the visible link. With citation enabled, google-scholar: true adds head tags. Guide: Quarto field mappings, Scholar date formats.
+Default layout: citation: true in front matter adds English simplified APA and expandable BibTeX; false disables. A citation map overrides author, title, issued (quoted YYYY, YYYY-MM or YYYY-MM-DD), url, container-title and id. Author fallback: post name, then site. citation.author overrides only the citation; use name.given and name.family for APA initials and full BibTeX names, name.literal for groups. Journals: type: article-journal, volume, issue, page, doi. DOI takes priority in the visible link. google-scholar: true adds tags with a visible citation, including custom layouts inheriting default in dev.
 ## Adding videos
 Source: https://dieghernan.github.io/chulapa/docs/32-embed-video
 Source: https://dieghernan.github.io/chulapa/docs/04-layouts#video-support

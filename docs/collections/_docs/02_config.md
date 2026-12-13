@@ -141,10 +141,9 @@ Use an explicit URL to keep the identity stable if you change their social links
   (if set, see below) or your GitHub avatar**.
 - `twitter_site`: The Twitter/X username **without `@`** used for
   `twitter:site`. The separate `twitter:creator` value comes from a valid
-  Twitter/X profile URL in `author.links`. When a page sets `author`, only that
-  author's links are considered for `twitter:creator`; the site author is not
-  used as a fallback. Status, sharing and other non-profile URLs do not set a
-  creator.
+  Twitter/X profile URL in `author.links`. In the development version, a
+  nonempty page `author` map supplies its own links. A string or an empty map
+  uses the site author's links. Status and sharing URLs do not set a creator.
 
 **Check your sharing metadata**: <span class="chulapa">Chulapa</span> generates Open Graph and Twitter/X card
 tags automatically. For setup and published checks, use

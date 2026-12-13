@@ -1,9 +1,10 @@
-{%- if page.author -%}
-  {%- assign avatar = page.author.avatar -%}
-  {%- assign name = page.author.name  -%}
-  {%- assign location = page.author.location -%}
-  {%- assign links = page.author.links  -%}
-  {%- assign profile_url = page.author.url | strip -%}
+{%- include snippets/page-author.html author=page.author -%}
+{%- if page_author -%}
+  {%- assign avatar = page_author.avatar -%}
+  {%- assign name = page_author.name  -%}
+  {%- assign location = page_author.location -%}
+  {%- assign links = page_author.links  -%}
+  {%- assign profile_url = page_author.url | strip -%}
 {%- else -%}
   {%- assign avatar =  site.author.avatar -%}
   {%- assign name =  site.author.name | default: site.github.owner_name -%}
@@ -19,7 +20,7 @@
 {%- endcomment -%}
 {%- assign rel_me = '' -%}
 {%- if page.url == '/' -%}
-  {%- if page.author == nil or page.author.name == site.author.name -%}
+  {%- if page_author == nil or page_author.name == site.author.name -%}
     {%- assign rel_me = ' rel="me"' -%}
   {%- endif -%}
 {%- endif -%}

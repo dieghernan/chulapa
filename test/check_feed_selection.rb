@@ -46,7 +46,8 @@ Dir.mktmpdir("chulapa-feed-selection-") do |source|
       raise "JSON Feed: tags changed" unless json["items"].first.fetch("tags") == ["R & maps", "data, maps"]
       raise "JSON Feed: URL-only guest lost its identity" unless json["items"].first.fetch("authors") == [{"url" => "https://guest.example/"}]
       if enabled
-        raise "JSON Feed: empty guest inherited feed author" unless json["items"].last.fetch("authors") == []
+        # An empty author map is unset, so the entry uses the site author (#235).
+        raise "JSON Feed: empty author map did not use the site author" unless json["items"].last.fetch("authors") == [{"name" => "Author"}]
       end
       raise "JSON Feed: duplicate IDs" unless json["items"].map { |item| item.fetch("id") }.uniq.size == expected.size
       feed_bodies = { "JSON Feed" => json["items"].first.fetch("content_html") }
@@ -93,7 +94,7 @@ Dir.mktmpdir("chulapa-feed-selection-") do |source|
           raise "Atom: unnamed guest lost their profile" unless guest.at_css("uri").text == "https://guest.example/"
           if enabled
             guest = items.last.at_css("author")
-            raise "Atom: empty guest inherited the site identity" unless guest.at_css("name").text == "Guest author" && guest.at_css("uri").nil?
+            raise "Atom: empty author map did not use the site author" unless guest.at_css("name").text == "Author" && guest.at_css("uri").nil?
           end
           raise "Atom: feed date must reflect entry edits" unless channel.at_css("updated").text.start_with?("2024-01-05")
         end

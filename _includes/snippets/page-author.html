@@ -1,0 +1,14 @@
+{%- comment -%}
+  Resolve a page's or document's own author. Only the documented form counts:
+  an `author` map, such as one with a `name` or, for a guest, only a `url`. A
+  plain string or an empty map sets `page_author` to nil, so the page uses the
+  site author everywhere: the author card, the head, structured data,
+  Microformats, feeds and citations. Bibliographic names, including
+  Quarto-style strings and lists, belong in `citation.author`.
+{%- endcomment -%}
+{%- assign page_author = nil -%}
+{%- assign page_author_json = include.author | jsonify -%}
+{%- assign page_author_start = page_author_json | slice: 0 -%}
+{%- if page_author_start == '{' and page_author_json != '{}' -%}
+  {%- assign page_author = include.author -%}
+{%- endif -%}

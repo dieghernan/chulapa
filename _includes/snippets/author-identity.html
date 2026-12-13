@@ -1,4 +1,5 @@
-{%- assign identity_author = include.author -%}
+{%- include snippets/page-author.html author=include.author -%}
+{%- assign identity_author = page_author -%}
 {%- assign identity_name = identity_author.name | strip -%}
 {%- unless identity_author -%}
   {%- assign identity_author = site.author -%}

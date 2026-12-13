@@ -141,9 +141,9 @@
     <script type="application/ld+json">
       {% include snippets/person-jsonld.html author=site.author id=site_author_id site_author=true %}
     </script>
-{% if page.author %}
+{% if page_author %}
     <script type="application/ld+json">
-      {% include snippets/person-jsonld.html author=page.author id=page_author_id %}
+      {% include snippets/person-jsonld.html author=page_author id=page_author_id %}
     </script>
 {% endif %}
 {% if schema_type != 'WebSite' %}

@@ -43,7 +43,7 @@ permalink: ./atom.xml
   {%- include snippets/author-identity.html author=document.author -%}
   {%- assign entry_author_name = identity_name -%}
   {%- if entry_author_name == empty -%}
-    {%- if document.author -%}
+    {%- if page_author -%}
       {%- assign entry_author_name = "Guest author" -%}
     {%- else -%}
       {%- assign entry_author_name = "Unknown author" -%}

@@ -57,6 +57,10 @@
 
 -   Wrap an image and its `{: .caption}` paragraph in a Bootstrap figure (`.figure`, `.figure-img`, `.figure-caption`) in the `default` and `landingpage` layouts, so the caption is associated with its image and aligned to its width, including under narrow images (#235).
 
+-   Add Google Scholar tags whenever the layout shows the citation, including custom layouts that inherit `default`, instead of only for `layout: default` (#235).
+
+-   Use the site author when a page's `author` is a plain string or an empty map, so the author card, metadata, JSON-LD, Microformats, feeds and citation name the same person. An empty map no longer makes feed entries anonymous. Use `citation.author` for citation-only names (#235).
+
 -   Keep code blocks with line numbers (`linenos`) intact when the HTML is compressed. The `compress` layout no longer drops the outer `<pre>` or the markup after the inner line-number blocks (#235).
 
 -   Remove entry thumbnails in tag and category clouds, archives, simple lists and card indexes from the Tab order and the accessibility tree, so each entry has a single link through its title (#235).

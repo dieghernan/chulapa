@@ -120,6 +120,11 @@ project_links:
   For a guest author, set their own profile URL; it does not inherit the site
   author's URL.
 
+  In the development version, only an `author` map sets the page's author. A
+  plain string, such as `author: Ana`, or an empty map uses the site author for
+  the card, metadata, feeds and citation alike. To credit names that differ
+  from the byline in a citation, use `citation.author`.
+
   In the development version, the card's profile links carry `rel="me"` only
   on the home page and only for the site author, so a guest post no longer
   claims the guest's profiles as the site's identity. To verify the site with
@@ -287,7 +292,7 @@ strings also works. Plain names appear as entered.
 | Field under `citation` | Behavior and default |
 | --- | --- |
 | `type` | The visible reference defaults to `post-weblog` for Jekyll posts and `webpage` for other pages. Set `webpage` explicitly to cite a post as a standalone page. Web types and unrecognized types use `@misc` in BibTeX. `article-journal` uses `@article`. |
-| `author` | Falls back to the post author and then the site author. With no author, the visible reference starts with the title and BibTeX omits `author`. |
+| `author` | Falls back to the post author's name and then the site author's name. In the development version, a top-level `author` string or empty map uses the site author. With no author name, the visible reference starts with the title and BibTeX omits `author`. |
 | `title` | Falls back to the post title. |
 | `issued` | Falls back to the post date. In the development version, a collection document without `date` has no fallback. Use a quoted year, year and month, or full date, such as `"2022-03"`. The visible reference uses `n.d.` if the date is unavailable. BibTeX exports the year and month when available. |
 | `id` | BibTeX key. Omit it to use the post date and slug, for example `post20261111-hillshading`. Without a date, the key starts with `post-`. Use an explicit key if two entries would otherwise share a key. |
@@ -334,6 +339,9 @@ protect capitalization, and escapes unbalanced ones.
 
 Add `google-scholar: true` at the top level of the front matter of a citable
 post using `layout: default`. Keep `citation: true` or your existing citation map.
+In the development version, the tags also work in custom layouts that inherit
+`default` and show the citation. The built-in `landingpage` and `minimal`
+layouts omit both the citation and the tags.
 
 Use this switch when the post presents the work itself. For a post discussing a
 work published elsewhere, you can offer a copyable citation on its own.
