@@ -648,7 +648,7 @@
  
    &-outline {
      &-primary,
-@@ -566,99 +572,185 @@
+@@ -566,99 +572,186 @@
      &-info,
      &-warning,
      &-danger {
@@ -805,6 +805,7 @@
 +}
 +
 +body p img,
++.chulapa-figure img,
 +.hero-chulapa,
 +.hero-chulapa-image,
 +.embed-responsive {
