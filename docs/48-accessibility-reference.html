@@ -353,8 +353,10 @@ names. Neither version creates captions or transcripts. Version 2.2.0
 also provides a YouTube link when JavaScript is disabled; v2.1.0 lacks that link.
 Mermaid (available in v2.2.0, not in the v2.1.0 gem or pin) uses
 <code class="language-plaintext highlighter-rouge">accTitle</code> and <code class="language-plaintext highlighter-rouge">accDescr</code> to describe a diagram; complex content still
-needs a prose equivalent. Gallery snippets use generic image descriptions;
-individual informative photographs need descriptive custom image markup.
+needs a prose equivalent. In the development version, gallery snippets take
+image descriptions from <code class="language-plaintext highlighter-rouge">image_alts</code>, leave unlisted images empty as decorative
+and name each carousel with <code class="language-plaintext highlighter-rouge">label</code>, <code class="language-plaintext highlighter-rouge">Images</code> by default. Earlier versions use
+numbered placeholders, so informative photographs need custom image markup.
 <a href="../docs#how-to-guides">Media tasks</a> cover adding that content.</p><h2 id="resource-loading">Resource loading<a href="#resource-loading" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Resource loading</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <div class="table-responsive"><table>
 <thead>
