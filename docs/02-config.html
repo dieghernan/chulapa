@@ -703,6 +703,25 @@ Keep <code class="language-plaintext highlighter-rouge">include: [_pages]</code>
  <li>For Markdown examples and kramdown options used by articles, see
 <a href="./markdown-cheatsheet">Markdown cheatsheet</a> and
 <a href="./58-content-toc">Add a table of contents inside an article</a>.</li>
+ <li>Keep Kramdown as the Markdown processor, with GitHub-flavored input. Heading
+permalinks, tables of contents, footnotes and fenced code blocks depend on
+its HTML. A few Kramdown and Liquid options change what the theme reads:
+   <ul>
+     <li><code class="language-plaintext highlighter-rouge">auto_ids: false</code>: headings lose their <code class="language-plaintext highlighter-rouge">id</code>, so they get no permalink and
+pages show no table of contents.</li>
+     <li><code class="language-plaintext highlighter-rouge">parse_block_html: true</code>: breaks the theme’s snippet markup. To use
+Markdown inside one HTML block, give it <code class="language-plaintext highlighter-rouge">markdown="1"</code> instead.</li>
+     <li><code class="language-plaintext highlighter-rouge">input: kramdown</code>: drops fenced code blocks, so code shows as plain text.</li>
+     <li><code class="language-plaintext highlighter-rouge">math_engine</code>: keep the default, <code class="language-plaintext highlighter-rouge">mathjax</code>. With <code class="language-plaintext highlighter-rouge">nil</code>, MathJax no longer
+reads inline math.</li>
+     <li><code class="language-plaintext highlighter-rouge">liquid.strict_variables: true</code>: stops the build, since the theme’s
+includes read optional settings.</li>
+   </ul>
+   <p><code class="language-plaintext highlighter-rouge">header_links: true</code> works with the theme from the development version:
+headings keep a single permalink and table of contents entries a single
+link. The theme already adds a permalink to every content heading, so the
+option adds nothing.</p>
+ </li>
  <li>Keep the starter’s Sass and HTML output settings unless you need to change
 the build. See the <a href="https://jch.penibelst.de/">compression guide</a> for HTML
 options.</li>

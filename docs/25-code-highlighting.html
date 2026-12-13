@@ -281,7 +281,7 @@
 		</p>
 		<nav class="navbar-nav px-3 my-auto" aria-label="Sidebar table of contents">
 		 <p class="mb-2"><a class="nav-link font-weight-bold lead" href="#">Change code highlighting</a></p>
-			<ul class="nav flex-column" id="sidetoc"><li class="nav-item nav d-block"><a href="#select-the-style" class="nav-link">Select the style</a></li><li class="nav-item nav d-block"><a href="#publish-and-check" class="nav-link">Publish and check</a></li></ul>
+			<ul class="nav flex-column" id="sidetoc"><li class="nav-item nav d-block"><a href="#select-the-style" class="nav-link">Select the style</a></li><li class="nav-item nav d-block"><a href="#number-or-mark-lines" class="nav-link">Number or mark lines</a></li><li class="nav-item nav d-block"><a href="#publish-and-check" class="nav-link">Publish and check</a></li></ul>
 		</nav>   
 	</div>
 			<div class="e-content"><!-- chulapa-search-skip -->
@@ -313,7 +313,22 @@ unrelated settings; do not add a second <code class="language-plaintext highligh
   <span class="na">highlight</span><span class="pi">:</span> <span class="s">zenburn</span>
 </code></pre></div></div>
 <p>Keep your skin and other settings. <code class="language-plaintext highlighter-rouge">default</code> is the default highlighting style.
-The preview selector changes only the demo, not your site’s configuration.</p><h2 id="publish-and-check" aria-label="Publish and check">Publish and check<a href="#publish-and-check" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Publish and check</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
+The preview selector changes only the demo, not your site’s configuration.</p><h2 id="number-or-mark-lines" aria-label="Number or mark lines">Number or mark lines<a href="#number-or-mark-lines" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Number or mark lines</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
+<p>Write the block with Jekyll’s <code class="language-plaintext highlighter-rouge">highlight</code> tag and add <code class="language-plaintext highlighter-rouge">linenos</code> to number its
+lines. Add <code class="language-plaintext highlighter-rouge">mark_lines</code> to mark some of them:</p>
+<div class="language-liquid highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="cp">{%</span><span class="w"> </span><span class="nt">highlight</span><span class="w"> </span><span class="nv">python</span><span class="w"> </span><span class="nv">linenos</span><span class="w"> </span><span class="na">mark_lines</span><span class="o">=</span><span class="s2">"2 3"</span><span class="w"> </span><span class="cp">%}</span>
+total = 0
+for value in values:
+    total += value
+<span class="cp">{%</span><span class="w"> </span><span class="nt">endhighlight</span><span class="w"> </span><span class="cp">%}</span>
+</code></pre></div></div>
+<p>The numbers sit in a column beside the code, and the copy button leaves them
+out. Marked lines span the block; styles without their own marked-line color
+get a light tint. <code class="language-plaintext highlighter-rouge">mark_lines</code> requires Jekyll 4, so GitHub Pages’ built-in
+Jekyll 3.10 build ignores it. To number every fenced block instead, set
+<code class="language-plaintext highlighter-rouge">line_numbers: true</code> under <code class="language-plaintext highlighter-rouge">kramdown: syntax_highlighter_opts: block:</code> in
+<code class="language-plaintext highlighter-rouge">_config.yml</code>. See <a href="./syntax-highlighting">the highlighting previews</a> for an
+example.</p><h2 id="publish-and-check" aria-label="Publish and check">Publish and check<a href="#publish-and-check" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Publish and check</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Use <a href="./42-unpublished-changes">the publishing checklist</a> to open the updated site.
 Open a page containing a fenced code block with a language name, such as
 <code class="language-plaintext highlighter-rouge">ruby</code>. Check the code text, background and contrast, including on a narrow

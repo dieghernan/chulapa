@@ -258,7 +258,10 @@ async function setTooltip(thisbtn, tooltip, style) {
 
 function ch_copy_cliboard(i) {
   return async function () {
-    const code = document.getElementById("clipboard_code" + i).textContent;
+    const source = document.getElementById("clipboard_code" + i);
+    // With line numbers, copy only the code cell, without the gutter.
+    const codeCell = source.querySelector(".rouge-table .code pre, .rouge-table .rouge-code pre");
+    const code = (codeCell || source).textContent;
     const button = document.getElementById("clipboard_btn" + i);
     if (!button || button.disabled) return;
     const trigger = tooltipTrigger(button);
