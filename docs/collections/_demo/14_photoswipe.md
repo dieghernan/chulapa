@@ -25,11 +25,11 @@ Click an image, or focus its link and press Enter. Inside the viewer, use the
 arrow keys to change images and Escape to close it. Focus returns to the image
 you opened. On touchscreens, swipe between images and pinch to zoom.
 
-{% include_cached snippets/masonry.html internal="gallery" index_sort="basename" index_sort_asc=true index_items=6 photoswipe=true %}
+{% include_cached snippets/masonry.html internal="gallery" image_alts=site.data.gallery_alts index_sort="basename" index_sort_asc=true index_items=6 photoswipe=true %}
 
 {% raw %}
 ```liquid
-{% include_cached snippets/masonry.html internal="gallery" index_sort="basename" index_sort_asc=true index_items=6 photoswipe=true %}
+{% include_cached snippets/masonry.html internal="gallery" image_alts=site.data.gallery_alts index_sort="basename" index_sort_asc=true index_items=6 photoswipe=true %}
 ```
 {% endraw %}
 
@@ -39,11 +39,11 @@ The carousel uses a separate group. Its slide remains in place while the viewer
 is open. PhotoSwipe loads only when you open an image, respects reduced motion
 and discovers image dimensions without a Jekyll image-processing plugin.
 
-{% include_cached snippets/carousel.html internal="gallery" index_sort="basename" index_sort_asc=true index_items=3 interval=0 controls=true indicators=true photoswipe=true %}
+{% include_cached snippets/carousel.html internal="gallery" image_alts=site.data.gallery_alts label="Madrid photographs" index_sort="basename" index_sort_asc=true index_items=3 interval=0 controls=true indicators=true photoswipe=true %}
 
 {% raw %}
 ```liquid
-{% include_cached snippets/carousel.html internal="gallery" index_sort="basename" index_sort_asc=true index_items=3 interval=0 controls=true indicators=true photoswipe=true %}
+{% include_cached snippets/carousel.html internal="gallery" image_alts=site.data.gallery_alts label="Madrid photographs" index_sort="basename" index_sort_asc=true index_items=3 interval=0 controls=true indicators=true photoswipe=true %}
 ```
 {% endraw %}
 

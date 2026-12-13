@@ -626,6 +626,11 @@ Setup: [Add a photo gallery](./29-add-gallery).
 | `index_items` | `100` | Maximum images displayed. |
 | `random` | `false` | Boolean `true` shuffles at build time, overriding the sort order. |
 | `photoswipe` | `false` | Boolean `true` enables the optional viewer; see [PhotoSwipe](#photoswipe-lightbox). |
+| `image_alts` | Unset | Development version. A map from each image to its alternative text, keyed by the site-relative path of an internal image, such as `/assets/img/gallery/01-coast.jpg`, or by the URL of an external image as written in `external`. Pass it from a data file or front matter, for example `image_alts=site.data.gallery_alts`. Images without an entry get an empty alternative, as decorative images. |
+
+Describe every image that conveys information. Without `image_alts`, the
+development version gives every image an empty alternative, so screen readers
+skip it; earlier versions use numbered placeholders such as `Masonry Item #1`.
 
 **Version constraint:** applying the selected `index_sort` field to internal
 galleries and carousels is fixed in v2.2.0. It does not work
@@ -648,11 +653,11 @@ Internal-source specimen, for a configured `gallery` image group:
 
 {% raw %}
 ```liquid
-{% include_cached snippets/masonry.html internal="gallery" index_sort="basename" index_sort_asc=true index_items=5 %}
+{% include_cached snippets/masonry.html internal="gallery" image_alts=site.data.gallery_alts index_sort="basename" index_sort_asc=true index_items=5 %}
 ```
 {% endraw %}
 
-{% include_cached snippets/masonry.html internal="gallery" index_sort="basename" index_sort_asc=true index_items=5 %}
+{% include_cached snippets/masonry.html internal="gallery" image_alts=site.data.gallery_alts index_sort="basename" index_sort_asc=true index_items=5 %}
 
 ### Bootstrap carousel
 
@@ -664,6 +669,7 @@ also apply. Additional parameters:
 | `interval` | `5000` | Milliseconds between automatic slide changes. `0` disables automatic cycling. |
 | `indicators` | `false` | Boolean `true` displays slide indicators. |
 | `controls` | `false` | Boolean `true` displays previous/next controls. |
+| `label` | `Images` | Development version. Accessible name of the carousel. Give each carousel on a page its own, such as `label="Harbour photographs"`. |
 
 In v2.2.0, a multi-image slideshow has a play/pause icon button with an
 action-specific accessible name and a symbol fallback if Font Awesome is missing.
@@ -679,11 +685,11 @@ Automatic-cycling specimen, for a configured `gallery` group:
 
 {% raw %}
 ```liquid
-{% include_cached snippets/carousel.html internal="gallery" interval=2000 random=true controls=true indicators=true %}
+{% include_cached snippets/carousel.html internal="gallery" image_alts=site.data.gallery_alts label="Madrid photographs" interval=2000 random=true controls=true indicators=true %}
 ```
 {% endraw %}
 
-{% include_cached snippets/carousel.html internal="gallery" interval=2000 random=true controls=true indicators=true %}
+{% include_cached snippets/carousel.html internal="gallery" image_alts=site.data.gallery_alts label="Madrid photographs" interval=2000 random=true controls=true indicators=true %}
 
 ### PhotoSwipe lightbox
 
@@ -696,16 +702,16 @@ image lists; each gallery opens its own sequence.
 
 {% raw %}
 ```liquid
-{% include_cached snippets/masonry.html internal="gallery" photoswipe=true %}
-{% include_cached snippets/carousel.html internal="gallery" photoswipe=true controls=true interval=0 %}
+{% include_cached snippets/masonry.html internal="gallery" image_alts=site.data.gallery_alts photoswipe=true %}
+{% include_cached snippets/carousel.html internal="gallery" image_alts=site.data.gallery_alts label="Madrid photographs" photoswipe=true controls=true interval=0 %}
 ```
 {% endraw %}
 
 The viewer loads on image activation from `https://cdn.jsdelivr.net`; a Content
 Security Policy must allow its scripts and styles. It supports zoom, swipes,
 arrow keys and Escape, returns focus to the image and respects reduced motion.
-If loading fails, the link opens the original image. Gallery snippets use generic
-image descriptions; custom image markup needs descriptive alternative text.
+If loading fails, the link opens the original image. The viewer and each
+image link use the alternative text from `image_alts`.
 
 Live specimen: [PhotoSwipe demo](../demo/14-photoswipe).
 

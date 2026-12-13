@@ -29,12 +29,16 @@ want to display the same photographs only once:
 
 {% raw %}
 ```liquid
-{% include_cached snippets/carousel.html internal="gallery" index_sort="basename" index_sort_asc=true interval=0 controls=true indicators=true %}
+{% include_cached snippets/carousel.html internal="gallery" image_alts=site.data.gallery_alts label="Madrid photographs" index_sort="basename" index_sort_asc=true interval=0 controls=true indicators=true %}
 ```
 {% endraw %}
 
 This starts with manual navigation. Pass `0` without quotes to stop automatic
 cycling; pass `true` without quotes for the controls and slide indicators.
+In the development version, `image_alts` reads the photograph descriptions from
+[Describe the photographs](./29-add-gallery#describe-the-photographs), and
+`label` names the slideshow for screen readers. Give each slideshow on a page
+its own label.
 
 ## Publish and check
 

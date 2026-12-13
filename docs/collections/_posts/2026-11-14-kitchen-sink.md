@@ -303,14 +303,14 @@ opens the starter guide, and the secondary links lead to supporting material.
 Select an image to open PhotoSwipe. Use the arrow keys to browse and press
 Escape to return to the gallery.
 
-{% include_cached snippets/masonry.html internal="gallery" index_sort="basename" index_sort_asc=true index_items=3 photoswipe=true %}
+{% include_cached snippets/masonry.html internal="gallery" image_alts=site.data.gallery_alts index_sort="basename" index_sort_asc=true index_items=3 photoswipe=true %}
 
 ### Carousel
 
 Use the previous and next controls to change slides, or open a slide to zoom
 in with PhotoSwipe.
 
-{% include_cached snippets/carousel.html internal="gallery" index_sort="basename" index_sort_asc=true index_items=3 interval=0 controls=true indicators=true photoswipe=true %}
+{% include_cached snippets/carousel.html internal="gallery" image_alts=site.data.gallery_alts label="Madrid photographs" index_sort="basename" index_sort_asc=true index_items=3 interval=0 controls=true indicators=true photoswipe=true %}
 
 ## Video
 

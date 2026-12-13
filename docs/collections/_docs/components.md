@@ -82,11 +82,11 @@ Replace the path, alternative text and caption with your own. [Add an image capt
 
 ## Gallery
 
-{% include_cached snippets/masonry.html internal="gallery" index_sort="basename" index_sort_asc=true index_items=3 %}
+{% include_cached snippets/masonry.html internal="gallery" image_alts=site.data.gallery_alts index_sort="basename" index_sort_asc=true index_items=3 %}
 
 {% raw %}
 ```liquid
-{% include_cached snippets/masonry.html internal="gallery" index_sort="basename" index_sort_asc=true index_items=3 %}
+{% include_cached snippets/masonry.html internal="gallery" image_alts=site.data.gallery_alts index_sort="basename" index_sort_asc=true index_items=3 %}
 ```
 {% endraw %}
 
@@ -94,11 +94,11 @@ Replace the path, alternative text and caption with your own. [Add an image capt
 
 ## Slideshow
 
-{% include_cached snippets/carousel.html internal="gallery" index_sort="basename" index_sort_asc=true index_items=3 interval=0 controls=true indicators=true %}
+{% include_cached snippets/carousel.html internal="gallery" image_alts=site.data.gallery_alts label="Madrid photographs" index_sort="basename" index_sort_asc=true index_items=3 interval=0 controls=true indicators=true %}
 
 {% raw %}
 ```liquid
-{% include_cached snippets/carousel.html internal="gallery" index_sort="basename" index_sort_asc=true index_items=3 interval=0 controls=true indicators=true %}
+{% include_cached snippets/carousel.html internal="gallery" image_alts=site.data.gallery_alts label="Madrid photographs" index_sort="basename" index_sort_asc=true index_items=3 interval=0 controls=true indicators=true %}
 ```
 {% endraw %}
 

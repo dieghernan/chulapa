@@ -41,6 +41,8 @@
 
 -   Write a comma before the ampersand in APA citations with two authors, and keep balanced braces in BibTeX values, such as `R for {GIS}`, so they protect capitalization. Unbalanced braces are still escaped (#235).
 
+-   Describe gallery and carousel images with the `image_alts` include parameter, a map from each image's site-relative path or URL to its alternative text, for example `image_alts=site.data.gallery_alts`. Images without an entry get an empty alternative instead of a numbered placeholder such as `Masonry Item #1`. Name each carousel with `label`, `Images` by default (#235).
+
 -   Keep code blocks with line numbers (`linenos`) intact when the HTML is compressed. The `compress` layout no longer drops the outer `<pre>` or the markup after the inner line-number blocks (#235).
 
 -   Remove entry thumbnails in tag and category clouds, archives, simple lists and card indexes from the Tab order and the accessibility tree, so each entry has a single link through its title (#235).

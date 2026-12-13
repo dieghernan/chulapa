@@ -1,3 +1,10 @@
+{%- comment -%}
+  label: accessible name of the carousel, "Images" by default. Give each
+  carousel on a page its own.
+  image_alts: optional map from each image URL (external) or site-relative path
+  (internal) to its alternative text. Images without an entry get an empty
+  alternative, as decorative images.
+{%- endcomment -%}
 {%- if include.internal -%}
   {% assign sort =  include.index_sort | default: 'modified_time' %}
   {%- assign bricks = site.static_files | where: "image_col", include.internal -%}
@@ -24,7 +31,7 @@
     {% assign id = id | times: 7 %}
   {% endif %}
   {% assign id = "Carousel" | append: id %}
-<div id="{{ id }}" class="carousel slide" data-chulapa-carousel="true" role="region" aria-roledescription="carousel" aria-label="Images" data-interval="{{- interval -}}"{% if include.photoswipe == true %} data-photoswipe-gallery="carousel"{% endif %}>
+<div id="{{ id }}" class="carousel slide" data-chulapa-carousel="true" role="region" aria-roledescription="carousel" aria-label="{{ include.label | default: 'Images' | escape }}" data-interval="{{- interval -}}"{% if include.photoswipe == true %} data-photoswipe-gallery="carousel"{% endif %}>
   {% if include.indicators %}
   <ol class="carousel-indicators">
       {%- for brick in bricks limit: end -%}
@@ -44,8 +51,10 @@
     {% else %}
         <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image {{ forloop.index }} of {{ forloop.length }}" itemscope itemtype="https://schema.org/ImageObject">
     {% endif %}
-{% if include.photoswipe == true %}<a class="chulapa-photoswipe-item d-block" href="{{ brick | absolute_url | escape }}" aria-label="View image {{ forloop.index }}">{% endif %}
-	<img class="d-block mw-100 chulapa-carousel" src="{{- brick | absolute_url -}}" alt="Carousel Item #{{- forloop.index -}}" itemprop="contentUrl" >
+    {%- assign brick_alt = '' -%}
+    {%- if include.image_alts -%}{%- assign brick_alt = include.image_alts[brick] | default: '' | strip -%}{%- endif %}
+{% if include.photoswipe == true %}<a class="chulapa-photoswipe-item d-block" href="{{ brick | absolute_url | escape }}" aria-label="View image {{ forloop.index }}{% if brick_alt != '' %}: {{ brick_alt | escape }}{% endif %}">{% endif %}
+	<img class="d-block mw-100 chulapa-carousel" src="{{- brick | absolute_url -}}" alt="{{ brick_alt | escape }}" itemprop="contentUrl" >
 {% if include.photoswipe == true %}</a>{% endif %}
 	</div>  
   {%- endfor -%}

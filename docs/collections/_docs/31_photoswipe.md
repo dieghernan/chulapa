@@ -24,7 +24,7 @@ In the Markdown body of your page, find its existing gallery include and add
 
 {% raw %}
 ```liquid
-{% include_cached snippets/masonry.html internal="gallery" photoswipe=true %}
+{% include_cached snippets/masonry.html internal="gallery" image_alts=site.data.gallery_alts photoswipe=true %}
 ```
 {% endraw %}
 
@@ -32,7 +32,7 @@ For a carousel, add the same parameter to its existing include:
 
 {% raw %}
 ```liquid
-{% include_cached snippets/carousel.html internal="gallery" photoswipe=true controls=true interval=0 %}
+{% include_cached snippets/carousel.html internal="gallery" image_alts=site.data.gallery_alts label="Madrid photographs" photoswipe=true controls=true interval=0 %}
 ```
 {% endraw %}
 

@@ -56,9 +56,11 @@ Confirm that links remain distinguishable without relying only on color and
 that keyboard focus is visible. Use meaningful link text, such as “View my
 portfolio”, rather than “Click here”.
 
-Review informative photographs for descriptive alternative text. Gallery snippets
-supply generic descriptions; use [custom image markup](./17-add-image) where the
-individual photograph conveys information. Give videos a descriptive `name` and
+Review informative photographs for descriptive alternative text. In the
+development version, gallery snippets take descriptions from
+[`image_alts`](./29-add-gallery#describe-the-photographs) and give other images
+an empty alternative; earlier versions supply numbered placeholders, so use
+[custom image markup](./17-add-image) where the photograph conveys information. Give videos a descriptive `name` and
 provide captions/transcripts where needed. Give Mermaid diagrams `accTitle` and
 `accDescr` and explain complex diagrams in prose. Begin article sections with
 `##` below the page title.

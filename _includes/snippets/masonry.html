@@ -1,3 +1,8 @@
+{%- comment -%}
+  image_alts: optional map from each image URL (external) or site-relative path
+  (internal, such as /assets/img/gallery/01.jpg) to its alternative text.
+  Images without an entry get an empty alternative, as decorative images.
+{%- endcomment -%}
 {%- if include.internal -%}
   {% assign sort =  include.index_sort | default: 'modified_time' %}
   {%- assign bricks = site.static_files | where: "image_col", include.internal -%}
@@ -16,10 +21,12 @@
   {%- endif -%}
 <div class="chulapa-masonry m-2"{% if include.photoswipe == true %} data-photoswipe-gallery="masonry"{% endif %}>
   {%- for brick in bricks limit: end -%}
+  {%- assign brick_alt = '' -%}
+  {%- if include.image_alts -%}{%- assign brick_alt = include.image_alts[brick] | default: '' | strip -%}{%- endif -%}
   <div itemscope itemtype="https://schema.org/ImageObject">
-{% if include.photoswipe == true %}<a class="chulapa-photoswipe-item d-block" href="{{ brick | absolute_url | escape }}" aria-label="View image {{ forloop.index }}">{% endif %}
+{% if include.photoswipe == true %}<a class="chulapa-photoswipe-item d-block" href="{{ brick | absolute_url | escape }}" aria-label="View image {{ forloop.index }}{% if brick_alt != '' %}: {{ brick_alt | escape }}{% endif %}">{% endif %}
   <img loading="lazy" class="chulapa-masonry-brick" src="{{- brick | absolute_url -}}"
-  alt="Masonry Item #{{- forloop.index -}}" itemprop="contentUrl" >
+  alt="{{ brick_alt | escape }}" itemprop="contentUrl" >
 {% if include.photoswipe == true %}</a>{% endif %}
   </div>
   {%- endfor -%}

@@ -229,6 +229,12 @@
     "expected": "v2.2.0 only. include_cached snippets/masonry.html internal=\"gallery\" photoswipe=true; boolean Liquid include parameter, no page YAML setting or extra plugin. Default disabled, CDN assets load when an image is opened, original image links work without JavaScript. Each gallery isolated; keyboard/Escape/focus restoration and reduced motion. Also works for carousel. Verify opening/closing an image and focus restoration after publishing."
   },
   {
+    "id": "gallery-image-descriptions",
+    "doc": "29_add-gallery.md",
+    "question": "How do I give each photo in a masonry gallery and a carousel its own alt text, and name two carousels on the same page differently?",
+    "expected": "Development version only: pass image_alts to snippets/masonry.html or snippets/carousel.html, a map from each internal site-relative path (/assets/img/gallery/01.jpg) or external URL to its alt text, for example _data/gallery_alts.yml with image_alts=site.data.gallery_alts. Unlisted images get empty alt as decorative. label=\"...\" names each carousel (default Images). Include parameters, no theme YAML setting. Earlier versions use numbered placeholders; use custom image markup there."
+  },
+  {
     "id": "goatcounter-analytics",
     "doc": "02_config.md",
     "question": "How do I add GoatCounter to Chulapa? Does setting it replace Google Analytics and track localhost development? Does it use canonical URLs, and should I also insert the tracker in a custom hook?",

@@ -42,16 +42,31 @@ In the Markdown body of your post or page, add:
 
 {% raw %}
 ```liquid
-{% include_cached snippets/masonry.html internal="gallery" index_sort="basename" index_sort_asc=true %}
+{% include_cached snippets/masonry.html internal="gallery" image_alts=site.data.gallery_alts index_sort="basename" index_sort_asc=true %}
 ```
 {% endraw %}
 
 The group name must match `image_col`. These parameters belong in the include
 call, not in the settings block at the top of the page.
 
-Gallery snippets generate generic image descriptions. For photographs that need
-individual descriptions, use [image markup with descriptive alternative text](./17-add-image)
-and accompanying captions instead.
+## Describe the photographs
+
+In the development version, give each photograph that conveys information a
+description. Create `_data/gallery_alts.yml` and add one line per photograph,
+with its path in your repository, starting with `/` and without the
+`baseurl`:
+
+```yaml
+/assets/img/gallery/01-coast.jpg: Fishing boats moored along a rocky coast
+/assets/img/gallery/02-harbour.jpg: The harbour wall at low tide
+```
+
+The include above reads it through `image_alts=site.data.gallery_alts`. A
+photograph without a line gets an empty description, and screen readers skip
+it, which suits purely decorative images. Earlier versions ignore
+`image_alts` and use numbered placeholders; there, use
+[image markup with descriptive alternative text](./17-add-image) for
+photographs that need individual descriptions.
 
 ## Publish and check
 

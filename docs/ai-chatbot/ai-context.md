@@ -195,6 +195,7 @@ A gallery task answer needs BOTH the scoped defaults YAML and the Liquid invocat
 External source: assign comma-separated URLs to Liquid variable, pass external=that_variable. Internal wins if both supplied. Options: index_sort (internal only; modified_time default), index_sort_asc, index_items (100), random. Boolean random=true shuffles at build time and overrides sort; false disables, quoted "false" is truthy. Filename order: index_sort="basename" index_sort_asc=true random=false. v2.2.0 fixes selected index_sort fields in galleries/carousels (v2.1.0 misapplies them); filename-order and native-button/keyboard-indicator recipes require v2.2.0.
 Carousel uses snippets/carousel.html, same sources/order options, plus interval (5000 ms), controls/indicators (false). Example:
 {% include_cached snippets/carousel.html internal="gallery" interval=2000 controls=true indicators=true %}
+Image descriptions (development version only): image_alts=site.data.gallery_alts, a map from internal site-relative path or external URL to alt text; unlisted images get empty alt (decorative). Carousel label="..." names it (default Images); one per carousel. Earlier versions: numbered placeholders.
 ## PhotoSwipe galleries (v2.2.0)
 Source: https://dieghernan.github.io/chulapa/docs/31-photoswipe
 Source: https://dieghernan.github.io/chulapa/docs/04-layouts#photoswipe-lightbox
