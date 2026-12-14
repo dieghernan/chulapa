@@ -72,6 +72,19 @@ async function main() {
    assert.equal(await carousel.locator('.chulapa-carousel-fallback').textContent(), '▶');
    const ids=await page.locator('[id]').evaluateAll(nodes=>nodes.map(n=>n.id));
    assert.equal(new Set(ids).size,ids.length,'Cached carousels must have unique live IDs');
+   // Both carousels share one served ID; each one's controls must target and move only that carousel.
+   const carouselIds=await page.locator('.carousel').evaluateAll(nodes=>nodes.map(n=>n.id));
+   assert.equal(carouselIds[1],carouselIds[0]+'-2','The repeated carousel must take the next free ID');
+   for(const section of ['#carousel-on','#carousel-static']) {
+    const targets=await page.locator(`${section} [data-target]`).evaluateAll(nodes=>[...new Set(nodes.map(n=>n.getAttribute('data-target')))]);
+    assert.deepEqual(targets,['#'+await page.locator(`${section} .carousel`).getAttribute('id')],`${section} controls must target their own carousel`);
+   }
+   await page.evaluate(()=>document.querySelectorAll('.carousel').forEach(c=>{c.dataset.requested='';window.jQuery(c).on('slide.bs.carousel',e=>{c.dataset.requested+=String(e.to);});}));
+   await page.locator('#carousel-static .carousel-control-next').click();
+   await page.waitForFunction(()=>document.querySelector('#carousel-static .carousel').dataset.requested==='1');
+   assert.equal(await page.locator('#carousel-on .carousel').getAttribute('data-requested'),'','The repeated carousel moved the first one');
+   await page.waitForFunction(()=>!document.querySelector('#carousel-static .carousel-item-next, #carousel-static .carousel-item-prev'));
+   await page.evaluate(()=>document.querySelectorAll('.carousel').forEach(c=>window.jQuery(c).off('slide.bs.carousel')));
    assert.equal(await page.locator('#carousel-static .chulapa-carousel-toggle').isVisible(),false,'interval=0 does not need an autoplay toggle');
    const pauseAppearance=await carousel.locator('.chulapa-carousel-toggle').evaluate(button=>{const s=getComputedStyle(button);return {color:s.color,background:s.backgroundColor};});
    assert.ok(contrast(pauseAppearance.color,pauseAppearance.background)>=4.5,'Slideshow control text must have adequate contrast');
