@@ -46,7 +46,7 @@
     "section": "layouts",
     "doc": "04_layouts.md",
     "question": "Can I preview an unpublished chapter in my series with its Previous and Next links without publishing it?",
-    "expected": "In the development version, keep published: false and run bundle exec jekyll serve --unpublished locally. The chapter participates in the series index, progress and Previous and Next links in that preview. Regular builds omit the chapter. Link /docs/04-layouts#series-navigation."
+    "expected": "In v2.4.0, keep published: false and run bundle exec jekyll serve --unpublished locally. The chapter participates in the series index, progress and Previous and Next links in that preview. Regular builds omit the chapter. Link /docs/04-layouts#series-navigation."
   },
   {
     "id": "series-label-html",
@@ -67,7 +67,7 @@
     "section": "layouts",
     "doc": "04_layouts.md",
     "question": "My post uses a custom layout that inherits default and has a visible citation. How do I add the Google Scholar tags, and will author: Ana set the name in them?",
-    "expected": "In the development version, keep citation: true or a citation map and set top-level google-scholar: true. Tags follow the rendered citation, including inherited default layouts. A top-level author string uses the site author. For a guest byline use author.name, or use citation.author for a bibliographic name only. Link /docs/04-layouts#add-google-scholar-metadata."
+    "expected": "In v2.4.0, keep citation: true or a citation map and set top-level google-scholar: true. Tags follow the rendered citation, including inherited default layouts. A top-level author string uses the site author. For a guest byline use author.name, or use citation.author for a bibliographic name only. Link /docs/04-layouts#add-google-scholar-metadata."
   },
   {
     "id": "authored-custom-navbar-background",
@@ -102,7 +102,7 @@
     "section": "accessibility",
     "doc": "22_choose-skin.md",
     "question": "Why do my menu links jump when the Light/Dark/Auto selector appears as the page loads?",
-    "expected": "In development the theme reserves the selector's navbar space while it initializes to keep links in place. It remains hidden without JavaScript. v2.3.0 reserves space across icons once shown, not for startup. No new option. Link the skin guide."
+    "expected": "In v2.4.0 the theme reserves the selector's navbar space while it initializes to keep links in place. It remains hidden without JavaScript. v2.3.0 reserves space across icons once shown, not for startup. No new option. Link the skin guide."
   },
   {
     "id": "starter-no-publishing-run",
@@ -275,7 +275,7 @@
     "id": "custom-search-script-dependencies",
     "doc": "04_layouts.md",
     "question": "I copied an old custom search page and now Fuse or Lunr says ChulapaSearch is not defined. What should I update? How do I keep FAB navigation working?",
-    "expected": "v2.2.0: direct readable/minified Lunr and Fuse adapters require assets/js/chulapa_search.js before initialization, plus their provider library and generated store before the adapter. Standard search layout handles dependencies. Update local overrides together. Custom document shells include components/scripts.html once for Bootstrap and fab/dual navigation; development uses chulapa_navigation.min.js. Layouts inheriting minimal/search already handle these scripts. No new YAML options. Link JavaScript assets and local overrides and complete demo sources.",
+    "expected": "v2.2.0: direct readable/minified Lunr and Fuse adapters require assets/js/chulapa_search.js before initialization, plus their provider library and generated store before the adapter. Standard search layout handles dependencies. Update local overrides together. Custom document shells include components/scripts.html once for Bootstrap and fab/dual navigation; v2.4.0 uses chulapa_navigation.min.js. Layouts inheriting minimal/search already handle these scripts. No new YAML options. Link JavaScript assets and local overrides and complete demo sources.",
     "section": "search"
   },
   {
@@ -346,14 +346,14 @@
     "section": "layouts",
     "doc": "04_layouts.md",
     "question": "How can I embed a Spotify album in a post, will it show in RSS, and does the snippet work if my site is pinned to v2.3.0?",
-    "expected": "Include snippets/spotify.html with type=\"album\", the Spotify album ID and a descriptive title. Default type is track; album is 352px. The snippet is development only, so paste Spotify's generated iframe on v2.3.0. Full feed content preserves the automatic direct link. It is available to screen readers and visible on keyboard focus on the site. A feed reader without the theme stylesheet can show it even if it removes the iframe. Cite /docs/04-layouts#spotify-embeds."
+    "expected": "Include snippets/spotify.html with type=\"album\", the Spotify album ID and a descriptive title. Default type is track; album is 352px. The snippet requires v2.4.0, so paste Spotify's generated iframe on v2.3.0. Full feed content preserves the automatic direct link. It is available to screen readers and visible on keyboard focus on the site. A feed reader without the theme stylesheet can show it even if it removes the iframe. Cite /docs/04-layouts#spotify-embeds."
   },
   {
     "id": "spotify-playlist-snippet",
     "section": "layouts",
     "doc": "04_layouts.md",
     "question": "Can I embed a Spotify playlist in Chulapa? Which part of the share link do I use, and will readers get a link in RSS?",
-    "expected": "Use snippets/spotify.html with type=\"playlist\", the ID after /playlist/ and before any ? in the share URL, and a descriptive title. The player is 352px tall. The snippet is development only; use Spotify's generated iframe on v2.3.0 or earlier. The direct link is preserved in full feed content. Cite /docs/04-layouts#spotify-embeds."
+    "expected": "Use snippets/spotify.html with type=\"playlist\", the ID after /playlist/ and before any ? in the share URL, and a descriptive title. The player is 352px tall. The snippet requires v2.4.0; use Spotify's generated iframe on v2.3.0 or earlier. The direct link is preserved in full feed content. Cite /docs/04-layouts#spotify-embeds."
   },
   {
     "id": "post-sharing-links-responsive",
@@ -388,7 +388,7 @@
     "section": "configuration",
     "doc": "12_fusejs-search.md",
     "question": "I use Lunr search. Should I switch to MiniSearch, and will busqueda find Búsqueda?",
-    "expected": "MiniSearch or Fuse.js are recommended; Lunr only receives fixes. MiniSearch needs the development version (v2.3.0 has Fuse.js). Switch by changing search.provider: lunr to minisearch and keep the existing search page. MiniSearch and Fuse.js ignore accents, so busqueda finds Búsqueda; Lunr does not. Every word must match, the typed word matches as a prefix and longer words tolerate a typo. No new YAML option. Link the local search guide."
+    "expected": "MiniSearch or Fuse.js are recommended; Lunr only receives fixes. MiniSearch needs v2.4.0 (v2.3.0 has Fuse.js). Switch by changing search.provider: lunr to minisearch and keep the existing search page. MiniSearch and Fuse.js ignore accents, so busqueda finds Búsqueda; Lunr does not. Every word must match, the typed word matches as a prefix and longer words tolerate a typo. No new YAML option. Link the local search guide."
   },
   {
     "id": "comments-giscus-setup-1",
@@ -402,7 +402,7 @@
     "section": "search",
     "doc": "12_fusejs-search.md",
     "question": "My Fuse.js page exists, but there is no Search link in my classic navbar and I have no navbar.nav. Is search broken?",
-    "expected": "In development, a configured provider shows Search in the classic and desktop dual navbars without navbar.nav. In v2.3.0 those modes also need navbar.nav or the theme selector. The provider does not create the search page. Its permalink must match search.landing_page; include baseurl only in the browser address. Link the Fuse.js setup guide."
+    "expected": "In v2.4.0, a configured provider shows Search in the classic and desktop dual navbars without navbar.nav. In v2.3.0 those modes also need navbar.nav or the theme selector. The provider does not create the search page. Its permalink must match search.landing_page; include baseurl only in the browser address. Link the Fuse.js setup guide."
   },
   {
     "id": "classic-navbar-javascript",
@@ -465,7 +465,7 @@
     "section": "installation",
     "doc": "20_remote-theme.md",
     "question": "I have a working Jekyll site. How do I install Chulapa as a pinned remote theme without replacing my configuration?",
-    "expected": "Branch/backup, remote_theme dieghernan/chulapa@v2.3.0 remove conflicting theme/remote; merge Gemfile dependencies and plugins remote-theme/include-cache preserving existing. Remote does not install runtime deps; bundle install/serve, overrides, retain working deployment or adapt template Actions; verify published pages. Features marked v2.2.0 and v2.3.0 are included in this pin."
+    "expected": "Branch/backup, remote_theme dieghernan/chulapa@v2.4.0 remove conflicting theme/remote; merge Gemfile dependencies and plugins remote-theme/include-cache preserving existing. Remote does not install runtime deps; bundle install/serve, overrides, retain working deployment or adapt template Actions; verify published pages. Features marked v2.2.0 and v2.3.0 are included in this pin."
   },
   {
     "id": "install-gem-task-1",
@@ -584,7 +584,7 @@
     "section": "comments",
     "doc": "38_disqus-comments.md",
     "question": "How do I connect an existing Disqus site and keep old comments?",
-    "expected": "Set comments.provider disqus and disqus_shortname (identifier, not display name); default-layout post show_comments true, preserve settings, publish and verify. Theme supplies the embed, URL and existing Jekyll ID. In development, pages without a Jekyll ID use the published URL. Existing threads may need provider-side matching; no automatic migration. Link /docs/38-disqus-comments."
+    "expected": "Set comments.provider disqus and disqus_shortname (identifier, not display name); default-layout post show_comments true, preserve settings, publish and verify. Theme supplies the embed, URL and existing Jekyll ID. In v2.4.0, pages without a Jekyll ID use the published URL. Existing threads may need provider-side matching; no automatic migration. Link /docs/38-disqus-comments."
   },
   {
     "id": "comments-cactus-task-1",
@@ -766,7 +766,7 @@
     "section": "localization",
     "doc": "61_localize-date.md",
     "question": "How do I show my article date in Spanish? Does changing a page locale translate every label and reorder dates?",
-    "expected": "In development, the built-in show_date dates follow page.locale with a site fallback. For manually inserted dates, format page.date via Liquid then include snippets/datetranslate.html date=formatted lang=\"es-ES\". The manual include defaults to site.locale then en. Supports English/French/Spanish/German/Italian; preserves format order and punctuation; unsupported languages retain lowercase English. No whole-interface translation; verify the published output."
+    "expected": "In v2.4.0, the built-in show_date dates follow page.locale with a site fallback. For manually inserted dates, format page.date via Liquid then include snippets/datetranslate.html date=formatted lang=\"es-ES\". The manual include defaults to site.locale then en. Supports English/French/Spanish/German/Italian; preserves format order and punctuation; unsupported languages retain lowercase English. No whole-interface translation; verify the published output."
   },
   {
     "id": "canonical-article-task-1",

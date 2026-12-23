@@ -384,7 +384,7 @@ test('layout regressions retain their own release constraints and caller inputs'
   const caching = selectContext(context, 'Can I replace every include with include_cached?');
   assert.ok(caching.titles.includes('Layout structure and include caching'));
   assert.match(caching.text, /Pass every page-dependent input to include_cached/);
-  assert.match(caching.text, /Dev caches fixed footer\/cloud entries/);
+  assert.match(caching.text, /v2\.4\.0 caches fixed footer\/cloud entries/);
   const random = selectContext(context, 'My random article panel has only one eligible document.');
   assert.match(random.text, /singleton pool renders exactly one card/);
   const labels = selectContext(context, 'W3C says my Related posts h5 skips heading levels. Does Chulapa choose that heading?');
@@ -408,7 +408,7 @@ test('cloud setup context separates post defaults from index-page collection sco
   assert.match(selected.text, /include_collection: posts/);
   assert.match(selected.text, /#demo-topic/);
   assert.match(selected.text, /badges already linked to #demo while the cloud group was #dmo/);
-  assert.match(selected.text, /Development: copy rendered fragments/);
+  assert.match(selected.text, /v2\.4\.0: copy rendered fragments/);
   assert.match(selected.text, /Unambiguous old fragments still work/);
   assert.match(selected.text, /v2.1.0 lacks this fix/);
 });

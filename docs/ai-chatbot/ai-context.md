@@ -1,6 +1,6 @@
 # Chulapa documentation context
 
-Stable v2.3.0 (GitHub/RubyGems); pin @v2.3.0.
+Stable v2.4.0 (GitHub/RubyGems); pin @v2.4.0.
 
 llms.txt selective; acknowledge gaps. Preserve config; publish via Actions; verify live. Restart on config edits. No fetching.
 ## Overview
@@ -29,20 +29,20 @@ Navbar inputs: navbar-chulapa-bg-color (background), navbar-chulapa-text-color (
 Footer: footer-chulapa-bg-color, footer-chulapa-text-color, footer-chulapa-link-color, footer-chulapa-hover-color, footer-chulapa-icon-color, footer-chulapa-icon-hover-color.
 Headers: hero-chulapa-bg-color, hero-chulapa-text-color, landingpage-chulapa-bg-color, landingpage-chulapa-text-color.
 Other inputs: blockquote-chulapa-bg-color, blockquote-chulapa-text-color; footnote-chulapa-text-color (also captions); pre-chulapa-bg-color (highlight style can override); thead-chulapa-bg-color, thead-chulapa-text-color; pagination-chulapa-text-color, pagination-chulapa-text-hover-color, pagination-chulapa-bg-hover-color; indexcards-chulapa-border-color; chulapa-toc-bg.
-Without explicit skin/vars assignments: navbar background uses primary; footer/hero use navbar background; landing page uses hero background; derived text: 4.5:1 (dev). vars overrides skin assignments; Autothemer fills undefined values. A palette value such as blue need not change an explicitly assigned primary; prefer semantic primary/danger/body-bg.
+Without explicit skin/vars assignments: navbar background uses primary; footer/hero use navbar background; landing page uses hero background; derived text: 4.5:1 (v2.4.0). vars overrides skin assignments; Autothemer fills undefined values. A palette value such as blue need not change an explicitly assigned primary; prefer semantic primary/danger/body-bg.
 Calculated helpers navbar-chulapa-text-contrast, footer-chulapa-text-contrast, landingpage-card-bg and cactus-btn-text cannot be overridden through vars; use exposed variables or custom CSS.
 Quote hex colors (# otherwise starts a YAML comment), sizes with Sass units and font lists. Boolean switches use unquoted true/false.
 Selected Bootstrap inputs: primary, secondary, success, info, warning, danger, light, dark; body-bg, body-color, link-color, link-hover-color, text-muted (also default index-card border); font-family-base, headings-font-family, font-family-monospace; font-size-base (1rem), line-height-base (unitless 1.5), headings-color, border-radius, carousel-control-color, carousel-indicator-active-bg. enable-rounded: false removes rounding; enable-responsive-font-sizes: true enables responsive sizes.
 
 ## Remote-theme installation
 Source: https://dieghernan.github.io/chulapa/docs/20-remote-theme
-Existing working Jekyll site: branch/backup; set remote_theme: dieghernan/chulapa@v2.3.0, remove conflicting theme/remote_theme entries. Unpinned dieghernan/chulapa follows main. Merge required runtime dependencies into Gemfile; enable jekyll-remote-theme and jekyll-include-cache in Gemfile/plugins. A remote theme downloads files, not dependencies; consult gemspec/example Gemfile for custom builds. Run bundle install. Retain a working deployment or adapt Chulapa 101's GitHub Actions workflow to branch/source/dependencies.
+Existing working Jekyll site: branch/backup; set remote_theme: dieghernan/chulapa@v2.4.0, remove conflicting theme/remote_theme entries. Unpinned dieghernan/chulapa follows main. Merge required runtime dependencies into Gemfile; enable jekyll-remote-theme and jekyll-include-cache in Gemfile/plugins. A remote theme downloads files, not dependencies; consult gemspec/example Gemfile for custom builds. Run bundle install. Retain a working deployment or adapt Chulapa 101's GitHub Actions workflow to branch/source/dependencies.
 ## Gem-theme installation
 Source: https://dieghernan.github.io/chulapa/docs/21-gem-theme
 Add gem "chulapa-jekyll" to Gemfile; bundle install; set theme: chulapa-jekyll in _config.yml; remove remote_theme and unused remote-theme plugin/dependency. Enable jekyll-include-cache in plugins. bundle update chulapa-jekyll updates theme/dependencies within existing constraints. Preview with bundle exec jekyll serve. Local matching files override theme files; review/merge them during upgrades. Unknown include_cached: install/enable jekyll-include-cache and restart build.
 ## Migrating an existing Jekyll site
 Source: https://dieghernan.github.io/chulapa/docs/07-migration
-Branch/backup; record URLs. Preserve url/baseurl/permalink/domain. Pin remote_theme: dieghernan/chulapa@v2.3.0; remove conflicting theme settings. Install jekyll-remote-theme and jekyll-include-cache in Gemfile AND enable both in existing plugins; bundle install. Local _layouts/, _includes/ and assets/ override theme paths: _layouts/default.html wins; adapt useful files, prefer hooks, no blanket deletion. Old layout: post is NOT a built-in layout; replace it in existing posts:
+Branch/backup; record URLs. Preserve url/baseurl/permalink/domain. Pin remote_theme: dieghernan/chulapa@v2.4.0; remove conflicting theme settings. Install jekyll-remote-theme and jekyll-include-cache in Gemfile AND enable both in existing plugins; bundle install. Local _layouts/, _includes/ and assets/ override theme paths: _layouts/default.html wins; adapt useful files, prefer hooks, no blanket deletion. Old layout: post is NOT a built-in layout; replace it in existing posts:
 ```yaml
 layout: default
 header_type: post
@@ -104,7 +104,7 @@ Retain indentation/entries; no duplicate navbar or repository prefix. Commit bot
 Sources: https://dieghernan.github.io/chulapa/docs/02-config
 https://dieghernan.github.io/chulapa/docs/14-site-details
 Edit existing _config.yml; preserve unrelated fields and restart local Jekyll. Rename with title/description/author.name; keep url/baseurl/repository/permalinks. Chulapa 101 home heading uses index.html title; keep filename. Check browser title/heading. Page authors/footer.copyright stay separate; description is metadata.
-url: origin; baseurl: /repository or ""; repository: owner/repo; locale: HTML language. author: name/url/avatar/location/links; url absolute or /about/ via url/baseurl. Guest maps use their own URLs and links. Dev: string or empty map uses site author.
+url: origin; baseurl: /repository or ""; repository: owner/repo; locale: HTML language. author: name/url/avatar/location/links; url absolute or /about/ via url/baseurl. Guest maps use their own URLs and links. v2.4.0: string or empty map uses site author.
 ## Publisher, analytics and icon configuration
 Source: https://dieghernan.github.io/chulapa/docs/02-config
 v2.3.0 JSON-LD: site author URL=home via url/baseurl, no About. Guest: author.url, sorted HTTP(S) links, else page-local ID. sameAs: profiles; no inherited guest avatar/location. Publisher separate.
@@ -139,7 +139,7 @@ chulapa-skin-dark:
   skin: gitdev-dark
   highlight: github.dark
 ```
-Copy shared vars. Omitted dark highlight inherits light, then default. classic/fab/dual works without menu links. Blank dark disables; Light defaults, Auto follows system. Same-origin persistence; without storage, page only. No JS/blocked inline: Light, selector hidden. theme-color uses vars.primary or browser; keep custom tags. Custom CSS overrides both; check widgets/images/diagrams. Incomplete CSS pair: Light initially, prior appearance later; mode persists. v2.3.0 fixes icon widths; dev reserves startup space and adjusts some navbar font fallbacks.
+Copy shared vars. Omitted dark highlight inherits light, then default. classic/fab/dual works without menu links. Blank dark disables; Light defaults, Auto follows system. Same-origin persistence; without storage, page only. No JS/blocked inline: Light, selector hidden. theme-color uses vars.primary or browser; keep custom tags. Custom CSS overrides both; check widgets/images/diagrams. Incomplete CSS pair: Light initially, prior appearance later; mode persists. v2.3.0 fixes icon widths; v2.4.0 reserves startup space and adjusts some navbar font fallbacks.
 Font imports remain. Google Fonts failure falls back; switching needs complete skin/highlighter CSS. Other import errors do not recover. Replacement CSS keeps its completion marker. Not v2.1.0. Demo selector is illustrative only.
 ## Changing skins and colors
 Source: https://dieghernan.github.io/chulapa/docs/22-choose-skin
@@ -178,7 +178,7 @@ Named skins: academia,cerulean,litera,pulse,butterfly,butterfly-dark,butterfly-d
 auto/none special; current not a skin.
 cerulean/litera/pulse since 2.2.0: original Bootswatch 4.6.2 palettes/typography/components and contrast limits. Not included in AA adjustments. vars override. /docs/23-change-color#original-bootswatch-skins.
 ## Layouts
-Series (v2.3.0): site series maps IDs to labels, optional part_label (Part) and index_label (Series index). Trusted labels render Markdown/HTML; accessible names and JSON-LD use plain text. Page series: {id, order} list with integer orders. First valid order per ID wins; ties sort by URL. Include snippets/series-chapters.html for 2+ chapters. Dev: jekyll serve --unpublished includes published: false in series navigation; regular builds omit them. JSON-LD membership includes home and single chapters. /docs/04-layouts#series-navigation
+Series (v2.3.0): site series maps IDs to labels, optional part_label (Part) and index_label (Series index). Trusted labels render Markdown/HTML; accessible names and JSON-LD use plain text. Page series: {id, order} list with integer orders. First valid order per ID wins; ties sort by URL. Include snippets/series-chapters.html for 2+ chapters. v2.4.0: jekyll serve --unpublished includes published: false in series navigation; regular builds omit them. JSON-LD membership includes home and single chapters. /docs/04-layouts#series-navigation
 Source: https://dieghernan.github.io/chulapa/docs/04-layouts
 Default layout: posts, pages and collections. Set options in front matter or defaults.
 ## Post citations (v2.3.0)
@@ -230,10 +230,10 @@ Source: https://dieghernan.github.io/chulapa/docs/04-layouts#archive
 Source: https://dieghernan.github.io/chulapa/docs/04-layouts#index-category
 landingpage: default options plus landingpage-chulapa-bg-color/landingpage-chulapa-text-color under chulapa-skin.vars.
 minimal: content between navbar/footer, headerless unless show_header: true plus header_type base/post/hero/image/splash; header_img image. default/landingpage use header_type: none to hide header.
-archive: collection docs by date; include_collection: posts,demo (no underscores/spaces), unset all; include_missdates: true adds undated docs last, in an "Undated" group (#NA). Dev: undated collection docs (Jekyll assigns build time) show no date (not the build date) in listings, cards, clouds/related/random cards (these list them after dated), header (show_date: only last_modified_at), article:published_time and JSON-LD datePublished; citations use n.d. cloudtag/cloudcategory list tagged/categorized collection documents; see cloud setup below.
+archive: collection docs by date; include_collection: posts,demo (no underscores/spaces), unset all; include_missdates: true adds undated docs last, in an "Undated" group (#NA). v2.4.0: undated collection docs (Jekyll assigns build time) show no date (not the build date) in listings, cards, clouds/related/random cards (these list them after dated), header (show_date: only last_modified_at), article:published_time and JSON-LD datePublished; citations use n.d. cloudtag/cloudcategory list tagged/categorized collection documents; see cloud setup below.
 indexcategory: document cards; index_sort default name, descending; index_sort_asc: true ascending; index_items default 10.
 v2.3.0: show_author:false keeps hidden h-card p-author and listing authors. Visible cards wrap names; details go below on mobile. Atom profiles: own author.url or first HTTP(S) link. Guests never inherit site identity. Unnamed guests: Guest author; missing site name: Unknown author. RSS: dc:creator for known names. /docs/56-publish-feeds.
-Flags: show_author, show_date (published/modified), show_categories/show_tags, show_breadcrumb (skip blank URLs). show_sociallinks: X/Bluesky (FA5 text); Facebook/WhatsApp/LinkedIn from 576px. show_bottomnavs: page.previous/page.next. Dev links use CSS ellipsis.
+Flags: show_author, show_date (published/modified), show_categories/show_tags, show_breadcrumb (skip blank URLs). show_sociallinks: X/Bluesky (FA5 text); Facebook/WhatsApp/LinkedIn from 576px. show_bottomnavs: page.previous/page.next. v2.4.0 links use CSS ellipsis.
 Merge in page front matter; keep layout/title/lists:
 ```yaml
 show_breadcrumb: true
@@ -263,7 +263,7 @@ search:
 Page front matter: layout: search, title: Search, permalink: /find. Public path /my-blog/find; NEVER /my-blog/find in landing_page/permalink. v2.3.0 classic/desktop dual Search link needs navbar.nav or theme selector; v2.4.0 shows it with the provider alone.
 Local indexes combine site.pages and site.documents at build time; include_on_search: false: document front matter/defaults.values, NEVER inside search; excludes pages; search.maxwords default 30 content words/document. Legacy lunr_maxwords, simplesearch_maxwords, fusejs_maxwords take precedence over shared maxwords. search.show_attrib: false hides local attribution; search.algolia_logo is separate (check plan requirements).
 Algolia uses an uploaded index; include_on_search only ranks; exclude with algolia.files_to_exclude. Docs use Algolia; upload recipe below. Google: google_cse_id for a configured engine; build/local exclusions do not control its crawler.
-Dev: MiniSearch/Fuse/Lunr share /assets/search.json (no dates/series panel; skips untitled or robots: noindex pages) and assets/js/chulapa_search.js; library loads from jsDelivr with SRI on first search (network; retries). MiniSearch/Fuse: every word must match, prefix, typo from 5 letters, accents ignored; Lunr: any word. Search page: max 50, ?q= links; other boxes (404): 8 + See all results. Copied pages: search/local.html mode="page" + chulapa_search.js.
+v2.4.0: MiniSearch/Fuse/Lunr share /assets/search.json (no dates/series panel; skips untitled or robots: noindex pages) and assets/js/chulapa_search.js; library loads from jsDelivr with SRI on first search (network; retries). MiniSearch/Fuse: every word must match, prefix, typo from 5 letters, accents ignored; Lunr: any word. Search page: max 50, ?q= links; other boxes (404): 8 + See all results. Copied pages: search/local.html mode="page" + chulapa_search.js.
 v2.3.0: Fuse 7.5 modules; scores/order may change. Copied adapters: type="module", no fuse.min.js tag; not file://.
 ## Comments
 Source: https://dieghernan.github.io/chulapa/docs/02-config#comments
@@ -279,16 +279,16 @@ comments:
 Existing post front matter: show_comments: true. Giscus has NO website_id configuration field (that belongs to Welcomments). Publish; check the interface on the article and the selected Discussions repository.
 ## Disqus comments
 Source: https://dieghernan.github.io/chulapa/docs/38-disqus-comments
-comments.provider: disqus; use registered comments.disqus_shortname and enable show_comments on the post. Dev: pages without a Jekyll ID use their URL.
+comments.provider: disqus; use registered comments.disqus_shortname and enable show_comments on the post. v2.4.0: pages without a Jekyll ID use their URL.
 ## Cactus comments
 Source: https://dieghernan.github.io/chulapa/docs/39-cactus-comments
-comments.provider: cactus; comments.cactus_shortname is the registered site name. Hosted Matrix only; no homeserver option. Dev fixes IDs: include.pageurl | url_encode | replace: '_', '%5F'. v2.1.0 needs local override. Changes may detach threads: verify/migrate; retain valid local mappings.
+comments.provider: cactus; comments.cactus_shortname is the registered site name. Hosted Matrix only; no homeserver option. v2.4.0 fixes IDs: include.pageurl | url_encode | replace: '_', '%5F'. v2.1.0 needs local override. Changes may detach threads: verify/migrate; retain valid local mappings.
 ## Welcomments comments
 Source: https://dieghernan.github.io/chulapa/docs/40-welcomments-comments
-comments.provider: welcomments; comments.website_id belongs ONLY to this provider. Deliver _data/welcomments/ plus rebuild; keep theme templates. Dev permalink includes baseurl; v2.1.0 needs page.url | absolute_url | escape locally. Review overrides and existing post slug/thread mapping.
+comments.provider: welcomments; comments.website_id belongs ONLY to this provider. Deliver _data/welcomments/ plus rebuild; keep theme templates. v2.4.0 permalink includes baseurl; v2.1.0 needs page.url | absolute_url | escape locally. Review overrides and existing post slug/thread mapping.
 ## Cusdis comments
 Source: https://dieghernan.github.io/chulapa/docs/41-cusdis-comments
-comments.provider: cusdis; comments.cusdis_app_id and HTTPS comments.cusdis_host for an existing deployment. Upstream archived; original hosting unavailable (default cusdis.com). Dev: pages without Jekyll IDs use their URLs. Check old threads.
+comments.provider: cusdis; comments.cusdis_app_id and HTTPS comments.cusdis_host for an existing deployment. Upstream archived; original hosting unavailable (default cusdis.com). v2.4.0: pages without Jekyll IDs use their URLs. Check old threads.
 
 ## Navbar and footer
 Sources: https://dieghernan.github.io/chulapa/docs/02-config#navbar
@@ -384,7 +384,7 @@ defaults:
       include_on_feed: true
 ```
 v2.3.0 adds JSON Feed 1.1 at /feed.json and /subscribe/, a browser preview linking Atom, RSS and JSON Feed. Addresses are relative to baseurl.
-Exclude one post: include_on_feed: false in its front matter overrides true defaults; no plugin needed. Posts get filename dates; explicitly date collections for Jekyll 3/4 consistency. Dev: an undated document joins feeds only with last_modified_at (its feed date; no publication date).
+Exclude one post: include_on_feed: false in its front matter overrides true defaults; no plugin needed. Posts get filename dates; explicitly date collections for Jekyll 3/4 consistency. v2.4.0: an undated document joins feeds only with last_modified_at (its feed date; no publication date).
 Collection 404: output: true inside that collection's existing _config.yml collections mapping; preserve settings. Feed opt-in does not publish articles; build/publish does. Opening the URL only verifies publication. Publish/check feeds with baseurl in a reader; follow recent links. Empty feed: check include_on_feed/date, specific defaults/latest build.
 ## Feed coexistence
 Source: https://dieghernan.github.io/chulapa/docs/57-jekyll-feed
@@ -399,9 +399,9 @@ Hooks (minimal/search too): _includes/custom/custom_head_before_css.html before 
 ## Layout structure and include caching
 Source: https://dieghernan.github.io/chulapa/docs/04-layouts#layout-structure-and-components
 Source: https://dieghernan.github.io/chulapa/docs/04-layouts#javascript-assets-and-local-overrides
-jekyll-include-cache required. Dev caches fixed footer/cloud entries; comments retain page-specific inputs in footer.html. Pass every page-dependent input to include_cached; use ordinary include for caller-assigning helpers (canonical URL/language) and hooks reading page context. Never blanket-replace includes.
-Hierarchy: compress -> minimal -> default/landingpage; archive/cloudtag/cloudcategory/indexcategory inherit default; search standalone. Development refactoring only: collection indexes share components/collection-documents; related/random share components/recommendations (internal renderers, not settings).
-Custom shells load components/scripts.html once: jQuery Slim 3.5.1/Popper 1.16.1/Bootstrap 4.6.2 (v2.3.0), fab/dual chulapa_navigation.js once. Minimal also loads chulapa_script.js. Dev uses .min.js for both shared scripts. Custom Lunr/Fuse adapters need assets/js/chulapa_search.js, provider library and generated store before adapter. Review overrides.
+jekyll-include-cache required. v2.4.0 caches fixed footer/cloud entries; comments retain page-specific inputs in footer.html. Pass every page-dependent input to include_cached; use ordinary include for caller-assigning helpers (canonical URL/language) and hooks reading page context. Never blanket-replace includes.
+Hierarchy: compress -> minimal -> default/landingpage; archive/cloudtag/cloudcategory/indexcategory inherit default; search standalone. v2.4.0: collection indexes share components/collection-documents; related/random share components/recommendations (internal renderers, not settings).
+Custom shells load components/scripts.html once: jQuery Slim 3.5.1/Popper 1.16.1/Bootstrap 4.6.2 (v2.3.0), fab/dual chulapa_navigation.js once. Minimal also loads chulapa_script.js. v2.4.0 uses .min.js for both shared scripts. Custom Lunr/Fuse adapters need assets/js/chulapa_search.js, provider library and generated store before adapter. Review overrides.
 ## Markdown formatting
 Source: https://dieghernan.github.io/chulapa/docs/markdown-cheatsheet
 **bold**, _italic_, ~~strikethrough~~; blank-line paragraphs; #..###### headings; [label](URL), ![alt](URL), > blockquote; - bullets, 1. ordered list; backtick inline code, language-labelled fences (js/ruby/html/yaml). Pipe tables use separator rows; colons align columns. Sample kramdown GFM differs from some extensions requiring kramdown.input: Kramdown; check generated output.
@@ -430,10 +430,10 @@ Style names include github, github.dark, dracula, monokai, solarized.dark, solar
 ## Localized dates
 Source: https://dieghernan.github.io/chulapa/docs/61-localize-date
 Source: https://dieghernan.github.io/chulapa/docs/04-layouts#localization-of-dates
-locale sets HTML language and dev show_date language. Manual datetranslate accepts English-formatted dates; lang defaults to site.locale:
+locale sets HTML language and v2.4.0 show_date language. Manual datetranslate accepts English-formatted dates; lang defaults to site.locale:
 {% assign formatted = page.date | date: "%A %d, %B %Y" %}
 {% include snippets/datetranslate.html date=formatted lang="es-ES" %}
-English/French/Spanish/German/Italian; others keep English (dev: as typed; de capitalized). Format controls order/punctuation. search.label/related_label/random_label configurable; some UI stays English.
+English/French/Spanish/German/Italian; others keep English (v2.4.0: as typed; de capitalized). Format controls order/punctuation. search.label/related_label/random_label configurable; some UI stays English.
 ## Additional navigation and community questions
 Source: https://dieghernan.github.io/chulapa/docs/02-config
 robots.txt/noindex/sitemap: false are not access control. Privacy needs hosting auth or not publishing.
@@ -453,7 +453,7 @@ Demo: https://dieghernan.github.io/chulapa/demo/13-mermaid
 Source: https://dieghernan.github.io/chulapa/docs/04-layouts#copying-code
 Mermaid defaults disabled. Set mermaid: true (YAML boolean, page/defaults), then fenced mermaid block; show setup YAML and diagram in separate code blocks (never nested triple fences). Minimal-derived layouts supported, search does not show content; no plugin.
 Mermaid 12.1.0 from jsDelivr only on enabled pages containing diagrams; ES2024/modules required, Safari 17.4+. Strict mode disables clicks/encodes HTML labels; accTitle/accDescr describe diagrams, wide diagrams scroll. On CDN/render failure original source remains visible on the page, not stored on CDN (library only). Absent from v2.1.0 gem/pin.
-Clipboard: HTTPS or localhost plus Clipboard API permission. Dev buttons await write/report failure without clearing first. Rendered Mermaid has no copy button.
+Clipboard: HTTPS or localhost plus Clipboard API permission. v2.4.0 buttons await write/report failure without clearing first. Rendered Mermaid has no copy button.
 ## Starter examples
 Sources: https://dieghernan.github.io/chulapa/docs/08-starter-examples
 https://dieghernan.github.io/chulapa/docs/09-run-starter
@@ -463,7 +463,7 @@ Demo paths: /demo/starter-personal-blog, /demo/starter-technical-blog, /demo/sta
 Source: https://dieghernan.github.io/chulapa/docs/06-accessibility-performance
 Source: https://dieghernan.github.io/chulapa/docs/48-accessibility-reference
 v2.2.0; absent from v2.1.0 gem/pin. Skip link first Tab stop. Floating fab/dual uses button: Enter/Space opens/focuses first link, Escape closes/returns focus, closed links outside Tab order. Sidebar TOC is not modal/no focus trap: closed inert/aria-hidden excludes offscreen controls; Escape from trigger/panel and button/overlay close return trigger focus; 44px minimum controls. Existing open-panel Tab order preserved.
-Visible focus/permalinks (dev: heading permalinks need no JS; {:.no_anchor} skips), underlined prose links, reduced-motion navigation/icon transitions. Navbar current destinations aria-current="page"; dropdown and carousel navigation native Enter/Space buttons. List/local search headings h2; tag/category h2/h3; archives year h2, month h3, entry h4. Without show_author, spacing remains without empty aside.
+Visible focus/permalinks (v2.4.0: heading permalinks need no JS; {:.no_anchor} skips), underlined prose links, reduced-motion navigation/icon transitions. Navbar current destinations aria-current="page"; dropdown and carousel navigation native Enter/Space buttons. List/local search headings h2; tag/category h2/h3; archives year h2, month h3, entry h4. Without show_author, spacing remains without empty aside.
 Search landmarks: Lunr, Fuse, Simple-Jekyll-Search, Google. Lunr/Fuse polite result count, clear status on cleared query, paragraph for no results, no focus movement. Welcomments labels field, aria-describedby links Markdown help, paragraph config warnings. No new YAML or WCAG certification.
 Carousel: >1 slide and positive interval with Bootstrap yields play/pause icon button (accessible action name, symbol fallback). interval=0 disables cycling/hides button. Reduced motion starts paused; keyboard/pointer slide/navigation stops until explicit start; hover temporarily pauses on hover-capable devices. Enabling reduced motion stops rotation; disabling does not restart; explicit start allowed. Named indicators (24px minimum), current state, Enter/Space. aria-live=polite stopped/off running.
 Carousel include owns deferred ES module assets/js/chulapa_carousel.js; repeated/cached includes share one fetch/execution, including custom layouts. Custom shells still need Bootstrap via components/scripts.html before closing body; standard layouts provide it. Missing dependencies leave motion off, no new option.
@@ -484,7 +484,7 @@ https://dieghernan.github.io/chulapa/docs/04-layouts#copying-code
 Local Lunr/Fuse search: index once, two-character highlighting, 150 ms debounce; Enter searches immediately without reload, clearing query clears results; ranking/providers unchanged.
 Deferred YouTube uses youtube-nocookie.com on click (not player API at load); keyboard/repeated activation supported, noscript original-video link, autoplay browser-dependent; nolazy preserved.
 Native code-copy/feedback needs no jQuery/Bootstrap (graphical tooltips do); legacy clipboard handles code outside maincontent without clearing clipboard.
-Floating navigation works on search pages; Cusdis resize only its own iframe, finite nonnegative heights. Empty-sitemap 404 falls back to baseurl-aware home. Dev only; no new YAML.
+Floating navigation works on search pages; Cusdis resize only its own iframe, finite nonnegative heights. Empty-sitemap 404 falls back to baseurl-aware home. v2.4.0; no new YAML.
 ## Documentation assistant session state
 Source: https://dieghernan.github.io/chulapa/blog/20261009_building-a-documentation-chatbot
 Documentation-site extension, not packaged theme. sessionStorage keeps recent messages/draft for current tab/session, including reload. Same-tab widget links close panel without deleting history/draft; modified/new-tab activation keeps original panel open. Clear chat resets them. Only the current question reaches the model; include details in each question.
@@ -507,7 +507,7 @@ defaults:
     values: {cloudtag_url: /tags/, cloudcategory_url: /categories/, show_tags: true, show_categories: true}
 ```
 These defaults affect posts, not cloud pages; omit repo prefix (baseurl is added). Other collections need matching scope/page and output: true; standalone pages are excluded. v2.2.0 cloud entries with show_date: false hide date/calendar/separator but retain reading time; v2.1.0 lacks this fix.
-In v2.1.0 badges already linked to #demo while the cloud group was #dmo. v2.2.0–v2.3.0 fixed it and used #demo-topic for "demo topic". Development: copy rendered fragments; spaces and hyphens are distinct. Unambiguous old fragments still work.
+In v2.1.0 badges already linked to #demo while the cloud group was #dmo. v2.2.0–v2.3.0 fixed it and used #demo-topic for "demo topic". v2.4.0: copy rendered fragments; spaces and hyphens are distinct. Unambiguous old fragments still work.
 ## Correct file and option scopes
 Source: https://dieghernan.github.io/chulapa/docs/04-layouts#options
 Source: https://dieghernan.github.io/chulapa/docs/04-layouts#a-note-on-defaults
