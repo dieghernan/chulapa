@@ -19,7 +19,7 @@ weekday names into Spanish, French, German or Italian. English is the fallback.
 This task changes the date text you insert. It does not change the stored date,
 translate the article or replace every date elsewhere on the website.
 
-In the development version, the dates shown by `show_date` follow the page's
+In v2.4.0, the dates shown by `show_date` follow the page's
 `locale` when set. Otherwise they use the site locale. The manual include below
 uses its own `lang` parameter or the site locale.
 
@@ -42,7 +42,7 @@ translation does not rearrange them or capitalize the names.
 
 For another supported language, replace `es-ES` with `fr`, `de` or `it`.
 An unsupported language retains the English names; it does not fetch a
-translation service. In the development version, English names keep the case
+translation service. In v2.4.0, English names keep the case
 of the formatted date and German names are capitalized. v2.3.0 and earlier show
 every name in lowercase.
 

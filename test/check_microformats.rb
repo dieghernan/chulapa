@@ -56,7 +56,7 @@ Dir.mktmpdir("chulapa-microformats-") do |source|
         next
       end
       check(doc.css(".h-entry").size == 1, "Entry count: #{name}")
-      check(doc.css(".h-entry footer, .h-entry nav[aria-label='primary-navigation']").empty?, "Site chrome inside entry: #{name}")
+      check(doc.css(".h-entry footer, .h-entry nav[aria-label='Primary navigation']").empty?, "Site chrome inside entry: #{name}")
       if name == "own-entry"
         check(doc.at_css(".h-entry .p-name").text == "Custom title", "Custom entry title lost")
         check(doc.at_css(".e-content").text == "Custom content", "Custom content lost")
@@ -141,6 +141,7 @@ Dir.mktmpdir("chulapa-featured-") do |source|
         check(photo["src"] == expected, "Featured image URL: #{name}")
         check(html.match?(/^ *<img class="u-photo u-featured d-none"[^\n]+>\r?$/), "Featured image must occupy its own HTML line: #{name}")
         check(html.match?(/^\s*<main class="d-flex flex-column flex-fill">/), "Main opening must retain its own HTML line: #{name}")
+        check(photo["loading"] == "lazy", "Hidden featured image must not download: #{name}")
         check(photo["alt"] == alt, "Featured image alt: #{name}: #{photo['alt'].inspect}")
         check(photo["class"].split.include?("u-photo") && photo["class"].split.include?("d-none"), "Featured image classes: #{name}")
         check(photo.parent["class"].split.include?("h-entry"), "Featured image outside entry: #{name}")

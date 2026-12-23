@@ -53,7 +53,7 @@ threads too; the theme supplies page identifiers automatically, so a change of
 theme or provider may require service-side thread matching. Comments do not
 migrate automatically between providers.
 
-In the development version, an ordinary page without a Jekyll page ID uses its
+In v2.4.0, an ordinary page without a Jekyll page ID uses its
 published URL as the discussion ID. Posts with a Jekyll ID retain it. If two
 older pages shared a blank ID, check those threads in your Cusdis service when
 upgrading.

@@ -33,7 +33,7 @@ your photograph. Keep `relative_url` for a repository-based site. The caption is
 visible to readers; it does not replace the alternative text in square brackets.
 Keep a blank line before the caption and no blank line between it and `{: .caption}`.
 
-In the development version, the `default` and `landingpage` layouts turn an
+In v2.4.0, the `default` and `landingpage` layouts turn an
 image alone in its paragraph, optionally linked, and the caption right after it
 into a Bootstrap figure (`.figure`, `.figure-img` and `.figure-caption`). The
 caption is then associated with its image, starts at the

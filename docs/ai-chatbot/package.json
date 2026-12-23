@@ -10,7 +10,7 @@
   "dependencies": {
     "dompurify": "3.5.0",
     "marked": "18.1.0",
-    "parse5": "8.0.1"
+    "parse5": "8.1.1"
   },
   "devDependencies": {
     "esbuild": "0.28.2",

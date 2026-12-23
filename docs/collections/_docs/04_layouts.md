@@ -105,13 +105,13 @@ project_links:
 ---
 ```
 - `show_date`: Display the publication date and the last modified date,
-  if provided. In the development version, a blank `last_modified_at` displays
+  if provided. In v2.4.0, a blank `last_modified_at` displays
   the publication date alone. A collection document without `date` displays
   only its `last_modified_at`, or no date. The date labels use the page
   `locale` when set.
 - `show_sociallinks`: Display sharing links for X and Bluesky. Facebook,
-  WhatsApp and LinkedIn also appear at widths of 576 px and above. In the
-  development version, the Bluesky link displays its name as text with Font
+  WhatsApp and LinkedIn also appear at widths of 576 px and above. In v2.4.0,
+  the Bluesky link displays its name as text with Font
   Awesome 5.
 - `show_author`: Set it to `true` to display the page author. It uses the site
   [author settings](https://dieghernan.github.io/chulapa/docs/02-config) unless
@@ -120,12 +120,12 @@ project_links:
   For a guest author, set their own profile URL; it does not inherit the site
   author's URL.
 
-  In the development version, only an `author` map sets the page's author. A
+  In v2.4.0, only an `author` map sets the page's author. A
   plain string, such as `author: Ana`, or an empty map uses the site author for
   the card, metadata, feeds and citation alike. To credit names that differ
   from the byline in a citation, use `citation.author`.
 
-  In the development version, the card's profile links carry `rel="me"` only
+  In v2.4.0, the card's profile links carry `rel="me"` only
   on the home page and only for the site author, so a guest post no longer
   claims the guest's profiles as the site's identity. To verify the site with
   a service such as Mastodon, show the site author's card on the home page
@@ -167,7 +167,7 @@ visible section with JavaScript, while preserving the sidebar's Tab order.
 Their links also work without JavaScript.
 
 Each article heading with an ID shows a link icon you can copy to share that
-section. In the development version, the theme adds these links when the site
+section. In v2.4.0, the theme adds these links when the site
 is built, so they also work without JavaScript; v2.3.0 and earlier add them
 with JavaScript. To omit the link from one heading, place this attribute
 immediately below it:
@@ -180,7 +180,7 @@ immediately below it:
 Combine it with `.no_toc` as `{:.no_toc .no_anchor}` to also omit the heading
 from the tables of contents.
 
-In the development version, the `default` and `landingpage` layouts wrap each
+In v2.4.0, the `default` and `landingpage` layouts wrap each
 table in the content in a `<div class="table-responsive">`. Tables fill the
 article column, and a table wider than the column scrolls sideways. A table
 outside the content, such as one in your own include, shrinks to its content
@@ -205,8 +205,8 @@ its rows can be narrower than its box.
 
 - `show_bottomnavs`: Display previous and next navigation at the bottom of the
   page when Jekyll supplies `page.previous` or `page.next`. This does not
-  create navigation between arbitrary standalone pages. In the development
-  version, each link uses the full destination title. Titles that exceed the
+  create navigation between arbitrary standalone pages. In v2.4.0,
+  each link uses the full destination title. Titles that exceed the
   available width end with an ellipsis. Only available destinations appear.
 
 - `show_categories` and `show_tags` display badges at the bottom with the
@@ -217,8 +217,8 @@ its rows can be narrower than its box.
   indexes. See [Search visibility](./65-search-visibility) for Algolia,
   external crawlers and sitemaps.
 - `include_on_feed`: Set the YAML boolean `true` on a dated post or collection
-  document to include it in [the built-in feeds](./56-publish-feeds). In the
-  development version, a collection document without `date` is included only
+  document to include it in [the built-in feeds](./56-publish-feeds). In v2.4.0,
+  a collection document without `date` is included only
   when it sets `last_modified_at`.
   Use the [jekyll-feed guide](./57-jekyll-feed) to preserve a subscription URL.
 
@@ -227,7 +227,7 @@ its rows can be narrower than its box.
 - `show_breadcrumb`: Shows breadcrumb navigation on a page. Use with
   `breadcrumb_list`.
 - `breadcrumb_list`: A list of parent breadcrumbs. Give each entry a `url`.
-  The development version skips entries with a missing or blank URL. Use
+  v2.4.0 skips entries with a missing or blank URL. Use
   defaults for paths shared by several pages.
 
 ```yaml
@@ -292,9 +292,9 @@ strings also works. Plain names appear as entered.
 | Field under `citation` | Behavior and default |
 | --- | --- |
 | `type` | The visible reference defaults to `post-weblog` for Jekyll posts and `webpage` for other pages. Set `webpage` explicitly to cite a post as a standalone page. Web types and unrecognized types use `@misc` in BibTeX. `article-journal` uses `@article`. |
-| `author` | Falls back to the post author's name and then the site author's name. In the development version, a top-level `author` string or empty map uses the site author. With no author name, the visible reference starts with the title and BibTeX omits `author`. |
+| `author` | Falls back to the post author's name and then the site author's name. In v2.4.0, a top-level `author` string or empty map uses the site author. With no author name, the visible reference starts with the title and BibTeX omits `author`. |
 | `title` | Falls back to the post title. |
-| `issued` | Falls back to the post date. In the development version, a collection document without `date` has no fallback. Use a quoted year, year and month, or full date, such as `"2022-03"`. The visible reference uses `n.d.` if the date is unavailable. BibTeX exports the year and month when available. |
+| `issued` | Falls back to the post date. In v2.4.0, a collection document without `date` has no fallback. Use a quoted year, year and month, or full date, such as `"2022-03"`. The visible reference uses `n.d.` if the date is unavailable. BibTeX exports the year and month when available. |
 | `id` | BibTeX key. Omit it to use the post date and slug, for example `post20261111-hillshading`. Without a date, the key starts with `post-`. Use an explicit key if two entries would otherwise share a key. |
 | `url` | Absolute HTTP(S) URL of the cited work. Falls back to the page's canonical URL. |
 | `doi` | DOI of the cited work, for example `10.1234/hills`. Set it under `citation` when migrating from a Quarto document that sets a top-level `doi`. The visible reference prefers the DOI link. BibTeX can carry both the DOI and the URL. |
@@ -331,15 +331,15 @@ Without `citation.url`, the theme uses the Jekyll canonical URL.
 
 The reference uses simplified English APA and BibTeX with separate year and
 month fields. The theme strips formatting from titles and publication names.
-APA writes a comma before the ampersand for two or more authors. In the
-development version, BibTeX keeps balanced braces, such as `R for {GIS}`, to
+APA writes a comma before the ampersand for two or more authors. In v2.4.0,
+BibTeX keeps balanced braces, such as `R for {GIS}`, to
 protect capitalization, and escapes unbalanced ones.
 
 ##### Add Google Scholar metadata
 
 Add `google-scholar: true` at the top level of the front matter of a citable
 post using `layout: default`. Keep `citation: true` or your existing citation map.
-In the development version, the tags also work in custom layouts that inherit
+In v2.4.0, the tags also work in custom layouts that inherit
 `default` and show the citation. The built-in `landingpage` and `minimal`
 layouts omit both the citation and the tags.
 
@@ -429,7 +429,7 @@ header_img: /assets/img/banner.jpg
 ---
 ```
 
-Use the existing header types (`base`, `post`, `hero`, `image` or `splash`) and `project_links` options. A missing or unsupported `header_type`, including `none`, produces no header. Set `show_header: false` to disable the optional header on a minimal page, including when overriding front matter defaults. The option does not add a content container; your HTML controls the width and spacing. In the development version, **Skip to content** lands before this header, so keyboard and screen reader users reach the page title; earlier versions land after it. See the [minimal header demo]({{ '/demo/minimal-header' | absolute_url }}).
+Use the existing header types (`base`, `post`, `hero`, `image` or `splash`) and `project_links` options. A missing or unsupported `header_type`, including `none`, produces no header. Set `show_header: false` to disable the optional header on a minimal page, including when overriding front matter defaults. The option does not add a content container; your HTML controls the width and spacing. In v2.4.0, **Skip to content** lands before this header, so keyboard and screen reader users reach the page title; earlier versions land after it. See the [minimal header demo]({{ '/demo/minimal-header' | absolute_url }}).
 
 `show_header` controls the optional header in `minimal` and custom layouts that inherit from it. The existing headers in `default` and `landingpage` retain their behavior and render only once. To hide those headers, keep using `header_type: none`.
 
@@ -462,7 +462,7 @@ layout: archive
 ---
 ```
 
-In the development version, Chulapa treats that build time as no date
+In v2.4.0, Chulapa treats that build time as no date
 everywhere: card indexes, simple lists, tag and category clouds, related and
 random cards, the page header, metadata, citations and
 [feeds](./56-publish-feeds).
@@ -474,7 +474,7 @@ Both work on Jekyll 3 and 4, including the legacy `cloudtag2` and
 `cloudcategory2` aliases. Use `include_collection` as in [Archive](#archive).
 Since v2.2.0, `show_date: false` hides an entry's date.
 
-In the development version, use the link from the rendered cloud or article
+In v2.4.0, use the link from the rendered cloud or article
 badge when linking to a label with spaces or punctuation. Labels such as
 `field notes` and `field-notes` have separate destinations. Existing fragments
 from space-to-hyphen conversion still work where they identify one section.
@@ -615,12 +615,12 @@ in a shared layout:
 
 The index appears when a configured series has at least two published members
 with integer orders. A chapter without a title is identified by its filename.
-In the development version, run `bundle exec jekyll serve --unpublished` to
+In v2.4.0, run `bundle exec jekyll serve --unpublished` to
 include chapters marked `published: false` in the local series navigation.
 The preview includes these chapters in the index, progress and Previous and
 Next links. Regular builds omit them.
 
-In the development version, the series index stays out of the local search, so
+In v2.4.0, the series index stays out of the local search, so
 search results show each chapter's own text.
 Pages, including the home page, and posts declare their configured series in
 JSON-LD when they have an integer order and the series has a text label. This
@@ -645,10 +645,9 @@ Setup: [Add a photo gallery](./29-add-gallery).
 | `index_items` | `100` | Maximum images displayed. |
 | `random` | `false` | Boolean `true` shuffles at build time, overriding the sort order. |
 | `photoswipe` | `false` | Boolean `true` enables the optional viewer; see [PhotoSwipe](#photoswipe-lightbox). |
-| `image_alts` | Unset | Development version. A map from each image to its alternative text, keyed by the site-relative path of an internal image, such as `/assets/img/gallery/01-coast.jpg`, or by the URL of an external image as written in `external`. Pass it from a data file or front matter, for example `image_alts=site.data.gallery_alts`. Images without an entry get an empty alternative, as decorative images. |
+| `image_alts` | Unset | v2.4.0. A map from each image to its alternative text, keyed by the site-relative path of an internal image, such as `/assets/img/gallery/01-coast.jpg`, or by the URL of an external image as written in `external`. Pass it from a data file or front matter, for example `image_alts=site.data.gallery_alts`. Images without an entry get an empty alternative, as decorative images. |
 
-Describe every image that conveys information. Without `image_alts`, the
-development version gives every image an empty alternative, so screen readers
+Describe every image that conveys information. Without `image_alts`, v2.4.0 gives every image an empty alternative, so screen readers
 skip it; earlier versions use numbered placeholders such as `Masonry Item #1`.
 
 **Version constraint:** applying the selected `index_sort` field to internal
@@ -688,7 +687,7 @@ also apply. Additional parameters:
 | `interval` | `5000` | Milliseconds between automatic slide changes. `0` disables automatic cycling. |
 | `indicators` | `false` | Boolean `true` displays slide indicators. |
 | `controls` | `false` | Boolean `true` displays previous/next controls. |
-| `label` | `Images` | Development version. Accessible name of the carousel. Give each carousel on a page its own, such as `label="Harbour photographs"`. |
+| `label` | `Images` | v2.4.0. Accessible name of the carousel. Give each carousel on a page its own, such as `label="Harbour photographs"`. |
 
 In v2.2.0, a multi-image slideshow has a play/pause icon button with an
 action-specific accessible name and a symbol fallback if Font Awesome is missing.
@@ -752,7 +751,7 @@ use it for those accessible names.
 
 For `fileurl`, browser-supported formats include MP4, Ogg and WebM. Playback
 also depends on the codec and browser; the extension alone is insufficient.
-The development version skips the player when the file URL is blank, the
+v2.4.0 skips the player when the file URL is blank, the
 provider is unsupported, or the provider's video ID is missing.
 
 The [YouTube setup guide](./32-embed-video) has a copyable example and
@@ -813,7 +812,8 @@ Content Security Policy.
    duration="PT2M52S" %}
 
 If the default `maxresdefault` preview is unavailable, set
-`video_res="hqdefault"` in the include. This controls the visible preview.
+`video_res="hqdefault"` in the include. This controls the visible preview. In
+v2.4.0, the video metadata always uses `hqdefault`, which every video has.
 
 {% include snippets/video.html id="1hXYuWTWVww" provider="youtube" video_res="hqdefault"
    name="Menorca - Isla Bonita"
@@ -840,7 +840,7 @@ Supply values on each include. The snippets omit blank inputs and use dates
 and durations as entered. `thumbnail_url` supplies metadata. For the visible
 YouTube preview, use `video_res`.
 
-In the development version, the `VideoObject` JSON-LD is added only when the
+In v2.4.0, the `VideoObject` JSON-LD is added only when the
 video has a `name`, a thumbnail and an `upload_date`, the fields Google
 requires for video results. Without them, the player and its Schema.org
 microdata still describe the video, and Search Console no longer reports an
@@ -871,7 +871,7 @@ for indexing criteria.
 
 ### Spotify embeds
 
-Available in the development version. Sites pinned to v2.3.0 or earlier can
+Available in v2.4.0. Sites pinned to v2.3.0 or earlier can
 paste the [iframe provided by Spotify](https://developer.spotify.com/documentation/embeds/tutorials/creating-an-embed).
 
 Copy the track, album or playlist link from Spotify. The ID is the part
@@ -917,7 +917,7 @@ Reference for `snippets/datetranslate.html`. For editing and publishing, use
 | `lang` | Optional language code. Defaults to site `locale`, then `en`; a page-level locale is not read automatically. Only the first two lowercase characters are used. |
 
 Supported translations are French (`fr`), Spanish (`es`), German (`de`) and
-Italian (`it`). English is the default/fallback. In the development version, English and
+Italian (`it`). English is the default/fallback. In v2.4.0, English and
 unsupported languages keep the input unchanged, and German capitalizes weekday
 and month names. Translated names otherwise use lowercase. In v2.3.0 and
 earlier, all output is lowercase.
@@ -1028,7 +1028,7 @@ For `article`, the theme emits these properties when values are available:
 
 | Property | Source |
 | --- | --- |
-| `article:published_time` | Page `date`, including the date in a post filename. In the development version, a collection document without `date` has none. |
+| `article:published_time` | Page `date`, including the date in a post filename. In v2.4.0, a collection document without `date` has none. |
 | `article:modified_time` | Page `last_modified_at`; no modification date is invented. |
 | `article:author` | `og_article_author`, then page `author.url`, or site `author.url` when no page author is set. |
 | `article:section` | `og_article_section`, then the first page category. |
@@ -1038,7 +1038,7 @@ Dates use Jekyll's ISO 8601 output. Author URLs may be absolute or site-relative
 relative paths use `url` and `baseurl`. A guest author without a profile URL does
 not inherit the site author's URL. Use a profile page that identifies the author.
 
-JSON-LD uses a page's `date` for `datePublished`. In the development version, a
+JSON-LD uses a page's `date` for `datePublished`. In v2.4.0, a
 collection document without `date` has no `datePublished`. In v2.3.0,
 `dateModified` is included only when `last_modified_at` is set; the publication
 date is no longer used as a fallback.
@@ -1150,7 +1150,7 @@ In v2.3.0, `_includes/components/scripts.html` loads jQuery Slim
 local copy of this include or hardcoded script tags, update the URLs and their
 integrity hashes together. The built-in layouts use the updated include.
 
-The development version serves `chulapa_navigation.min.js` and
+v2.4.0 serves `chulapa_navigation.min.js` and
 `chulapa_script.min.js` from `assets/js/`. If you override either shared script,
 match the filename in your layout or script include. The theme ships both
 readable and minified copies.

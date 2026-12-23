@@ -1,3 +1,4 @@
+{%- assign brand_title = site.navbar.brand.title | strip_html | strip -%}
 {%- include snippets/dark-skin-enabled.html -%}
 {%- assign thispageurl = include.pageurl | replace: ".html", "" -%}
 {%- assign colnav = site.navbar.expand | default: "md" -%}
@@ -14,11 +15,11 @@
 {%- elsif colnav == "never" -%}
   {%- assign search_label_class = "" -%}
 {%- endif -%}
-<nav class="navbar {{ navexp }} sticky-top navbar-chulapa" aria-label="primary-navigation">
+<nav class="navbar {{ navexp }} sticky-top navbar-chulapa" aria-label="Primary navigation">
 	<div class="container-fluid mx-md-2">
 			<a class="navbar-brand font-weight-bold" href="{{ site.navbar.brand.url | default: "/" | absolute_url }}">
 			{%- if site.navbar.brand.img -%}
-				<img src="{{ site.navbar.brand.img | absolute_url }}" width="30" height="30" class="d-inline-block align-top rounded-lg mr-1" alt="NavbarLogo">
+				<img src="{{ site.navbar.brand.img | absolute_url }}" width="30" height="30" class="d-inline-block align-top rounded-lg mr-1" alt="{% if brand_title == "" %}{{ site.title | strip_html | escape }}{% endif %}">
 			{%- endif -%}{{- site.navbar.brand.title -}}</a>
 			{%- if site.navbar.nav or site.search.provider or dark_skin_enabled -%}
 			<button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarToggler" aria-controls="navbarToggler" aria-expanded="false" aria-label="Toggle navigation">

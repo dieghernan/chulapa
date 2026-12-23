@@ -19,6 +19,12 @@ preview](https://dieghernan.github.io/chulapa/assets/img/site/banner.png "live p
 
 ### A flexible, visual **Jekyll** theme for blogs, portfolios and personal sites
 
+> [!NOTE]
+> [chulapa2](https://github.com/dieghernan/chulapa2), the successor to Chulapa
+> built on Bootstrap 6, is available as an **alpha preview**. It needs Jekyll 4.3
+> or later and its settings can still change. Chulapa remains the stable choice
+> and still gets fixes. [Compare them and try chulapa2](https://dieghernan.github.io/chulapa/docs/05-faq#should-i-use-chulapa-or-chulapa2).
+
 Choose from 40+ skins, customize colors from YAML and publish with GitHub Pages.
 Start with the ready-to-publish blog template, then add the features you need.
 
@@ -100,6 +106,9 @@ v2.3.0 adds series navigation, post citations, CSS callouts and
 JSON Feed. It updates Bootstrap to 4.6.2 and Popper.js to 1.16.1 and keeps jQuery
 Slim at 3.5.1. Review copied script includes when upgrading because local
 overrides take precedence over the theme. See the [upgrade checks for v2.3.0](https://dieghernan.github.io/chulapa/docs/07-migration#upgrade-to-v230).
+
+The upcoming v2.4.0 adds MiniSearch and Spotify embeds and rebuilds local search.
+See the [upgrade checks for v2.4.0](https://dieghernan.github.io/chulapa/docs/07-migration#upgrade-to-v240).
 
 Choose an installation guide for your situation. For version pins and method
 constraints, use [Installation](https://dieghernan.github.io/chulapa/docs/01-install).

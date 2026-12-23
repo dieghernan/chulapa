@@ -14,7 +14,11 @@ const context = read('ai-context.md');
 // Reviewed: post citation setup and version caveat.
 // Reviewed: development local search (MiniSearch provider, shared index and matching rules).
 // Reviewed: development gallery image_alts and carousel label.
-const maxContextBytes = 56500;
+// Reviewed: complete SEO exclusion/sharing recipes prevent observed invalid YAML and missing controls.
+// The source-library budget grows by 2 KB; per-request selection stays at 18,000 bytes.
+// Reviewed: feed eligibility/exclusion and migration mappings after live failures; selection cap unchanged.
+// Reviewed: v2.4.0 combines those recipes with the v2.3.0/v2.4.0 facts and the chulapa2 section.
+const maxContextBytes = 61000;
 const contextBytes = Buffer.byteLength(context, 'utf8');
 if (contextBytes > maxContextBytes) {
   throw new Error(`Reviewed context is ${contextBytes} bytes; limit is ${maxContextBytes}. Consolidate facts or explicitly review the budget.`);

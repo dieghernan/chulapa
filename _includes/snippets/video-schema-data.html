@@ -29,6 +29,6 @@
 {%- if video_schema_thumbnail != empty -%}
   {%- assign video_schema_thumbnail = video_schema_thumbnail | absolute_url -%}
 {%- elsif include.provider == 'youtube' and include.deferred and video_schema_key != empty -%}
-  {%- assign video_schema_resolution = include.video_res | default: 'maxresdefault' -%}
-  {%- assign video_schema_thumbnail = 'https://img.youtube.com/vi/' | append: video_schema_key | append: '/' | append: video_schema_resolution | append: '.jpg' -%}
+  {%- comment -%} Every video has hqdefault; larger previews may not exist. {%- endcomment -%}
+  {%- assign video_schema_thumbnail = 'https://img.youtube.com/vi/' | append: video_schema_key | append: '/hqdefault.jpg' -%}
 {%- endif -%}

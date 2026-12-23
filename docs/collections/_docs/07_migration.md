@@ -16,6 +16,9 @@ with Jekyll and has a `_config.yml` and `Gemfile`.
 settings and layouts are not converted automatically; check the preview before publishing.
 {: .alert .alert-warning .p-3 .mx-2 .mb-3}
 
+To move from <span class="chulapa">Chulapa</span> to its successor, <span class="chulapa">chulapa2</span>, see
+[Should I use Chulapa or chulapa2?](./05-faq#should-i-use-chulapa-or-chulapa2).
+
 Follow steps 1–5, then use the [migration checklist](#migration-checklist).
 For field-by-field lookup, use the [migration mappings](#layouts-and-page-front-matter) below.
 
@@ -88,8 +91,8 @@ will still need changing even if you set a new post default.
 | `image` or `cover` for a header photograph | `header_img` with a suitable `header_type` | The old field is not translated; [header options](./04-layouts#options) specify the supported types. |
 | `toc: true` | `show_toc: true` | [TOC options](./04-layouts#options). |
 | Page `comments: true` | `show_comments: true` | Also needs the site provider and a comment-capable layout. |
-| Page `search: false` | `include_on_search: false` | Local Lunr/Fuse/Simple-Jekyll-Search indexes only; not an Algolia exclusion or Google crawler directive. |
-| Post or collection document in built-in feeds | `include_on_feed: true` | Requires a date; set collection dates explicitly (in the development version, an undated document needs `last_modified_at`) and `output: true` to publish linked collection articles. Standalone pages are not selected. [Feed constraints](./56-publish-feeds). |
+| Page `search: false` | `include_on_search: false` | Local MiniSearch/Fuse/Lunr/Simple-Jekyll-Search indexes only; not an Algolia exclusion or Google crawler directive. |
+| Post or collection document in built-in feeds | `include_on_feed: true` | Requires a date; set collection dates explicitly (in v2.4.0, an undated document needs `last_modified_at`) and `output: true` to publish linked collection articles. Standalone pages are not selected. [Feed constraints](./56-publish-feeds). |
 
 Keep `title`, `date`, `categories`, `tags` and existing public permalinks.
 Replace obsolete includes and classes using the
@@ -145,6 +148,27 @@ builds your site successfully. If you need GitHub Actions publishing:
 4. Open the address in **Settings > Pages** and repeat the checklist's live checks.
    Analytics may load only in production; verify it there.
 
+## Upgrade to v2.4.0
+
+{% if site.data.version.release != 'v2.4.0' and site.data.version.dev == 'v2.4.0' %}
+Use the published version in the installation instructions above until the
+v2.4.0 tag or gem is available.
+{% endif %}
+
+When upgrading from v2.3.0, check these changes in v2.4.0:
+
+- **Local search.** MiniSearch, Fuse.js and Lunr.js share one index and one
+  search script. With Fuse.js, every word must match, so try your usual queries.
+  Update search pages you copied into your site. See
+  [copied search pages](./12-fusejs-search#copied-search-pages).
+- **Images in galleries and carousels.** Images without a description now get an
+  empty alternative. Describe the ones that convey information with `image_alts`.
+  See [Add a gallery](./29-add-gallery).
+- **Dates.** Collection documents without a `date` no longer show the build date.
+  Add a `date` to those that should appear by date in archives and feeds.
+- **Custom CSS.** If your rules select a menu by `aria-label`, use the new names
+  **Primary navigation** and **Site menu**.
+
 ## Upgrade to v2.3.0
 
 {% if site.data.version.release != 'v2.3.0' and site.data.version.dev == 'v2.3.0' %}
@@ -163,7 +187,7 @@ When upgrading from v2.2.0, check these changes in v2.3.0:
   hashes with the script URLs. See [JavaScript assets and local overrides](./04-layouts#javascript-assets-and-local-overrides).
 - **Copied Fuse.js search pages.** Use the updated adapter and load it as a
   module. Check the order and number of results for your usual queries. See
-  [Fuse.js setup](./12-fusejs-search). The development version replaces the
+  [Fuse.js setup](./12-fusejs-search). v2.4.0 replaces the
   adapters with a shared search; see [copied search pages](./12-fusejs-search#copied-search-pages).
 - **Feeds.** Check existing subscriptions at `/atom.xml` and `/rss.xml`.
   If your site already serves a custom `/feed.json` or `/subscribe/`, check

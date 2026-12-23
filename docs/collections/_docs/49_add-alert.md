@@ -65,7 +65,7 @@ the skin's border radius and rounded-corner setting.
 | `callout-caution` | Caution | Precaución | `danger` |
 
 In v2.3.0, `callout-important` uses `danger` and `callout-caution` uses
-`primary`; the development version swaps them.
+`primary`; v2.4.0 swaps them.
 
 Set `aria-label` to the label in your content's language. The visible CSS title
 follows the HTML language for English and Spanish.

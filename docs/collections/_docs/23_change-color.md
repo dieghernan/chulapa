@@ -67,7 +67,7 @@ outline corrections also stop applying if you change the page background.
 Autothemer fills palette defaults without importing the Auto skin’s button styles.
 No new configuration is required.
 
-### Shared component text (development)
+### Shared component text
 
 Chulapa chooses the text color of its own components to reach 4.5:1 against
 their backgrounds in every skin: the hero header without an image, the landing

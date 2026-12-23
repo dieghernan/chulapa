@@ -1,4 +1,4 @@
-## Unreleased
+## v2.4.0 (pending publication)
 
 ### Added
 
@@ -20,6 +20,20 @@
 -   Use the skin's `primary` color for `callout-important` and `danger` for `callout-caution`, so the strongest warning gets the alarm color.
 
 ### Fixed
+
+-   Keep floating menu links readable while the hover fill is behind them, including the current page's link and the color theme selector, and apply the same fill to links that receive keyboard focus. Their text reaches at least 4.5:1 in every skin (#235).
+
+-   Draw the floating menu button with a border, and use the navbar brand color for its icon and border when the configured `navbar-chulapa-toggler-color` or `navbar-chulapa-toggler-border-color` falls below 3:1 against the button (#235).
+
+-   Name the navigation landmarks "Primary navigation" and "Site menu" for screen readers. A brand logo next to a brand title is decorative, and a logo on its own is named after the site instead of "NavbarLogo" (#235).
+
+-   Leave the `/subscribe/` page out of the local search index, which stored its "No entries yet." message (#235).
+
+-   Wrap words longer than the line, such as URLs, in page content instead of widening the page on phones.
+
+-   Stop downloading the hidden article photo and author avatar that Microformats use, unless the page also shows them.
+
+-   Use YouTube's `hqdefault` thumbnail, which every video has, in the metadata of deferred videos. `video_res` now only sizes the visible preview.
 
 -   Restore Minco's Nunito body font from Top Hat and Solar's Source Sans Pro from Bootswatch v4.
 

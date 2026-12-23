@@ -41,7 +41,7 @@ Dir.mktmpdir("chulapa-feeds-") do |source|
       raise "Entry count: #{layout}" unless entries.size == expected_count && doc.css(".h-entry").size == expected_count
       raise "Feed title: #{layout}" unless feed.at_css("header .p-name").text.strip == "Feed title"
       raise "Feed URL: #{layout}" unless feed.at_xpath("./a[contains(@class, 'u-url')]")["href"] == "https://example.com#{baseurl}/#{layout}.html"
-      raise "Chrome in feed: #{layout}" unless feed.css("footer, nav[aria-label='primary-navigation']").empty?
+      raise "Chrome in feed: #{layout}" unless feed.css("footer, nav[aria-label='Primary navigation']").empty?
       raise "Feed author: #{layout}" unless feed.at_css(".h-card.p-author .p-name").text.strip == "Alice"
       entries.each do |entry|
         name = entry.at_css(".p-name").text.strip
