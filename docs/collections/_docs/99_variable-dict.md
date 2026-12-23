@@ -44,7 +44,7 @@ Precedence and inherited values: [How skins and overrides interact](./26-appeara
 | `navbar-chulapa-toggler-color` | Stroke color of the default hamburger icon |
 | `navbar-chulapa-toggler-color-bg` | Background color of the navbar toggle button |
 | `navbar-chulapa-toggler-icon-bg` | Background image of the navbar toggle button, as a Sass `url(...)` expression; overrides the default hamburger icon |
-| `navbar-chulapa-toggler-border-color` | Border color of the navbar toggle button |
+| `navbar-chulapa-toggler-border-color` | Border color of the navbar toggle button. In v2.4.0, the floating menu button uses `navbar-chulapa-brand-color` for an icon or border color below 3:1 against the button |
 | `footer-chulapa-bg-color` | Footer background color |
 | `footer-chulapa-text-color` | Footer text color |
 | `footer-chulapa-link-color` | Footer link color |

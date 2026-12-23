@@ -116,6 +116,14 @@ test('all catalog questions stay within the input cap without cutting source sec
   }
 });
 
+test('questions about chulapa2 select its alpha status', () => {
+  for (const question of ['Should I move to chulapa2?', '¿Chulapa usa Bootstrap 6?']) {
+    const selected = selectContext(context, question);
+    assert.ok(selected.titles.includes('chulapa2, the successor (alpha)'), question);
+    assert.match(selected.text, /alpha preview; breaking changes possible/);
+  }
+});
+
 test('citation checking rejects invented paths/fragments but leaves code examples alone', () => {
   const source = 'Source: https://dieghernan.github.io/chulapa/docs/55-check-theme-version';
   assert.deepEqual(unsupportedCitations('[Version](https://dieghernan.github.io/chulapa/docs/55-check-theme-version)', source), []);

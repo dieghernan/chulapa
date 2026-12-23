@@ -51,7 +51,7 @@ call, not in the settings block at the top of the page.
 
 ## Describe the photographs
 
-In the development version, give each photograph that conveys information a
+In v2.4.0, give each photograph that conveys information a
 description. Create `_data/gallery_alts.yml` and add one line per photograph,
 with its path in your repository, starting with `/` and without the
 `baseurl`:

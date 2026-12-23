@@ -11,7 +11,7 @@ cloudtag_url: /docs/tags
 
 Choose a local search provider to search your site without an account, API key
 or extra Jekyll plugin. We recommend MiniSearch or Fuse.js. MiniSearch is
-available in the development version; v2.3.0 offers Fuse.js. The
+available in v2.4.0; v2.3.0 offers Fuse.js. The
 personal-blog template already uses Fuse.js. Reuse its search page if you
 switch providers.
 
@@ -25,7 +25,7 @@ switch providers.
      landing_page: /search
    ```
 
-   In the development version, use `minisearch` for MiniSearch. Lunr.js
+   In v2.4.0, use `minisearch` for MiniSearch. Lunr.js
    (`lunr`) remains available for existing sites but only receives fixes.
    Use `simplesearch` for Simple-Jekyll-Search.
    Keep any other search settings. If your current search has an established
@@ -49,8 +49,8 @@ switch providers.
    `https://ana.github.io/my-blog`, open `https://ana.github.io/my-blog/search`
    (or your chosen landing path).
 
-Create the search page separately from the provider settings. In the
-development version, the classic navbar and desktop `dual` navbar show a
+Create the search page separately from the provider settings. In v2.4.0,
+the classic navbar and desktop `dual` navbar show a
 Search link whenever a provider is configured. In v2.3.0, those navbar modes
 also require `navbar.nav` or an enabled theme selector. Use the search page's
 direct address when the link is absent.
@@ -76,7 +76,7 @@ For hosted providers, see [Google Custom Search](./36-google-search) or
 
 ## How results match
 
-In the development version, MiniSearch, Fuse.js and Lunr.js share one index,
+In v2.4.0, MiniSearch, Fuse.js and Lunr.js share one index,
 `/assets/search.json`, and the same results page:
 
 - **Every word must match** with MiniSearch and Fuse.js, in any field. The word
@@ -106,7 +106,7 @@ In the development version, MiniSearch, Fuse.js and Lunr.js share one index,
 If you copied a search layout or page into your site, compare it with the
 current demo source, for example
 [MiniSearch](https://github.com/dieghernan/chulapa/blob/main/docs/_pages/demo_searchminisearch.html).
-In the development version, a search page includes
+In v2.4.0, a search page includes
 `{% raw %}{% include search/local.html mode="page" %}{% endraw %}` and loads
 `assets/js/chulapa_search.js`, which loads the index and the library itself.
 Without `mode="page"`, the include gives a box for another page, such as a

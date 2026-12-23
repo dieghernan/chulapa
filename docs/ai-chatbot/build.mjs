@@ -14,7 +14,7 @@ const context = read('ai-context.md');
 // Reviewed: post citation setup and version caveat.
 // Reviewed: development local search (MiniSearch provider, shared index and matching rules).
 // Reviewed: development gallery image_alts and carousel label.
-const maxContextBytes = 56500;
+const maxContextBytes = 57000;
 const contextBytes = Buffer.byteLength(context, 'utf8');
 if (contextBytes > maxContextBytes) {
   throw new Error(`Reviewed context is ${contextBytes} bytes; limit is ${maxContextBytes}. Consolidate facts or explicitly review the budget.`);

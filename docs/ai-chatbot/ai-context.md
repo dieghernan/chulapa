@@ -45,6 +45,9 @@ Source: https://dieghernan.github.io/chulapa/docs/07-migration
 Branch/backup, record URLs; preserve url/baseurl, permalink and domain. Pin remote_theme: dieghernan/chulapa@v2.3.0, remove old theme conflicts and install/enable remote-theme/include-cache. Review local _layouts/, _includes/ and assets/ overrides; retain useful customizations, prefer hooks over copied layouts.
 Review page front matter and config defaults: explicit page layouts win; ordinary posts/pages use default with header_type post/base. Old theme options are not translated. Use author mapping (author.name), exact skin name; rebuild navbar/footer links. Preserve search page/path with matching search.provider and search.landing_page/permalink; existing comment mappings and analytics must not be duplicated. Preserve existing /feed.xml with jekyll-feed if needed, avoiding built-in /atom.xml and /rss.xml collisions.
 Guide: migrations, Actions, troubleshooting and v2.3.0 checks for icons, scripts, Fuse and feeds. Verify old URLs, metadata and mobile/keyboard behavior. Mermaid/PhotoSwipe/GoatCounter require v2.2.0+.
+## chulapa2, the successor (alpha)
+Source: https://dieghernan.github.io/chulapa/docs/05-faq
+Separate Bootstrap 6 theme, alpha preview; breaking changes possible. Chulapa stays stable and gets fixes; no need to move. Needs Jekyll 4.3+, GitHub Actions; update BS4/jQuery code. Guide: https://dieghernan.github.io/chulapa2/docs/migrating-from-chulapa
 ## Basic editing and publishing
 Sources: https://dieghernan.github.io/chulapa/docs/00-start
 https://dieghernan.github.io/chulapa/docs/15-create-post
@@ -177,7 +180,7 @@ Include snippets/video.html. Hosted providers: youtube, vimeo, dailymotion, goog
 {% include snippets/video.html id="YOUR_VIDEO_ID" provider="youtube" %}
 fileurl wins: local=root-relative path, no relative_url/baseurl prefix; external=full HTTPS URL. Snippet applies absolute_url:
 {% include snippets/video.html fileurl="/assets/mp4/sample.mp4" %}
-YouTube click-to-load; nolazy=true skips click, retains browser lazy loading. video_res="hqdefault" for missing previews. thumbnail_url: metadata only, never preview/player/poster. Inputs name/thumbnail_url/upload_date/description/duration: accurate, no inference/fetching. Dev: JSON-LD needs name+thumbnail+upload_date. ISO 8601: PT5M, 2026-10-08T12:00:00Z. Names/noscript link: v2.2.0, not v2.1.0. verify playback/baseurl; not chat uploads.
+YouTube click-to-load; nolazy=true skips click, retains browser lazy loading. video_res="hqdefault" for missing previews. thumbnail_url: metadata only, never preview/player/poster. Inputs name/thumbnail_url/upload_date/description/duration: accurate, no inference/fetching. v2.4.0: JSON-LD needs name+thumbnail+upload_date. ISO 8601: PT5M, 2026-10-08T12:00:00Z. Names/noscript link: v2.2.0, not v2.1.0. verify playback/baseurl; not chat uploads.
 v2.3.0: supported video includes add structured data automatically. Supply the actual title, upload date and thumbnail. Only deferred YouTube can use its preview automatically. Blank values are omitted. Playback still follows the include settings.
 ## Image galleries and carousels
 Source: https://dieghernan.github.io/chulapa/docs/30-add-carousel
@@ -195,7 +198,7 @@ A gallery task answer needs BOTH the scoped defaults YAML and the Liquid invocat
 External source: assign comma-separated URLs to Liquid variable, pass external=that_variable. Internal wins if both supplied. Options: index_sort (internal only; modified_time default), index_sort_asc, index_items (100), random. Boolean random=true shuffles at build time and overrides sort; false disables, quoted "false" is truthy. Filename order: index_sort="basename" index_sort_asc=true random=false. v2.2.0 fixes selected index_sort fields in galleries/carousels (v2.1.0 misapplies them); filename-order and native-button/keyboard-indicator recipes require v2.2.0.
 Carousel uses snippets/carousel.html, same sources/order options, plus interval (5000 ms), controls/indicators (false). Example:
 {% include_cached snippets/carousel.html internal="gallery" interval=2000 controls=true indicators=true %}
-Image descriptions (development version only): image_alts=site.data.gallery_alts, a map from internal site-relative path or external URL to alt text; unlisted images get empty alt (decorative). Carousel label="..." names it (default Images); one per carousel. Earlier versions: numbered placeholders.
+Image descriptions (v2.4.0): image_alts=site.data.gallery_alts, a map from internal site-relative path or external URL to alt text; unlisted images get empty alt (decorative). Carousel label="..." names it (default Images); one per carousel. Earlier versions: numbered placeholders.
 ## PhotoSwipe galleries (v2.2.0)
 Source: https://dieghernan.github.io/chulapa/docs/31-photoswipe
 Source: https://dieghernan.github.io/chulapa/docs/04-layouts#photoswipe-lightbox
@@ -229,7 +232,7 @@ Sources: https://dieghernan.github.io/chulapa/docs/02-config#search-engines
 https://dieghernan.github.io/chulapa/docs/12-fusejs-search
 https://dieghernan.github.io/chulapa/docs/36-google-search
 https://dieghernan.github.io/chulapa/docs/37-algolia-search
-search.provider: fusejs, minisearch (dev only), lunr, simplesearch, algolia or google. Recommend minisearch or fusejs; lunr is fixes-only (switch by changing provider). Create/reuse page with layout: search, title: Search and permalink matching search.landing_page (default /search); provider alone creates no page. Fuse example search: { provider: fusejs, landing_page: /search }, no account/API/plugin; Chulapa 101 already configured. Avoid duplicate output/baseurl prefixes. v2.3.0 classic/desktop dual Search needs navbar.nav or theme selector; dev shows it with the provider alone. Open the landing URL with baseurl.
+search.provider: fusejs, minisearch (v2.4.0), lunr, simplesearch, algolia or google. Recommend minisearch or fusejs; lunr is fixes-only (switch by changing provider). Create/reuse page with layout: search, title: Search and permalink matching search.landing_page (default /search); provider alone creates no page. Fuse example search: { provider: fusejs, landing_page: /search }, no account/API/plugin; Chulapa 101 already configured. Avoid duplicate output/baseurl prefixes. v2.3.0 classic/desktop dual Search needs navbar.nav or theme selector; v2.4.0 shows it with the provider alone. Open the landing URL with baseurl.
 Local indexes build-time; include_on_search: false is DOCUMENT FRONT MATTER (or defaults.values), NEVER nested under search; excludes pages; search.maxwords default 30 content words/document. Legacy lunr_maxwords, simplesearch_maxwords, fusejs_maxwords take precedence over shared maxwords. search.show_attrib: false hides local attribution; search.algolia_logo is separate (check plan requirements).
 Algolia uses an uploaded index; include_on_search only ranks; exclude with algolia.files_to_exclude. Docs use Algolia; upload recipe below. Google: google_cse_id for a configured engine; build/local exclusions do not control its crawler.
 Dev: MiniSearch/Fuse/Lunr share /assets/search.json (no dates/series panel; skips untitled or robots: noindex pages) and assets/js/chulapa_search.js; library loads from jsDelivr with SRI on first search (network; retries). MiniSearch/Fuse: every word must match, prefix, typo from 5 letters, accents ignored; Lunr: any word. Search page: max 50, ?q= links; other boxes (404): 8 + See all results. Copied pages: search/local.html mode="page" + chulapa_search.js.
@@ -440,7 +443,7 @@ Gallery internal=image_col group, external=comma-separated URLs (internal wins).
 
 ## Spotify embeds
 Source: https://dieghernan.github.io/chulapa/docs/04-layouts#spotify-embeds
-Dev only. snippets/spotify.html takes id, title and type: track (default, 152px), album or playlist (352px). Direct link appears on focus and in full feeds. On v2.3.0 or earlier use Spotify's iframe.
+v2.4.0. snippets/spotify.html takes id, title and type: track (default, 152px), album or playlist (352px). Direct link appears on focus and in full feeds. On v2.3.0 or earlier use Spotify's iframe.
 
 ## Tag/category cloud setup
 Source: https://dieghernan.github.io/chulapa/docs/63-tag-category-clouds

@@ -141,7 +141,7 @@ Use an explicit URL to keep the identity stable if you change their social links
   (if set, see below) or your GitHub avatar**.
 - `twitter_site`: The Twitter/X username **without `@`** used for
   `twitter:site`. The separate `twitter:creator` value comes from a valid
-  Twitter/X profile URL in `author.links`. In the development version, a
+  Twitter/X profile URL in `author.links`. In v2.4.0, a
   nonempty page `author` map supplies its own links. A string or an empty map
   uses the site author's links. Status and sharing URLs do not set a creator.
 
@@ -242,15 +242,15 @@ service's own behavior.
 ### Search engines
 
 Create a page with `layout: search` and a `permalink` matching
-`search.landing_page` (default `/search`). Starting in the development version
-(v2.3.1), the classic and desktop `dual` navbars show the Search link when a
+`search.landing_page` (default `/search`). Starting in v2.4.0,
+the classic and desktop `dual` navbars show the Search link when a
 provider is configured. In v2.3.0, these modes also require `navbar.nav` or an
 enabled theme selector.
 
 The personal-blog template includes [Fuse.js](./12-fusejs-search).
 The [local providers](./12-fusejs-search) build their index with the site and honor `include_on_search: false`.
-We recommend MiniSearch (development version) or Fuse.js; Lunr.js only
-receives fixes. In the development version, MiniSearch, Fuse.js and Lunr.js
+We recommend MiniSearch (v2.4.0) or Fuse.js; Lunr.js only
+receives fixes. In v2.4.0, MiniSearch, Fuse.js and Lunr.js
 also leave out pages with `robots: noindex` or without a `title`; see
 [how results match](./12-fusejs-search#how-results-match). [Google Custom Search](./36-google-search)
 requires a configured search engine and [Algolia](./37-algolia-search) requires
@@ -258,7 +258,7 @@ an uploaded index. For crawler and sitemap settings, see
 [Keep an auxiliary page out of search](./65-search-visibility).
 
 - `search`:
-  - `provider`: Select a search provider: `minisearch` (development version),
+  - `provider`: Select a search provider: `minisearch` (v2.4.0),
     `fusejs`, `lunr`, `simplesearch`, `algolia`, `google`.
   - `label`: Text to be displayed on the navbar when enabled. Useful for
     localization (i.e. you can set it as Búsqueda or Ricerca). **Search**.
@@ -421,7 +421,7 @@ collections and pagination are specific to this documentation site.
   - `liquid.strict_variables: true`: stops the build, since the theme's
     includes read optional settings.
 
-  `header_links: true` works with the theme from the development version:
+  `header_links: true` works with the theme from v2.4.0:
   headings keep a single permalink and table of contents entries a single
   link. The theme already adds a permalink to every content heading, so the
   option adds nothing.

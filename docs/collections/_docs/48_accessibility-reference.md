@@ -21,7 +21,7 @@ score establishes WCAG compliance for a complete site.
 
 | Component | Expected behavior in v2.2.0 |
 | --- | --- |
-| Skip link | First Tab stop, bypassing repeated navigation. On `default` pages, the main landmark includes the page heading and body. In the development version, on `minimal` pages with `show_header: true` it lands before the header instead of after it. |
+| Skip link | First Tab stop, bypassing repeated navigation. On `default` pages, the main landmark includes the page heading and body. In v2.4.0, on `minimal` pages with `show_header: true` it lands before the header instead of after it. |
 | Previous/Next documents | Available destinations are Tab-reachable; missing neighbors have no interactive link. |
 | Floating menu | Enter/Space opens; Escape closes and returns focus to its button. Following a link closes it. Closed links are outside the Tab order. |
 | Dropdowns | Native buttons; font inherits the surrounding menu styling. |
@@ -46,7 +46,7 @@ establish visible focus for this toggle.
 with a white outline and black outer ring on classic, floating and dual
 navigation. This fix is not included in v2.2.0.
 
-**Development version:** the selector keeps its space in the navbar while it
+**v2.4.0:** the selector keeps its space in the navbar while it
 initializes and becomes available to keyboard navigation when ready.
 
 ## Colors, content and motion
@@ -62,7 +62,7 @@ in menus, links, badges, buttons and cards. After changing colors, check text,
 focus and hover states on the published page. Explicit navigation text and
 custom semantic colors still apply.
 
-In the development version, the white title and subtitle of `hero` and
+In v2.4.0, the white title and subtitle of `hero` and
 `splash` headers with a `header_img` have a dark halo that keeps them at 3:1
 or more over a white photo, in every skin. Earlier versions use an offset
 shadow that can fall below that on light photos. Busy photos can still make
@@ -79,7 +79,7 @@ names. Neither version creates captions or transcripts. Version 2.2.0
 also provides a YouTube link when JavaScript is disabled; v2.1.0 lacks that link.
 Mermaid (available in v2.2.0, not in the v2.1.0 gem or pin) uses
 `accTitle` and `accDescr` to describe a diagram; complex content still
-needs a prose equivalent. In the development version, gallery snippets take
+needs a prose equivalent. In v2.4.0, gallery snippets take
 image descriptions from `image_alts`, leave unlisted images empty as decorative
 and name each carousel with `label`, `Images` by default. Earlier versions use
 numbered placeholders, so informative photographs need custom image markup.

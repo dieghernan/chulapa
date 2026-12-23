@@ -19,6 +19,26 @@ For a new site, start with [the publishing tutorial](./00-start).
 
 Use the [migration field mappings and checklist](./07-migration).
 
+### Should I use <span class="chulapa">Chulapa</span> or <span class="chulapa">chulapa2</span>?
+{: #should-i-use-chulapa-or-chulapa2}
+
+Use <span class="chulapa">Chulapa</span> for a site you depend on. It is stable, runs on Bootstrap 4 and still
+gets fixes.
+
+[<span class="chulapa">chulapa2</span>](https://dieghernan.github.io/chulapa2/) is its successor, a separate theme
+built on Bootstrap 6. It is an alpha preview: settings, layouts and styles can
+change between releases. Try it on a new site or on a copy of yours. Before you
+switch, check that:
+
+- your site can use Jekyll 4.3 or later;
+- you publish with GitHub Actions, because the older **Deploy from a branch**
+  build does not support it;
+- you can update any Bootstrap 4 classes, Sass or jQuery code in your own pages.
+
+You do not have to move. To try it, follow the
+[<span class="chulapa">chulapa2</span> migration guide](https://dieghernan.github.io/chulapa2/docs/migrating-from-chulapa)
+and [pin a version](https://dieghernan.github.io/chulapa2/docs/install#pin-a-version).
+
 ### How do I change my site's name or author?
 
 Follow [Change your site's name and author](./14-site-details).

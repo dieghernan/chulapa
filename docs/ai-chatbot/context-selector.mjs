@@ -27,6 +27,7 @@ export function splitSections(context) {
 }
 
 const routes = [
+  [/chulapa\s?2|bootstrap\s?[56]|successor|sucesor/i, ['chulapa2, the successor (alpha)']],
   [/baseurl|\burl\b|author|autor|site.*title|site.*name|nombre.*sitio/i, ['Global settings', 'Basic editing and publishing']],
   [/first|new.*site|start.*site|primer|empez|comenz|github pages|(?:set\s*up|get(?:ting)?\s+started).*chulapa/i, ['First-site tutorial']],
   [/photo walk|second.*tutorial|segundo.*tutorial/i, ['Second browser tutorial']],

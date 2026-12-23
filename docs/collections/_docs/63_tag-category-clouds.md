@@ -112,7 +112,7 @@ settings are needed; a menu link does not create the page. Use
 
 Versions v2.2.0 and v2.3.0 replace spaces in group fragments with hyphens.
 Update manually written links from the older `#dmo` fragment to `#demo`.
-On the development version, copy the rendered link or badge for labels with
+On v2.4.0, copy the rendered link or badge for labels with
 spaces or punctuation. For example, `city walks` and `city-walks` have separate
 destinations when both are present. Older hyphenated fragments still work
 where they identify one section.

@@ -47,7 +47,7 @@ for a collection document, first ensure its existing entry under `collections`
 in `_config.yml` has `output: true` so its article URL is published. Preserve
 the other collection settings. Then set `date` explicitly in its front matter to control
 its publication date and ordering. Jekyll gives a collection document without
-`date` the build time, which the feeds do not use. In the development version,
+`date` the build time, which the feeds do not use. In v2.4.0,
 such a document joins the feeds only when it sets `last_modified_at`, which
 becomes its feed date and its place in the order, with no publication date.
 An ordinary

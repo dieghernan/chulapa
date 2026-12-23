@@ -49,7 +49,7 @@ URLs alone do not guarantee identical identifiers across themes. Preserve your
 shortname and established URLs, and check Disqus's migration tools if threads
 are mismatched. Switching providers does not transfer comments.
 
-In the development version, ordinary pages without a Jekyll page ID use their
+In v2.4.0, ordinary pages without a Jekyll page ID use their
 published URL to identify the discussion. Posts with a Jekyll ID retain it.
 
 If no interface appears, check the shortname, `show_comments`, layout and
