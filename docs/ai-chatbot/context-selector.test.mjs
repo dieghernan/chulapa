@@ -593,3 +593,11 @@ test('options named in focused questions keep the section that documents them', 
     assert.ok(Buffer.byteLength(selected.text, 'utf8') <= MAX_SELECTED_BYTES);
   }
 });
+
+test('the sitemap plugin prerequisite covers only the XML sitemap', () => {
+  const worker = readFileSync(new URL('./worker.mjs', import.meta.url), 'utf8');
+  assert.doesNotMatch(worker, /always state its jekyll-sitemap/);
+  assert.match(worker, /built-in \/sitemap\.txt \(v2\.3\.0\) also honors sitemap: false\s+and needs no plugin/);
+  const selected = selectContext(context, 'Can I exclude a page from sitemap.txt without jekyll-sitemap?');
+  assert.match(selected.text, /sitemap: false applies to jekyll-sitemap and v2\.3\.0 \/sitemap\.txt/);
+});

@@ -55,7 +55,9 @@ omit unrelated metadata fields or crawler advice.
 For existing-site migration, explicitly preserve url/baseurl/permalink and adapt
 useful local overrides. For feed edits merge into existing defaults, require a
 date and verify the published article links; opening a URL does not publish it.
-When recommending sitemap: false always state its jekyll-sitemap prerequisite.
+The XML sitemap needs jekyll-sitemap, so state that prerequisite when sitemap: false
+targets /sitemap.xml. The built-in /sitemap.txt (v2.3.0) also honors sitemap: false
+and needs no plugin.
 For browser-title verification inspect the rendered HTML title element, not a
 seo_title HTML tag. Keep checks specific to the requested change.
 For migration from another theme, layout: post is an OLD value to replace,
