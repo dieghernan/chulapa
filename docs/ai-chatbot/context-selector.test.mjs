@@ -577,3 +577,17 @@ test('robots and empty-feed questions keep their own references in focused tasks
   assert.match(mapping.text, /header_type: base/);
   assert.match(mapping.text, /header_img/);
 });
+
+test('options named in focused questions keep the section that documents them', () => {
+  for (const [question, option] of [
+    ['How do I enable show_author and show_date on the default layout alongside show_toc?', 'show_author'],
+    ['How do I enable show_author and show_date on the default layout alongside show_toc?', 'show_date'],
+    ['How do I set canonical_url and show_breadcrumb on a post?', 'show_breadcrumb'],
+    ['How do I set canonical_url and include_missdates?', 'include_missdates'],
+    ['How do I migrate my site and set words_per_minute?', 'words_per_minute']
+  ]) {
+    const selected = selectContext(context, question);
+    assert.match(selected.text, new RegExp(option), `${question} ${option}`);
+    assert.ok(Buffer.byteLength(selected.text, 'utf8') <= MAX_SELECTED_BYTES);
+  }
+});

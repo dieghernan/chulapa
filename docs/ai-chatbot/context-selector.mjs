@@ -186,6 +186,14 @@ export function selectContext(context, question) {
     }
   }
   if (focusedContext) {
+    // An option named in the question keeps a section that documents it, even
+    // when the focused scope would leave that section out.
+    for (const option of new Set(question.toLowerCase().match(/\b[a-z][a-z0-9]*(?:_[a-z0-9]+)+\b/g) || [])) {
+      const documented = sections.filter((section, index) => section.title && sectionWords[index].has(option));
+      if (!documented.length || documented.some(section => seoScope.has(section.title))) continue;
+      const routed = documented.filter(section => scores.has(section.title));
+      seoScope.add((routed[0] || documented[0]).title);
+    }
     for (const title of seoScope) scores.set(title, (scores.get(title) || 0) + 20);
   }
   const routedTitles = new Set(scores.keys());
