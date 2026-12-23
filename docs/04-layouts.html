@@ -2,7 +2,7 @@
 <html lang="en-US">
 <head>
     <meta charset="utf-8">
-    <!-- Chulapa Jekyll Theme - v2.3.1.dev -->
+    <!-- Chulapa Jekyll Theme - v2.4.0 -->
     <!-- MIT License -->
     <!-- Docs: https://dieghernan.github.io/chulapa -->
     <!-- Repo: https://github.com/dieghernan/chulapa -->
@@ -170,7 +170,7 @@
 <body data-mermaid="true" class="d-flex flex-column" id="body">
 	<a class="sr-only sr-only-focusable chulapa-skip-link" href="#chulapa-content">Skip to content</a>
 	<noscript>
- <nav class="navbar-chulapa px-3 py-2" aria-label="primary-navigation">
+ <nav class="navbar-chulapa px-3 py-2" aria-label="Primary navigation">
     <a class="navbar-brand" href="https://dieghernan.github.io/chulapa/">Home</a>
    <ul class="navbar-nav">
        <li class="nav-item"><a class="nav-link" href="https://dieghernan.github.io/chulapa/blog/">Blog</a></li>
@@ -209,10 +209,10 @@
 			<span class="navbar-toggler-icon m-auto" aria-hidden="true">&nbsp;</span>
 		</button>
 		<div class="navbar-chulapa-fab-background" aria-hidden="true">&nbsp;</div>
-		<nav class="navbar-chulapa-fab-nav" id="navi-menu" aria-label="primary-navigation" aria-hidden="true" inert>
+		<nav class="navbar-chulapa-fab-nav" id="navi-menu" aria-label="Primary navigation" aria-hidden="true" inert>
 			<ul class="navbar-nav text-center text-uppercase font-weight-light mt-0 mb-1 py-1">
 				<li class="nav-item">
-					<a class="nav-link px-3 navbar-brand mx-1 " href="https://dieghernan.github.io/chulapa"><img src="https://dieghernan.github.io/chulapa/assets/img/site/brand-white.png" width="30" height="30" class="d-inline-block align-top rounded-lg text-center mr-1" alt="NavbarLogo">Home</a>
+					<a class="nav-link px-3 navbar-brand mx-1 " href="https://dieghernan.github.io/chulapa"><img src="https://dieghernan.github.io/chulapa/assets/img/site/brand-white.png" width="30" height="30" class="d-inline-block align-top rounded-lg text-center mr-1" alt="">Home</a>
 				</li><li class="nav-item my-0 py-1">
 					<a class="nav-link px-3 py-1" href="https://dieghernan.github.io/chulapa/blog/">Blog</a>
 				</li><li class="nav-item dropdown my-0 py-1"><button type="button" class="nav-link dropdown-toggle px-3 py-1 " id="Docs" data-toggle="dropdown" aria-expanded="false">Docs</button>
@@ -232,7 +232,7 @@
 			<div id="chulapa-content" tabindex="-1"></div>
 	<div class="h-entry d-flex flex-column flex-fill">
     <a class="u-url d-none" href="https://dieghernan.github.io/chulapa/docs/04-layouts">Invisible link to canonical for Microformats</a>
-    <img class="u-photo u-featured d-none" src="https://dieghernan.github.io/chulapa/assets/img/site/banner-docs.png" alt="Layouts and snippets">
+    <img class="u-photo u-featured d-none" src="https://dieghernan.github.io/chulapa/assets/img/site/banner-docs.png" alt="Layouts and snippets" loading="lazy">
 	<main class="d-flex flex-column flex-fill">
 	<header class="d-flex align-items-center hero-chulapa"><div class="container-lg py-4">
    <h1 class="p-name">Layouts and snippets</h1><hr class="my-3">
@@ -260,7 +260,7 @@
  </nav>
  </div></div>
 		<div class="row pt-2">
-			<div class="col-lg-2 mt-lg-3 small"><span class="p-author h-card d-none" hidden><span class="p-name">dieghernan</span><a class="u-url" href="https://github.com/dieghernan/">dieghernan</a><img class="u-photo" src="https://dieghernan.github.io/chulapa/assets/img/site/dieghernan-avatar.png" alt=""></span></div>
+			<div class="col-lg-2 mt-lg-3 small"><span class="p-author h-card d-none" hidden><span class="p-name">dieghernan</span><a class="u-url" href="https://github.com/dieghernan/">dieghernan</a><img class="u-photo" src="https://dieghernan.github.io/chulapa/assets/img/site/dieghernan-avatar.png" alt="" loading="lazy"></span></div>
 			<article id="maincontent" class="col-lg-8 mt-3">
 	<button type="button" class="btn btn-primary btn-sm rounded-right position-fixed chulapa-btn-sidebar bs-canvas-anim chulapa-btn-nofocus chulapa-fa-static" id='chulapa-sidetoc-toggle' onclick="openSideBar()" aria-label="Open Sidebar" aria-expanded="false" aria-controls="sideBar" hidden>
 		<i class="fa-solid fa-plus"></i><span class="sr-only">Open Sidebar</span>
@@ -384,13 +384,13 @@ links to a project’s source code or documentation. Each entry accepts <code cl
 </code></pre></div></div>
 <ul>
  <li><code class="language-plaintext highlighter-rouge">show_date</code>: Display the publication date and the last modified date,
-if provided. In the development version, a blank <code class="language-plaintext highlighter-rouge">last_modified_at</code> displays
+if provided. In v2.4.0, a blank <code class="language-plaintext highlighter-rouge">last_modified_at</code> displays
 the publication date alone. A collection document without <code class="language-plaintext highlighter-rouge">date</code> displays
 only its <code class="language-plaintext highlighter-rouge">last_modified_at</code>, or no date. The date labels use the page
 <code class="language-plaintext highlighter-rouge">locale</code> when set.</li>
  <li><code class="language-plaintext highlighter-rouge">show_sociallinks</code>: Display sharing links for X and Bluesky. Facebook,
-WhatsApp and LinkedIn also appear at widths of 576 px and above. In the
-development version, the Bluesky link displays its name as text with Font
+WhatsApp and LinkedIn also appear at widths of 576 px and above. In v2.4.0,
+the Bluesky link displays its name as text with Font
 Awesome 5.</li>
  <li>
    <p><code class="language-plaintext highlighter-rouge">show_author</code>: Set it to <code class="language-plaintext highlighter-rouge">true</code> to display the page author. It uses the site
@@ -398,11 +398,11 @@ Awesome 5.</li>
 the page supplies its own author mapping:</p>
    <p>For a guest author, set their own profile URL; it does not inherit the site
 author’s URL.</p>
-   <p>In the development version, only an <code class="language-plaintext highlighter-rouge">author</code> map sets the page’s author. A
+   <p>In v2.4.0, only an <code class="language-plaintext highlighter-rouge">author</code> map sets the page’s author. A
 plain string, such as <code class="language-plaintext highlighter-rouge">author: Ana</code>, or an empty map uses the site author for
 the card, metadata, feeds and citation alike. To credit names that differ
 from the byline in a citation, use <code class="language-plaintext highlighter-rouge">citation.author</code>.</p>
-   <p>In the development version, the card’s profile links carry <code class="language-plaintext highlighter-rouge">rel="me"</code> only
+   <p>In v2.4.0, the card’s profile links carry <code class="language-plaintext highlighter-rouge">rel="me"</code> only
 on the home page and only for the site author, so a guest post no longer
 claims the guest’s profiles as the site’s identity. To verify the site with
 a service such as Mastodon, show the site author’s card on the home page
@@ -445,7 +445,7 @@ For an index inside the article body, see
 visible section with JavaScript, while preserving the sidebar’s Tab order.
 Their links also work without JavaScript.</p>
 <p>Each article heading with an ID shows a link icon you can copy to share that
-section. In the development version, the theme adds these links when the site
+section. In v2.4.0, the theme adds these links when the site
 is built, so they also work without JavaScript; v2.3.0 and earlier add them
 with JavaScript. To omit the link from one heading, place this attribute
 immediately below it:</p>
@@ -454,7 +454,7 @@ immediately below it:</p>
 </code></pre></div></div>
 <p>Combine it with <code class="language-plaintext highlighter-rouge">.no_toc</code> as <code class="language-plaintext highlighter-rouge">{:.no_toc .no_anchor}</code> to also omit the heading
 from the tables of contents.</p>
-<p>In the development version, the <code class="language-plaintext highlighter-rouge">default</code> and <code class="language-plaintext highlighter-rouge">landingpage</code> layouts wrap each
+<p>In v2.4.0, the <code class="language-plaintext highlighter-rouge">default</code> and <code class="language-plaintext highlighter-rouge">landingpage</code> layouts wrap each
 table in the content in a <code class="language-plaintext highlighter-rouge">&lt;div class="table-responsive"&gt;</code>. Tables fill the
 article column, and a table wider than the column scrolls sideways. A table
 outside the content, such as one in your own include, shrinks to its content
@@ -483,8 +483,8 @@ without skipping heading levels.</p>
  <li>
    <p><code class="language-plaintext highlighter-rouge">show_bottomnavs</code>: Display previous and next navigation at the bottom of the
 page when Jekyll supplies <code class="language-plaintext highlighter-rouge">page.previous</code> or <code class="language-plaintext highlighter-rouge">page.next</code>. This does not
-create navigation between arbitrary standalone pages. In the development
-version, each link uses the full destination title. Titles that exceed the
+create navigation between arbitrary standalone pages. In v2.4.0,
+each link uses the full destination title. Titles that exceed the
 available width end with an ellipsis. Only available destinations appear.</p>
  </li>
  <li><code class="language-plaintext highlighter-rouge">show_categories</code> and <code class="language-plaintext highlighter-rouge">show_tags</code> display badges at the bottom with the
@@ -496,8 +496,8 @@ indexes. See <a href="./65-search-visibility">Search visibility</a> for Algolia,
 external crawlers and sitemaps.</li>
  <li>
    <p><code class="language-plaintext highlighter-rouge">include_on_feed</code>: Set the YAML boolean <code class="language-plaintext highlighter-rouge">true</code> on a dated post or collection
-document to include it in <a href="./56-publish-feeds">the built-in feeds</a>. In the
-development version, a collection document without <code class="language-plaintext highlighter-rouge">date</code> is included only
+document to include it in <a href="./56-publish-feeds">the built-in feeds</a>. In v2.4.0,
+a collection document without <code class="language-plaintext highlighter-rouge">date</code> is included only
 when it sets <code class="language-plaintext highlighter-rouge">last_modified_at</code>.
 Use the <a href="./57-jekyll-feed">jekyll-feed guide</a> to preserve a subscription URL.</p>
  </li>
@@ -506,7 +506,7 @@ Use the <a href="./57-jekyll-feed">jekyll-feed guide</a> to preserve a subscript
  <li><code class="language-plaintext highlighter-rouge">show_breadcrumb</code>: Shows breadcrumb navigation on a page. Use with
 <code class="language-plaintext highlighter-rouge">breadcrumb_list</code>.</li>
  <li><code class="language-plaintext highlighter-rouge">breadcrumb_list</code>: A list of parent breadcrumbs. Give each entry a <code class="language-plaintext highlighter-rouge">url</code>.
-The development version skips entries with a missing or blank URL. Use
+v2.4.0 skips entries with a missing or blank URL. Use
 defaults for paths shared by several pages.</li>
 </ul>
 <div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nn">---</span>
@@ -569,7 +569,7 @@ strings also works. Plain names appear as entered.</p>
    </tr>
    <tr>
      <td><code class="language-plaintext highlighter-rouge">author</code></td>
-     <td>Falls back to the post author’s name and then the site author’s name. In the development version, a top-level <code class="language-plaintext highlighter-rouge">author</code> string or empty map uses the site author. With no author name, the visible reference starts with the title and BibTeX omits <code class="language-plaintext highlighter-rouge">author</code>.</td>
+     <td>Falls back to the post author’s name and then the site author’s name. In v2.4.0, a top-level <code class="language-plaintext highlighter-rouge">author</code> string or empty map uses the site author. With no author name, the visible reference starts with the title and BibTeX omits <code class="language-plaintext highlighter-rouge">author</code>.</td>
    </tr>
    <tr>
      <td><code class="language-plaintext highlighter-rouge">title</code></td>
@@ -577,7 +577,7 @@ strings also works. Plain names appear as entered.</p>
    </tr>
    <tr>
      <td><code class="language-plaintext highlighter-rouge">issued</code></td>
-     <td>Falls back to the post date. In the development version, a collection document without <code class="language-plaintext highlighter-rouge">date</code> has no fallback. Use a quoted year, year and month, or full date, such as <code class="language-plaintext highlighter-rouge">"2022-03"</code>. The visible reference uses <code class="language-plaintext highlighter-rouge">n.d.</code> if the date is unavailable. BibTeX exports the year and month when available.</td>
+     <td>Falls back to the post date. In v2.4.0, a collection document without <code class="language-plaintext highlighter-rouge">date</code> has no fallback. Use a quoted year, year and month, or full date, such as <code class="language-plaintext highlighter-rouge">"2022-03"</code>. The visible reference uses <code class="language-plaintext highlighter-rouge">n.d.</code> if the date is unavailable. BibTeX exports the year and month when available.</td>
    </tr>
    <tr>
      <td><code class="language-plaintext highlighter-rouge">id</code></td>
@@ -624,12 +624,12 @@ range. The Google Scholar fields below also accept explicit page endpoints.
 Without <code class="language-plaintext highlighter-rouge">citation.url</code>, the theme uses the Jekyll canonical URL.</p>
 <p>The reference uses simplified English APA and BibTeX with separate year and
 month fields. The theme strips formatting from titles and publication names.
-APA writes a comma before the ampersand for two or more authors. In the
-development version, BibTeX keeps balanced braces, such as <code class="language-plaintext highlighter-rouge">R for {GIS}</code>, to
+APA writes a comma before the ampersand for two or more authors. In v2.4.0,
+BibTeX keeps balanced braces, such as <code class="language-plaintext highlighter-rouge">R for {GIS}</code>, to
 protect capitalization, and escapes unbalanced ones.</p><h5 id="add-google-scholar-metadata" aria-label="Add Google Scholar metadata">Add Google Scholar metadata<a href="#add-google-scholar-metadata" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Add Google Scholar metadata</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h5>
 <p>Add <code class="language-plaintext highlighter-rouge">google-scholar: true</code> at the top level of the front matter of a citable
 post using <code class="language-plaintext highlighter-rouge">layout: default</code>. Keep <code class="language-plaintext highlighter-rouge">citation: true</code> or your existing citation map.
-In the development version, the tags also work in custom layouts that inherit
+In v2.4.0, the tags also work in custom layouts that inherit
 <code class="language-plaintext highlighter-rouge">default</code> and show the citation. The built-in <code class="language-plaintext highlighter-rouge">landingpage</code> and <code class="language-plaintext highlighter-rouge">minimal</code>
 layouts omit both the citation and the tags.</p>
 <p>Use this switch when the post presents the work itself. For a post discussing a
@@ -765,7 +765,7 @@ image and its description. The header or site sharing image can also be used.</p
 <span class="na">header_img</span><span class="pi">:</span> <span class="s">/assets/img/banner.jpg</span>
 <span class="nn">---</span>
 </code></pre></div></div>
-<p>Use the existing header types (<code class="language-plaintext highlighter-rouge">base</code>, <code class="language-plaintext highlighter-rouge">post</code>, <code class="language-plaintext highlighter-rouge">hero</code>, <code class="language-plaintext highlighter-rouge">image</code> or <code class="language-plaintext highlighter-rouge">splash</code>) and <code class="language-plaintext highlighter-rouge">project_links</code> options. A missing or unsupported <code class="language-plaintext highlighter-rouge">header_type</code>, including <code class="language-plaintext highlighter-rouge">none</code>, produces no header. Set <code class="language-plaintext highlighter-rouge">show_header: false</code> to disable the optional header on a minimal page, including when overriding front matter defaults. The option does not add a content container; your HTML controls the width and spacing. In the development version, <strong>Skip to content</strong> lands before this header, so keyboard and screen reader users reach the page title; earlier versions land after it. See the <a href="https://dieghernan.github.io/chulapa/demo/minimal-header">minimal header demo</a>.</p>
+<p>Use the existing header types (<code class="language-plaintext highlighter-rouge">base</code>, <code class="language-plaintext highlighter-rouge">post</code>, <code class="language-plaintext highlighter-rouge">hero</code>, <code class="language-plaintext highlighter-rouge">image</code> or <code class="language-plaintext highlighter-rouge">splash</code>) and <code class="language-plaintext highlighter-rouge">project_links</code> options. A missing or unsupported <code class="language-plaintext highlighter-rouge">header_type</code>, including <code class="language-plaintext highlighter-rouge">none</code>, produces no header. Set <code class="language-plaintext highlighter-rouge">show_header: false</code> to disable the optional header on a minimal page, including when overriding front matter defaults. The option does not add a content container; your HTML controls the width and spacing. In v2.4.0, <strong>Skip to content</strong> lands before this header, so keyboard and screen reader users reach the page title; earlier versions land after it. See the <a href="https://dieghernan.github.io/chulapa/demo/minimal-header">minimal header demo</a>.</p>
 <p><code class="language-plaintext highlighter-rouge">show_header</code> controls the optional header in <code class="language-plaintext highlighter-rouge">minimal</code> and custom layouts that inherit from it. The existing headers in <code class="language-plaintext highlighter-rouge">default</code> and <code class="language-plaintext highlighter-rouge">landingpage</code> retain their behavior and render only once. To hide those headers, keep using <code class="language-plaintext highlighter-rouge">header_type: none</code>.</p>
 <p>If a custom layout already includes its own header, add <code class="language-plaintext highlighter-rouge">header_in_content: true</code> to that layout’s front matter before enabling <code class="language-plaintext highlighter-rouge">show_header</code>. This prevents the parent <code class="language-plaintext highlighter-rouge">minimal</code> layout from adding another header. Custom layouts without an existing header can use <code class="language-plaintext highlighter-rouge">show_header: true</code> directly.</p><h3 id="specific-purpose" aria-label="Specific purpose">Specific purpose<a href="#specific-purpose" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Specific purpose</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h3>
 <p>All these layouts are meant to be used for specific purposes rather than for
@@ -788,7 +788,7 @@ out unless this option is set.</li>
 <span class="na">layout</span><span class="pi">:</span> <span class="s">archive</span>
 <span class="nn">---</span>
 </code></pre></div></div>
-<p>In the development version, Chulapa treats that build time as no date
+<p>In v2.4.0, Chulapa treats that build time as no date
 everywhere: card indexes, simple lists, tag and category clouds, related and
 random cards, the page header, metadata, citations and
 <a href="./56-publish-feeds">feeds</a>.</p><h4 id="cloud-tags-and-categories" aria-label="Cloud tags and categories">Cloud tags and categories<a href="#cloud-tags-and-categories" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Cloud tags and categories</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h4>
@@ -796,7 +796,7 @@ random cards, the page header, metadata, citations and
 Both work on Jekyll 3 and 4, including the legacy <code class="language-plaintext highlighter-rouge">cloudtag2</code> and
 <code class="language-plaintext highlighter-rouge">cloudcategory2</code> aliases. Use <code class="language-plaintext highlighter-rouge">include_collection</code> as in <a href="#archive">Archive</a>.
 Since v2.2.0, <code class="language-plaintext highlighter-rouge">show_date: false</code> hides an entry’s date.</p>
-<p>In the development version, use the link from the rendered cloud or article
+<p>In v2.4.0, use the link from the rendered cloud or article
 badge when linking to a label with spaces or punctuation. Labels such as
 <code class="language-plaintext highlighter-rouge">field notes</code> and <code class="language-plaintext highlighter-rouge">field-notes</code> have separate destinations. Existing fragments
 from space-to-hyphen conversion still work where they identify one section.</p>
@@ -928,11 +928,11 @@ in a shared layout:</p>
 </code></pre></div></div>
 <p>The index appears when a configured series has at least two published members
 with integer orders. A chapter without a title is identified by its filename.
-In the development version, run <code class="language-plaintext highlighter-rouge">bundle exec jekyll serve --unpublished</code> to
+In v2.4.0, run <code class="language-plaintext highlighter-rouge">bundle exec jekyll serve --unpublished</code> to
 include chapters marked <code class="language-plaintext highlighter-rouge">published: false</code> in the local series navigation.
 The preview includes these chapters in the index, progress and Previous and
 Next links. Regular builds omit them.</p>
-<p>In the development version, the series index stays out of the local search, so
+<p>In v2.4.0, the series index stays out of the local search, so
 search results show each chapter’s own text.
 Pages, including the home page, and posts declare their configured series in
 JSON-LD when they have an integer order and the series has a text label. This
@@ -990,12 +990,11 @@ index works without JavaScript or additional Jekyll plugins.</p><h3 id="masonry-
    <tr>
      <td><code class="language-plaintext highlighter-rouge">image_alts</code></td>
      <td>Unset</td>
-     <td>Development version. A map from each image to its alternative text, keyed by the site-relative path of an internal image, such as <code class="language-plaintext highlighter-rouge">/assets/img/gallery/01-coast.jpg</code>, or by the URL of an external image as written in <code class="language-plaintext highlighter-rouge">external</code>. Pass it from a data file or front matter, for example <code class="language-plaintext highlighter-rouge">image_alts=site.data.gallery_alts</code>. Images without an entry get an empty alternative, as decorative images.</td>
+     <td>v2.4.0. A map from each image to its alternative text, keyed by the site-relative path of an internal image, such as <code class="language-plaintext highlighter-rouge">/assets/img/gallery/01-coast.jpg</code>, or by the URL of an external image as written in <code class="language-plaintext highlighter-rouge">external</code>. Pass it from a data file or front matter, for example <code class="language-plaintext highlighter-rouge">image_alts=site.data.gallery_alts</code>. Images without an entry get an empty alternative, as decorative images.</td>
    </tr>
  </tbody>
 </table></div>
-<p>Describe every image that conveys information. Without <code class="language-plaintext highlighter-rouge">image_alts</code>, the
-development version gives every image an empty alternative, so screen readers
+<p>Describe every image that conveys information. Without <code class="language-plaintext highlighter-rouge">image_alts</code>, v2.4.0 gives every image an empty alternative, so screen readers
 skip it; earlier versions use numbered placeholders such as <code class="language-plaintext highlighter-rouge">Masonry Item #1</code>.</p>
 <p class="alert alert-info p-3 mx-2 mb-3"><strong>Version constraint:</strong> applying the selected <code class="language-plaintext highlighter-rouge">index_sort</code> field to internal
 galleries and carousels is fixed in v2.2.0. It does not work
@@ -1054,7 +1053,7 @@ also apply. Additional parameters:</p>
    <tr>
      <td><code class="language-plaintext highlighter-rouge">label</code></td>
      <td><code class="language-plaintext highlighter-rouge">Images</code></td>
-     <td>Development version. Accessible name of the carousel. Give each carousel on a page its own, such as <code class="language-plaintext highlighter-rouge">label="Harbour photographs"</code>.</td>
+     <td>v2.4.0. Accessible name of the carousel. Give each carousel on a page its own, such as <code class="language-plaintext highlighter-rouge">label="Harbour photographs"</code>.</td>
    </tr>
  </tbody>
 </table></div>
@@ -1095,61 +1094,61 @@ See <a href="./23-change-color">Change a color</a> for editing steps.</p>
   <button type="button" class="chulapa-carousel-toggle" aria-label="Pause slideshow" hidden=""><span class="chulapa-carousel-symbol" aria-hidden="true"><i class="fa fas fa-pause"></i><span class="chulapa-carousel-fallback">Ⅱ</span></span></button>
  <div class="carousel-inner" aria-live="polite" aria-atomic="false">
        <div class="carousel-item active" role="group" aria-roledescription="slide" aria-label="Image 1 of 20" itemscope="" itemtype="https://schema.org/ImageObject">
-	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/alberto-restifo-BS5kXq5jRL8-unsplash.jpg" alt="The Carrión Building and its Schweppes sign lit up at night on Gran Vía, Madrid" itemprop="contentUrl" />
-	</div>
-       <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 2 of 20" itemscope="" itemtype="https://schema.org/ImageObject">
-	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/alex-vasey-Zy-W7KWEyFE-unsplash.jpg" alt="A narrow sunlit street with shopfronts, balconies and trees in Madrid" itemprop="contentUrl" />
-	</div>
-       <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 3 of 20" itemscope="" itemtype="https://schema.org/ImageObject">
-	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/black-metal-post-with-sad-face-paint-3314301.jpg" alt="A black street bollard with a sad face painted on it" itemprop="contentUrl" />
-	</div>
-       <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 4 of 20" itemscope="" itemtype="https://schema.org/ImageObject">
-	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/time-lapse-photography-of-city-during-night-time-4279199.jpg" alt="Traffic light trails on a highway at dusk, with the Cuatro Torres skyscrapers behind" itemprop="contentUrl" />
-	</div>
-       <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 5 of 20" itemscope="" itemtype="https://schema.org/ImageObject">
-	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/patri-k5C0uJ6AIvo-unsplash.jpg" alt="The inside of a spiral steel footbridge" itemprop="contentUrl" />
-	</div>
-       <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 6 of 20" itemscope="" itemtype="https://schema.org/ImageObject">
-	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/jose-antonio-gallego-vazquez-oTy2TfgAVAc-unsplash.jpg" alt="Graffiti reading &quot;Grunge not dead&quot; on a concrete wall, in black and white" itemprop="contentUrl" />
-	</div>
-       <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 7 of 20" itemscope="" itemtype="https://schema.org/ImageObject">
-	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/apartment-buildings-against-sky-258181.jpg" alt="Classic facades with iron balconies and street lamps under a blue sky" itemprop="contentUrl" />
-	</div>
-       <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 8 of 20" itemscope="" itemtype="https://schema.org/ImageObject">
-	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/jose-manuel-viloria-martin-OEj-ETL9pMo-unsplash.jpg" alt="A sign reading &quot;Siempre nos quedará Malasaña&quot; framed with stickers on a wall" itemprop="contentUrl" />
-	</div>
-       <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 9 of 20" itemscope="" itemtype="https://schema.org/ImageObject">
-	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/florian-wehde-WBGjg0DsO_g-unsplash.jpg" alt="Gran Vía and the Metropolis Building seen from above at sunset" itemprop="contentUrl" />
-	</div>
-       <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 10 of 20" itemscope="" itemtype="https://schema.org/ImageObject">
-	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/city-spain-dense-17658.jpg" alt="Tiled rooftops of a Spanish city at sunset, with mountains behind" itemprop="contentUrl" />
-	</div>
-       <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 11 of 20" itemscope="" itemtype="https://schema.org/ImageObject">
 	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/quique-olivar-CRMjqDZwxS4-unsplash.jpg" alt="The Cybele Palace lit up at night" itemprop="contentUrl" />
 	</div>
-       <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 12 of 20" itemscope="" itemtype="https://schema.org/ImageObject">
-	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/alvaro-bernal-nlimH6wxY_I-unsplash.jpg" alt="The Crystal Palace in Retiro Park behind a pond with a fountain and red autumn trees" itemprop="contentUrl" />
-	</div>
-       <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 13 of 20" itemscope="" itemtype="https://schema.org/ImageObject">
-	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/mario-gutierrez-dH7GC5QqO7Y-unsplash.jpg" alt="Tall buildings lining a wide avenue with traffic, under a cloudy sky" itemprop="contentUrl" />
-	</div>
-       <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 14 of 20" itemscope="" itemtype="https://schema.org/ImageObject">
+       <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 2 of 20" itemscope="" itemtype="https://schema.org/ImageObject">
 	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/yellow-and-beige-high-rise-building-3254729.jpg" alt="The Metropolis Building lit at dusk among Madrid rooftops" itemprop="contentUrl" />
 	</div>
-       <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 15 of 20" itemscope="" itemtype="https://schema.org/ImageObject">
-	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/tania-fernandez-zVdf2Hmrcxw-unsplash.jpg" alt="The Puerta de Alcalá lit at dusk" itemprop="contentUrl" />
+       <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 3 of 20" itemscope="" itemtype="https://schema.org/ImageObject">
+	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/alvaro-bernal-nlimH6wxY_I-unsplash.jpg" alt="The Crystal Palace in Retiro Park behind a pond with a fountain and red autumn trees" itemprop="contentUrl" />
 	</div>
-       <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 16 of 20" itemscope="" itemtype="https://schema.org/ImageObject">
-	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/fran-velasco-2OZrVix-nek-unsplash.jpg" alt="Traffic on Gran Vía and the Carrión Building seen from above" itemprop="contentUrl" />
+       <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 4 of 20" itemscope="" itemtype="https://schema.org/ImageObject">
+	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/jose-manuel-viloria-martin-OEj-ETL9pMo-unsplash.jpg" alt="A sign reading &quot;Siempre nos quedará Malasaña&quot; framed with stickers on a wall" itemprop="contentUrl" />
 	</div>
-       <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 17 of 20" itemscope="" itemtype="https://schema.org/ImageObject">
-	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/paula-carrasco-R30nnrR8j_o-unsplash.jpg" alt="The Temple of Debod lit at dusk and reflected in its pool" itemprop="contentUrl" />
+       <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 5 of 20" itemscope="" itemtype="https://schema.org/ImageObject">
+	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/florian-wehde-WBGjg0DsO_g-unsplash.jpg" alt="Gran Vía and the Metropolis Building seen from above at sunset" itemprop="contentUrl" />
 	</div>
-       <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 18 of 20" itemscope="" itemtype="https://schema.org/ImageObject">
+       <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 6 of 20" itemscope="" itemtype="https://schema.org/ImageObject">
 	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/david-monje-YwrD58FfX9g-unsplash.jpg" alt="A crowd at the Plaza de España metro entrance against the setting sun" itemprop="contentUrl" />
 	</div>
-       <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 19 of 20" itemscope="" itemtype="https://schema.org/ImageObject">
+       <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 7 of 20" itemscope="" itemtype="https://schema.org/ImageObject">
+	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/black-metal-post-with-sad-face-paint-3314301.jpg" alt="A black street bollard with a sad face painted on it" itemprop="contentUrl" />
+	</div>
+       <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 8 of 20" itemscope="" itemtype="https://schema.org/ImageObject">
+	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/city-spain-dense-17658.jpg" alt="Tiled rooftops of a Spanish city at sunset, with mountains behind" itemprop="contentUrl" />
+	</div>
+       <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 9 of 20" itemscope="" itemtype="https://schema.org/ImageObject">
+	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/jose-antonio-gallego-vazquez-oTy2TfgAVAc-unsplash.jpg" alt="Graffiti reading &quot;Grunge not dead&quot; on a concrete wall, in black and white" itemprop="contentUrl" />
+	</div>
+       <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 10 of 20" itemscope="" itemtype="https://schema.org/ImageObject">
+	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/patri-k5C0uJ6AIvo-unsplash.jpg" alt="The inside of a spiral steel footbridge" itemprop="contentUrl" />
+	</div>
+       <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 11 of 20" itemscope="" itemtype="https://schema.org/ImageObject">
+	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/paula-carrasco-R30nnrR8j_o-unsplash.jpg" alt="The Temple of Debod lit at dusk and reflected in its pool" itemprop="contentUrl" />
+	</div>
+       <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 12 of 20" itemscope="" itemtype="https://schema.org/ImageObject">
+	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/time-lapse-photography-of-city-during-night-time-4279199.jpg" alt="Traffic light trails on a highway at dusk, with the Cuatro Torres skyscrapers behind" itemprop="contentUrl" />
+	</div>
+       <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 13 of 20" itemscope="" itemtype="https://schema.org/ImageObject">
 	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/leigh-cooper-ImiT5XEi3Wk-unsplash.jpg" alt="Secondhand bookstalls under autumn trees" itemprop="contentUrl" />
+	</div>
+       <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 14 of 20" itemscope="" itemtype="https://schema.org/ImageObject">
+	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/apartment-buildings-against-sky-258181.jpg" alt="Classic facades with iron balconies and street lamps under a blue sky" itemprop="contentUrl" />
+	</div>
+       <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 15 of 20" itemscope="" itemtype="https://schema.org/ImageObject">
+	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/mario-gutierrez-dH7GC5QqO7Y-unsplash.jpg" alt="Tall buildings lining a wide avenue with traffic, under a cloudy sky" itemprop="contentUrl" />
+	</div>
+       <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 16 of 20" itemscope="" itemtype="https://schema.org/ImageObject">
+	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/alberto-restifo-BS5kXq5jRL8-unsplash.jpg" alt="The Carrión Building and its Schweppes sign lit up at night on Gran Vía, Madrid" itemprop="contentUrl" />
+	</div>
+       <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 17 of 20" itemscope="" itemtype="https://schema.org/ImageObject">
+	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/fran-velasco-2OZrVix-nek-unsplash.jpg" alt="Traffic on Gran Vía and the Carrión Building seen from above" itemprop="contentUrl" />
+	</div>
+       <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 18 of 20" itemscope="" itemtype="https://schema.org/ImageObject">
+	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/alex-vasey-Zy-W7KWEyFE-unsplash.jpg" alt="A narrow sunlit street with shopfronts, balconies and trees in Madrid" itemprop="contentUrl" />
+	</div>
+       <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 19 of 20" itemscope="" itemtype="https://schema.org/ImageObject">
+	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/tania-fernandez-zVdf2Hmrcxw-unsplash.jpg" alt="The Puerta de Alcalá lit at dusk" itemprop="contentUrl" />
 	</div>
        <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="Image 20 of 20" itemscope="" itemtype="https://schema.org/ImageObject">
 	<img class="d-block mw-100 chulapa-carousel" src="https://dieghernan.github.io/chulapa/assets/img/gallery/mindaugas-petrutis-RxEHnSDyH5I-unsplash.jpg" alt="The tropical garden under the iron and glass roof of Atocha station" itemprop="contentUrl" />
@@ -1223,7 +1222,7 @@ image link use the alternative text from <code class="language-plaintext highlig
 use it for those accessible names.</p>
 <p>For <code class="language-plaintext highlighter-rouge">fileurl</code>, browser-supported formats include MP4, Ogg and WebM. Playback
 also depends on the codec and browser; the extension alone is insufficient.
-The development version skips the player when the file URL is blank, the
+v2.4.0 skips the player when the file URL is blank, the
 provider is unsupported, or the provider’s video ID is missing.</p>
 <p>The <a href="./32-embed-video">YouTube setup guide</a> has a copyable example and
 explains where to find the video ID.</p>
@@ -1335,7 +1334,8 @@ Content Security Policy.</p>
       <iframe loading="lazy" title="Menorca - Isla Bonita" class="embed-responsive-item" src="https://www.youtube-nocookie.com/embed/1hXYuWTWVww" allowfullscreen="" itemprop="embedUrl"></iframe>
  </div>
 <p>If the default <code class="language-plaintext highlighter-rouge">maxresdefault</code> preview is unavailable, set
-<code class="language-plaintext highlighter-rouge">video_res="hqdefault"</code> in the include. This controls the visible preview.</p>
+<code class="language-plaintext highlighter-rouge">video_res="hqdefault"</code> in the include. This controls the visible preview. In
+v2.4.0, the video metadata always uses <code class="language-plaintext highlighter-rouge">hqdefault</code>, which every video has.</p>
 <!-- Thanks to alfurka,groupboard -->
 <!-- Based on https://github.com/alfurka/jekyll-embed-youtube-lazy-load -->
 <div itemscope="" itemtype="https://schema.org/VideoObject" itemid="https://www.youtube-nocookie.com/embed/1hXYuWTWVww#video">
@@ -1405,7 +1405,7 @@ in v2.3.0.</p>
 <p>Supply values on each include. The snippets omit blank inputs and use dates
 and durations as entered. <code class="language-plaintext highlighter-rouge">thumbnail_url</code> supplies metadata. For the visible
 YouTube preview, use <code class="language-plaintext highlighter-rouge">video_res</code>.</p>
-<p>In the development version, the <code class="language-plaintext highlighter-rouge">VideoObject</code> JSON-LD is added only when the
+<p>In v2.4.0, the <code class="language-plaintext highlighter-rouge">VideoObject</code> JSON-LD is added only when the
 video has a <code class="language-plaintext highlighter-rouge">name</code>, a thumbnail and an <code class="language-plaintext highlighter-rouge">upload_date</code>, the fields Google
 requires for video results. Without them, the player and its Schema.org
 microdata still describe the video, and Search Console no longer reports an
@@ -1424,7 +1424,7 @@ On a page dedicated to watching a video, consider <code class="language-plaintex
 the player is available without activation. See
 <a href="https://developers.google.com/search/docs/appearance/structured-data/video">Google’s video requirements</a>
 for indexing criteria.</p><h3 id="spotify-embeds" aria-label="Spotify embeds">Spotify embeds<a href="#spotify-embeds" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Spotify embeds</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h3>
-<p>Available in the development version. Sites pinned to v2.3.0 or earlier can
+<p>Available in v2.4.0. Sites pinned to v2.3.0 or earlier can
 paste the <a href="https://developer.spotify.com/documentation/embeds/tutorials/creating-an-embed">iframe provided by Spotify</a>.</p>
 <p>Copy the track, album or playlist link from Spotify. The ID is the part
 after <code class="language-plaintext highlighter-rouge">/track/</code>, <code class="language-plaintext highlighter-rouge">/album/</code> or <code class="language-plaintext highlighter-rouge">/playlist/</code> and before any <code class="language-plaintext highlighter-rouge">?</code>. Add the include
@@ -1472,7 +1472,7 @@ in the <a href="../skins/chulapa#spotify-embeds">skin preview</a>.</p>
  </tbody>
 </table></div>
 <p>Supported translations are French (<code class="language-plaintext highlighter-rouge">fr</code>), Spanish (<code class="language-plaintext highlighter-rouge">es</code>), German (<code class="language-plaintext highlighter-rouge">de</code>) and
-Italian (<code class="language-plaintext highlighter-rouge">it</code>). English is the default/fallback. In the development version, English and
+Italian (<code class="language-plaintext highlighter-rouge">it</code>). English is the default/fallback. In v2.4.0, English and
 unsupported languages keep the input unchanged, and German capitalizes weekday
 and month names. Translated names otherwise use lowercase. In v2.3.0 and
 earlier, all output is lowercase.
@@ -1560,7 +1560,7 @@ page classification.</p>
  <tbody>
    <tr>
      <td><code class="language-plaintext highlighter-rouge">article:published_time</code></td>
-     <td>Page <code class="language-plaintext highlighter-rouge">date</code>, including the date in a post filename. In the development version, a collection document without <code class="language-plaintext highlighter-rouge">date</code> has none.</td>
+     <td>Page <code class="language-plaintext highlighter-rouge">date</code>, including the date in a post filename. In v2.4.0, a collection document without <code class="language-plaintext highlighter-rouge">date</code> has none.</td>
    </tr>
    <tr>
      <td><code class="language-plaintext highlighter-rouge">article:modified_time</code></td>
@@ -1583,7 +1583,7 @@ page classification.</p>
 <p>Dates use Jekyll’s ISO 8601 output. Author URLs may be absolute or site-relative;
 relative paths use <code class="language-plaintext highlighter-rouge">url</code> and <code class="language-plaintext highlighter-rouge">baseurl</code>. A guest author without a profile URL does
 not inherit the site author’s URL. Use a profile page that identifies the author.</p>
-<p>JSON-LD uses a page’s <code class="language-plaintext highlighter-rouge">date</code> for <code class="language-plaintext highlighter-rouge">datePublished</code>. In the development version, a
+<p>JSON-LD uses a page’s <code class="language-plaintext highlighter-rouge">date</code> for <code class="language-plaintext highlighter-rouge">datePublished</code>. In v2.4.0, a
 collection document without <code class="language-plaintext highlighter-rouge">date</code> has no <code class="language-plaintext highlighter-rouge">datePublished</code>. In v2.3.0,
 <code class="language-plaintext highlighter-rouge">dateModified</code> is included only when <code class="language-plaintext highlighter-rouge">last_modified_at</code> is set; the publication
 date is no longer used as a fallback.</p>
@@ -1658,7 +1658,7 @@ own scripts without copying a theme layout.</p>
 3.5.1, Popper.js 1.16.1 and Bootstrap 4.6.2 in that order. If your site has a
 local copy of this include or hardcoded script tags, update the URLs and their
 integrity hashes together. The built-in layouts use the updated include.</p>
-<p>The development version serves <code class="language-plaintext highlighter-rouge">chulapa_navigation.min.js</code> and
+<p>v2.4.0 serves <code class="language-plaintext highlighter-rouge">chulapa_navigation.min.js</code> and
 <code class="language-plaintext highlighter-rouge">chulapa_script.min.js</code> from <code class="language-plaintext highlighter-rouge">assets/js/</code>. If you override either shared script,
 match the filename in your layout or script include. The theme ships both
 readable and minified copies.</p>

@@ -2,7 +2,7 @@
 <html lang="en-US">
 <head>
     <meta charset="utf-8">
-    <!-- Chulapa Jekyll Theme - v2.3.1.dev -->
+    <!-- Chulapa Jekyll Theme - v2.4.0 -->
     <!-- MIT License -->
     <!-- Docs: https://dieghernan.github.io/chulapa -->
     <!-- Repo: https://github.com/dieghernan/chulapa -->
@@ -169,7 +169,7 @@
 <body class="d-flex flex-column" id="body">
 	<a class="sr-only sr-only-focusable chulapa-skip-link" href="#chulapa-content">Skip to content</a>
 	<noscript>
- <nav class="navbar-chulapa px-3 py-2" aria-label="primary-navigation">
+ <nav class="navbar-chulapa px-3 py-2" aria-label="Primary navigation">
     <a class="navbar-brand" href="https://dieghernan.github.io/chulapa/">Home</a>
    <ul class="navbar-nav">
        <li class="nav-item"><a class="nav-link" href="https://dieghernan.github.io/chulapa/blog/">Blog</a></li>
@@ -208,10 +208,10 @@
 			<span class="navbar-toggler-icon m-auto" aria-hidden="true">&nbsp;</span>
 		</button>
 		<div class="navbar-chulapa-fab-background" aria-hidden="true">&nbsp;</div>
-		<nav class="navbar-chulapa-fab-nav" id="navi-menu" aria-label="primary-navigation" aria-hidden="true" inert>
+		<nav class="navbar-chulapa-fab-nav" id="navi-menu" aria-label="Primary navigation" aria-hidden="true" inert>
 			<ul class="navbar-nav text-center text-uppercase font-weight-light mt-0 mb-1 py-1">
 				<li class="nav-item">
-					<a class="nav-link px-3 navbar-brand mx-1 " href="https://dieghernan.github.io/chulapa"><img src="https://dieghernan.github.io/chulapa/assets/img/site/brand-white.png" width="30" height="30" class="d-inline-block align-top rounded-lg text-center mr-1" alt="NavbarLogo">Home</a>
+					<a class="nav-link px-3 navbar-brand mx-1 " href="https://dieghernan.github.io/chulapa"><img src="https://dieghernan.github.io/chulapa/assets/img/site/brand-white.png" width="30" height="30" class="d-inline-block align-top rounded-lg text-center mr-1" alt="">Home</a>
 				</li><li class="nav-item my-0 py-1">
 					<a class="nav-link px-3 py-1" href="https://dieghernan.github.io/chulapa/blog/">Blog</a>
 				</li><li class="nav-item dropdown my-0 py-1"><button type="button" class="nav-link dropdown-toggle px-3 py-1 " id="Docs" data-toggle="dropdown" aria-expanded="false">Docs</button>
@@ -231,7 +231,7 @@
 			<div id="chulapa-content" tabindex="-1"></div>
 	<div class="h-entry d-flex flex-column flex-fill">
     <a class="u-url d-none" href="https://dieghernan.github.io/chulapa/docs/12-fusejs-search">Invisible link to canonical for Microformats</a>
-    <img class="u-photo u-featured d-none" src="https://dieghernan.github.io/chulapa/assets/img/site/banner-docs.png" alt="Enable local search">
+    <img class="u-photo u-featured d-none" src="https://dieghernan.github.io/chulapa/assets/img/site/banner-docs.png" alt="Enable local search" loading="lazy">
 	<main class="d-flex flex-column flex-fill">
 	<header class="d-flex align-items-center hero-chulapa"><div class="container-lg py-4">
    <h1 class="p-name">Enable local search</h1><hr class="my-3">
@@ -259,7 +259,7 @@
  </nav>
  </div></div>
 		<div class="row pt-2">
-			<div class="col-lg-2 mt-lg-3 small"><span class="p-author h-card d-none" hidden><span class="p-name">dieghernan</span><a class="u-url" href="https://github.com/dieghernan/">dieghernan</a><img class="u-photo" src="https://dieghernan.github.io/chulapa/assets/img/site/dieghernan-avatar.png" alt=""></span></div>
+			<div class="col-lg-2 mt-lg-3 small"><span class="p-author h-card d-none" hidden><span class="p-name">dieghernan</span><a class="u-url" href="https://github.com/dieghernan/">dieghernan</a><img class="u-photo" src="https://dieghernan.github.io/chulapa/assets/img/site/dieghernan-avatar.png" alt="" loading="lazy"></span></div>
 			<article id="maincontent" class="col-lg-8 mt-3">
 	<button type="button" class="btn btn-primary btn-sm rounded-right position-fixed chulapa-btn-sidebar bs-canvas-anim chulapa-btn-nofocus chulapa-fa-static" id='chulapa-sidetoc-toggle' onclick="openSideBar()" aria-label="Open Sidebar" aria-expanded="false" aria-controls="sideBar" hidden>
 		<i class="fa-solid fa-plus"></i><span class="sr-only">Open Sidebar</span>
@@ -277,7 +277,7 @@
 	</div>
 			<div class="e-content"><p>Choose a local search provider to search your site without an account, API key
 or extra Jekyll plugin. We recommend MiniSearch or Fuse.js. MiniSearch is
-available in the development version; v2.3.0 offers Fuse.js. The
+available in v2.4.0; v2.3.0 offers Fuse.js. The
 personal-blog template already uses Fuse.js. Reuse its search page if you
 switch providers.</p><h2 id="configure-the-search-page" aria-label="Configure the search page">Configure the search page<a href="#configure-the-search-page" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Configure the search page</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <ol>
@@ -287,7 +287,7 @@ switch providers.</p><h2 id="configure-the-search-page" aria-label="Configure th
   <span class="na">provider</span><span class="pi">:</span> <span class="s">fusejs</span>
   <span class="na">landing_page</span><span class="pi">:</span> <span class="s">/search</span>
 </code></pre></div>  </div>
-   <p>In the development version, use <code class="language-plaintext highlighter-rouge">minisearch</code> for MiniSearch. Lunr.js
+   <p>In v2.4.0, use <code class="language-plaintext highlighter-rouge">minisearch</code> for MiniSearch. Lunr.js
 (<code class="language-plaintext highlighter-rouge">lunr</code>) remains available for existing sites but only receives fixes.
 Use <code class="language-plaintext highlighter-rouge">simplesearch</code> for Simple-Jekyll-Search.
 Keep any other search settings. If your current search has an established
@@ -313,8 +313,8 @@ then open the search address directly. For a site at
 (or your chosen landing path).</p>
  </li>
 </ol>
-<p class="alert alert-info p-3 mx-2 mb-3">Create the search page separately from the provider settings. In the
-development version, the classic navbar and desktop <code class="language-plaintext highlighter-rouge">dual</code> navbar show a
+<p class="alert alert-info p-3 mx-2 mb-3">Create the search page separately from the provider settings. In v2.4.0,
+the classic navbar and desktop <code class="language-plaintext highlighter-rouge">dual</code> navbar show a
 Search link whenever a provider is configured. In v2.3.0, those navbar modes
 also require <code class="language-plaintext highlighter-rouge">navbar.nav</code> or an enabled theme selector. Use the search page’s
 direct address when the link is absent.
@@ -331,7 +331,7 @@ Try the demos for <a href="../demo/search_minisearch">MiniSearch</a>, <a href=".
 <a href="../demo/search_lunr">Lunr.js</a> or <a href="../demo/search_simple">Simple-Jekyll-Search</a>.
 For hosted providers, see <a href="./36-google-search">Google Custom Search</a> or
 <a href="./37-algolia-search">Algolia</a>.</p><h2 id="how-results-match" aria-label="How results match">How results match<a href="#how-results-match" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to How results match</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
-<p>In the development version, MiniSearch, Fuse.js and Lunr.js share one index,
+<p>In v2.4.0, MiniSearch, Fuse.js and Lunr.js share one index,
 <code class="language-plaintext highlighter-rouge">/assets/search.json</code>, and the same results page:</p>
 <ul>
  <li><strong>Every word must match</strong> with MiniSearch and Fuse.js, in any field. The word
@@ -359,7 +359,7 @@ to load. Search works in current browsers, including Safari 16.4 or later.</li>
 <p>If you copied a search layout or page into your site, compare it with the
 current demo source, for example
 <a href="https://github.com/dieghernan/chulapa/blob/main/docs/_pages/demo_searchminisearch.html">MiniSearch</a>.
-In the development version, a search page includes
+In v2.4.0, a search page includes
 <code class="language-plaintext highlighter-rouge">{% include search/local.html mode="page" %}</code> and loads
 <code class="language-plaintext highlighter-rouge">assets/js/chulapa_search.js</code>, which loads the index and the library itself.
 Without <code class="language-plaintext highlighter-rouge">mode="page"</code>, the include gives a box for another page, such as a

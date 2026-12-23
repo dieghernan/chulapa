@@ -2,7 +2,7 @@
 <html lang="en-US">
 <head>
     <meta charset="utf-8">
-    <!-- Chulapa Jekyll Theme - v2.3.1.dev -->
+    <!-- Chulapa Jekyll Theme - v2.4.0 -->
     <!-- MIT License -->
     <!-- Docs: https://dieghernan.github.io/chulapa -->
     <!-- Repo: https://github.com/dieghernan/chulapa -->
@@ -169,7 +169,7 @@
 <body class="d-flex flex-column" id="body">
 	<a class="sr-only sr-only-focusable chulapa-skip-link" href="#chulapa-content">Skip to content</a>
 	<noscript>
- <nav class="navbar-chulapa px-3 py-2" aria-label="primary-navigation">
+ <nav class="navbar-chulapa px-3 py-2" aria-label="Primary navigation">
     <a class="navbar-brand" href="https://dieghernan.github.io/chulapa/">Home</a>
    <ul class="navbar-nav">
        <li class="nav-item"><a class="nav-link" href="https://dieghernan.github.io/chulapa/blog/">Blog</a></li>
@@ -208,10 +208,10 @@
 			<span class="navbar-toggler-icon m-auto" aria-hidden="true">&nbsp;</span>
 		</button>
 		<div class="navbar-chulapa-fab-background" aria-hidden="true">&nbsp;</div>
-		<nav class="navbar-chulapa-fab-nav" id="navi-menu" aria-label="primary-navigation" aria-hidden="true" inert>
+		<nav class="navbar-chulapa-fab-nav" id="navi-menu" aria-label="Primary navigation" aria-hidden="true" inert>
 			<ul class="navbar-nav text-center text-uppercase font-weight-light mt-0 mb-1 py-1">
 				<li class="nav-item">
-					<a class="nav-link px-3 navbar-brand mx-1 " href="https://dieghernan.github.io/chulapa"><img src="https://dieghernan.github.io/chulapa/assets/img/site/brand-white.png" width="30" height="30" class="d-inline-block align-top rounded-lg text-center mr-1" alt="NavbarLogo">Home</a>
+					<a class="nav-link px-3 navbar-brand mx-1 " href="https://dieghernan.github.io/chulapa"><img src="https://dieghernan.github.io/chulapa/assets/img/site/brand-white.png" width="30" height="30" class="d-inline-block align-top rounded-lg text-center mr-1" alt="">Home</a>
 				</li><li class="nav-item my-0 py-1">
 					<a class="nav-link px-3 py-1" href="https://dieghernan.github.io/chulapa/blog/">Blog</a>
 				</li><li class="nav-item dropdown my-0 py-1"><button type="button" class="nav-link dropdown-toggle px-3 py-1 " id="Docs" data-toggle="dropdown" aria-expanded="false">Docs</button>
@@ -231,7 +231,7 @@
 			<div id="chulapa-content" tabindex="-1"></div>
 	<div class="h-entry d-flex flex-column flex-fill">
     <a class="u-url d-none" href="https://dieghernan.github.io/chulapa/docs/48-accessibility-reference">Invisible link to canonical for Microformats</a>
-    <img class="u-photo u-featured d-none" src="https://dieghernan.github.io/chulapa/assets/img/site/banner-docs.png" alt="Accessibility and resource-loading reference">
+    <img class="u-photo u-featured d-none" src="https://dieghernan.github.io/chulapa/assets/img/site/banner-docs.png" alt="Accessibility and resource-loading reference" loading="lazy">
 	<main class="d-flex flex-column flex-fill">
 	<header class="d-flex align-items-center hero-chulapa"><div class="container-lg py-4">
    <h1 class="p-name">Accessibility and resource-loading reference</h1><hr class="my-3">
@@ -259,7 +259,7 @@
  </nav>
  </div></div>
 		<div class="row pt-2">
-			<div class="col-lg-2 mt-lg-3 small"><span class="p-author h-card d-none" hidden><span class="p-name">dieghernan</span><a class="u-url" href="https://github.com/dieghernan/">dieghernan</a><img class="u-photo" src="https://dieghernan.github.io/chulapa/assets/img/site/dieghernan-avatar.png" alt=""></span></div>
+			<div class="col-lg-2 mt-lg-3 small"><span class="p-author h-card d-none" hidden><span class="p-name">dieghernan</span><a class="u-url" href="https://github.com/dieghernan/">dieghernan</a><img class="u-photo" src="https://dieghernan.github.io/chulapa/assets/img/site/dieghernan-avatar.png" alt="" loading="lazy"></span></div>
 			<article id="maincontent" class="col-lg-8 mt-3">
 	<button type="button" class="btn btn-primary btn-sm rounded-right position-fixed chulapa-btn-sidebar bs-canvas-anim chulapa-btn-nofocus chulapa-fa-static" id='chulapa-sidetoc-toggle' onclick="openSideBar()" aria-label="Open Sidebar" aria-expanded="false" aria-controls="sideBar" hidden>
 		<i class="fa-solid fa-plus"></i><span class="sr-only">Open Sidebar</span>
@@ -291,7 +291,7 @@ score establishes WCAG compliance for a complete site.</p><h2 id="keyboard-navig
  <tbody>
    <tr>
      <td>Skip link</td>
-     <td>First Tab stop, bypassing repeated navigation. On <code class="language-plaintext highlighter-rouge">default</code> pages, the main landmark includes the page heading and body. In the development version, on <code class="language-plaintext highlighter-rouge">minimal</code> pages with <code class="language-plaintext highlighter-rouge">show_header: true</code> it lands before the header instead of after it.</td>
+     <td>First Tab stop, bypassing repeated navigation. On <code class="language-plaintext highlighter-rouge">default</code> pages, the main landmark includes the page heading and body. In v2.4.0, on <code class="language-plaintext highlighter-rouge">minimal</code> pages with <code class="language-plaintext highlighter-rouge">show_header: true</code> it lands before the header instead of after it.</td>
    </tr>
    <tr>
      <td>Previous/Next documents</td>
@@ -333,7 +333,7 @@ establish visible focus for this toggle.</p>
 <p><strong>v2.3.0:</strong> the selector restores a visible keyboard focus indicator
 with a white outline and black outer ring on classic, floating and dual
 navigation. This fix is not included in v2.2.0.</p>
-<p><strong>Development version:</strong> the selector keeps its space in the navbar while it
+<p><strong>v2.4.0:</strong> the selector keeps its space in the navbar while it
 initializes and becomes available to keyboard navigation when ready.</p><h2 id="colors-content-and-motion" aria-label="Colors, content and motion">Colors, content and motion<a href="#colors-content-and-motion" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Colors, content and motion</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>The link/focus improvements here require v2.2.0, not
 the v2.1.0 gem or pin. Article links are underlined and keyboard focus is visible.
@@ -344,7 +344,7 @@ the actual text, links and backgrounds used by a site.</p>
 in menus, links, badges, buttons and cards. After changing colors, check text,
 focus and hover states on the published page. Explicit navigation text and
 custom semantic colors still apply.</p>
-<p>In the development version, the white title and subtitle of <code class="language-plaintext highlighter-rouge">hero</code> and
+<p>In v2.4.0, the white title and subtitle of <code class="language-plaintext highlighter-rouge">hero</code> and
 <code class="language-plaintext highlighter-rouge">splash</code> headers with a <code class="language-plaintext highlighter-rouge">header_img</code> have a dark halo that keeps them at 3:1
 or more over a white photo, in every skin. Earlier versions use an offset
 shadow that can fall below that on light photos. Busy photos can still make
@@ -359,7 +359,7 @@ names. Neither version creates captions or transcripts. Version 2.2.0
 also provides a YouTube link when JavaScript is disabled; v2.1.0 lacks that link.
 Mermaid (available in v2.2.0, not in the v2.1.0 gem or pin) uses
 <code class="language-plaintext highlighter-rouge">accTitle</code> and <code class="language-plaintext highlighter-rouge">accDescr</code> to describe a diagram; complex content still
-needs a prose equivalent. In the development version, gallery snippets take
+needs a prose equivalent. In v2.4.0, gallery snippets take
 image descriptions from <code class="language-plaintext highlighter-rouge">image_alts</code>, leave unlisted images empty as decorative
 and name each carousel with <code class="language-plaintext highlighter-rouge">label</code>, <code class="language-plaintext highlighter-rouge">Images</code> by default. Earlier versions use
 numbered placeholders, so informative photographs need custom image markup.
