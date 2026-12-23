@@ -703,7 +703,7 @@
     "section": "version",
     "doc": "55_check-theme-version.md",
     "question": "Does the v2.3.0 HTML theme version marker identify the exact commit of my unpinned remote theme? Can I use that tag or install that gem now?",
-    "expected": "A version comment alone cannot establish the exact commit, local overrides or publication. Check remote_theme for a pinned tag or Gemfile.lock for the resolved gem. Unpinned and branch selections can move. v2.3.0 is the stable release on GitHub and RubyGems. Verify the GitHub tag or RubyGems publication before installing. Cite /docs/55-check-theme-version."
+    "expected": "A version comment alone cannot establish the exact commit, local overrides or publication. Check remote_theme for a pinned tag or Gemfile.lock for the resolved gem. Unpinned and branch selections can move. v2.4.0 is the stable release on GitHub and RubyGems; v2.3.0 is also published. Verify the GitHub tag or RubyGems publication before installing. Cite /docs/55-check-theme-version."
   },
   {
     "id": "feed-coexistence-1",
@@ -808,7 +808,7 @@
     "section": "installation",
     "doc": "09_run-starter.md",
     "question": "The project starter demo says to install the project and its design differs from my copied example. Is that how I install Chulapa? Where are the real setup steps?",
-    "expected": "The demo is annotated source/sample content within the docs site, not the standalone home page/skin. Project Getting started is fictional project copy, not Chulapa setup. Link /docs/09-run-starter for copy/config/dependencies/local preview/publication. Jekyll ~>4.4 Gemfile plus matching config, no deployment workflow, remote theme pinned to v2.3.0; technical Mermaid absent v2.1.0. Preserve complete samples, do not claim profile selection or automatic publishing."
+    "expected": "The demo is annotated source/sample content within the docs site, not the standalone home page/skin. Project Getting started is fictional project copy, not Chulapa setup. Link /docs/09-run-starter for copy/config/dependencies/local preview/publication. Jekyll ~>4.4 Gemfile plus matching config, no deployment workflow, remote theme pinned to v2.4.0; technical Mermaid absent v2.1.0. Preserve complete samples, do not claim profile selection or automatic publishing."
   },
   {
     "id": "documentation-appearance-topics",
