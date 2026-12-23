@@ -462,7 +462,7 @@ layout: archive
 ---
 ```
 
-In v2.4.0, Chulapa treats that build time as no date
+In v2.4.0, <span class="chulapa">Chulapa</span> treats that build time as no date
 everywhere: card indexes, simple lists, tag and category clouds, related and
 random cards, the page header, metadata, citations and
 [feeds](./56-publish-feeds).

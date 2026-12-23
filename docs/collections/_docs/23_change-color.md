@@ -69,7 +69,7 @@ No new configuration is required.
 
 ### Shared component text
 
-Chulapa chooses the text color of its own components to reach 4.5:1 against
+<span class="chulapa">Chulapa</span> chooses the text color of its own components to reach 4.5:1 against
 their backgrounds in every skin: the hero header without an image, the landing
 page, table headers, the hover and current states of pagination and
 previous/next links, and footer text and links. Footer text keeps its softened

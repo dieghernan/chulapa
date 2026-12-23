@@ -17,7 +17,7 @@ settings and layouts are not converted automatically; check the preview before p
 {: .alert .alert-warning .p-3 .mx-2 .mb-3}
 
 To move from <span class="chulapa">Chulapa</span> to its successor, <span class="chulapa">chulapa2</span>, see
-[Should I use Chulapa or chulapa2?](./05-faq#should-i-use-chulapa-or-chulapa2).
+[Should I use <span class="chulapa">Chulapa</span> or <span class="chulapa">chulapa2</span>?](./05-faq#should-i-use-chulapa-or-chulapa2).
 
 Follow steps 1–5, then use the [migration checklist](#migration-checklist).
 For field-by-field lookup, use the [migration mappings](#layouts-and-page-front-matter) below.
