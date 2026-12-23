@@ -1,7 +1,7 @@
 {
   "posts": {
     "https://dieghernan.github.io/chulapa/": {
-      "https://github.com/dieghernan/chulapa/releases": "6a237f06dd4176d08b40f2737fcf16759a652b0064fde3978cb0fd19018b3dd2"
+      "https://github.com/dieghernan/chulapa/releases": "29f313713f9634c1f7e1559830191e06f9c9c2ed822ac135e5d61848ebad0fd4"
     },
     "https://dieghernan.github.io/chulapa/404.html": {
       "https://www.algolia.com/?utm_source=instantsearch.js&utm_medium=website&utm_campaign=poweredby": "bae0fffa3e0630ec25f27567ffa5f5fe60b4679974a380befed0e686c0334bb7"
@@ -136,7 +136,7 @@
       "https://github.com/dieghernan/chulapa-101/generate": "dd91c98e9a6320b85fb866e067b7da4e71f9b961076cfbc80cff12bd80acfc2f"
     },
     "https://dieghernan.github.io/chulapa/docs/01-install": {
-      "https://dieghernan.github.io/chulapa-101/": "0bc6cde326cf8df365eec7c20988eae57a071fd1b45e9af65275a5e301b4cae7"
+      "https://dieghernan.github.io/chulapa-101/": "46c0aae5117bc0a7a93f73d15af9c9f590e67ad7c21ebd7f052e75752df00ad4"
     },
     "https://dieghernan.github.io/chulapa/docs/02-config": {
       "https://cactus.chat/": "db7584b54b21fb71dae963c84e4f62559d138c9f17275af5bec2b1563276d9fe",
@@ -169,43 +169,43 @@
       "https://github.com/dieghernan/chulapa/blob/main/_sass/bootstrap/_variables.scss": "a86dd952c879d4f2f309edef4f6bfd6e428f8a101545cbfb58783ca446ebb246"
     },
     "https://dieghernan.github.io/chulapa/docs/04-layouts": {
-      "https://apastyle.apa.org/style-grammar-guidelines/references/examples/blog-post-references": "111b17af1436d30e238b2e062060bf53c3eb5cd370901e2f90ffc738acd6e9ce",
-      "https://apastyle.apa.org/style-grammar-guidelines/references/examples/webpage-website-references": "111b17af1436d30e238b2e062060bf53c3eb5cd370901e2f90ffc738acd6e9ce",
-      "https://developer.spotify.com/documentation/embeds/tutorials/creating-an-embed": "111b17af1436d30e238b2e062060bf53c3eb5cd370901e2f90ffc738acd6e9ce",
+      "https://apastyle.apa.org/style-grammar-guidelines/references/examples/blog-post-references": "6b54b589e74096f7a3651f5f5f6e3358e9bab6b4f82209dc6d8171ddcb42c2c7",
+      "https://apastyle.apa.org/style-grammar-guidelines/references/examples/webpage-website-references": "6b54b589e74096f7a3651f5f5f6e3358e9bab6b4f82209dc6d8171ddcb42c2c7",
+      "https://developer.spotify.com/documentation/embeds/tutorials/creating-an-embed": "6b54b589e74096f7a3651f5f5f6e3358e9bab6b4f82209dc6d8171ddcb42c2c7",
       "https://developers.google.com/search/docs/appearance/snippet": "563a9fed83e280f7eb854a08774ec8495827fe9e7c68c217d2ab8862ca695418",
       "https://developers.google.com/search/docs/appearance/structured-data/article": "563a9fed83e280f7eb854a08774ec8495827fe9e7c68c217d2ab8862ca695418",
-      "https://developers.google.com/search/docs/appearance/structured-data/breadcrumb": "111b17af1436d30e238b2e062060bf53c3eb5cd370901e2f90ffc738acd6e9ce",
-      "https://developers.google.com/search/docs/appearance/structured-data/video": "111b17af1436d30e238b2e062060bf53c3eb5cd370901e2f90ffc738acd6e9ce",
+      "https://developers.google.com/search/docs/appearance/structured-data/breadcrumb": "6b54b589e74096f7a3651f5f5f6e3358e9bab6b4f82209dc6d8171ddcb42c2c7",
+      "https://developers.google.com/search/docs/appearance/structured-data/video": "6b54b589e74096f7a3651f5f5f6e3358e9bab6b4f82209dc6d8171ddcb42c2c7",
       "https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls": "563a9fed83e280f7eb854a08774ec8495827fe9e7c68c217d2ab8862ca695418",
       "https://developers.google.com/search/docs/crawling-indexing/robots-meta-tag": "563a9fed83e280f7eb854a08774ec8495827fe9e7c68c217d2ab8862ca695418",
-      "https://dieghernan.github.io/202203_Corona-timelapse/": "111b17af1436d30e238b2e062060bf53c3eb5cd370901e2f90ffc738acd6e9ce",
+      "https://dieghernan.github.io/202203_Corona-timelapse/": "6b54b589e74096f7a3651f5f5f6e3358e9bab6b4f82209dc6d8171ddcb42c2c7",
       "https://dieghernan.github.io/chulapa-101/": "563a9fed83e280f7eb854a08774ec8495827fe9e7c68c217d2ab8862ca695418",
       "https://getbootstrap.com/docs/4.5/components/card/": "563a9fed83e280f7eb854a08774ec8495827fe9e7c68c217d2ab8862ca695418",
       "https://github.com/algolia/jekyll-algolia/blob/main/docs-src/src/options.md": "563a9fed83e280f7eb854a08774ec8495827fe9e7c68c217d2ab8862ca695418",
-      "https://github.com/allejo/jekyll-toc": "111b17af1436d30e238b2e062060bf53c3eb5cd370901e2f90ffc738acd6e9ce",
-      "https://github.com/dieghernan/chulapa-101/blob/main/index.html": "111b17af1436d30e238b2e062060bf53c3eb5cd370901e2f90ffc738acd6e9ce",
-      "https://github.com/dieghernan/chulapa/blob/main/docs/_pages/demo_searchfusejs.html": "111b17af1436d30e238b2e062060bf53c3eb5cd370901e2f90ffc738acd6e9ce",
-      "https://github.com/dieghernan/chulapa/blob/main/docs/_pages/demo_searchlunr.html": "111b17af1436d30e238b2e062060bf53c3eb5cd370901e2f90ffc738acd6e9ce",
-      "https://github.com/dieghernan/chulapa/blob/main/docs/_pages/demo_searchminisearch.html": "111b17af1436d30e238b2e062060bf53c3eb5cd370901e2f90ffc738acd6e9ce",
+      "https://github.com/allejo/jekyll-toc": "6b54b589e74096f7a3651f5f5f6e3358e9bab6b4f82209dc6d8171ddcb42c2c7",
+      "https://github.com/dieghernan/chulapa-101/blob/main/index.html": "6b54b589e74096f7a3651f5f5f6e3358e9bab6b4f82209dc6d8171ddcb42c2c7",
+      "https://github.com/dieghernan/chulapa/blob/main/docs/_pages/demo_searchfusejs.html": "6b54b589e74096f7a3651f5f5f6e3358e9bab6b4f82209dc6d8171ddcb42c2c7",
+      "https://github.com/dieghernan/chulapa/blob/main/docs/_pages/demo_searchlunr.html": "6b54b589e74096f7a3651f5f5f6e3358e9bab6b4f82209dc6d8171ddcb42c2c7",
+      "https://github.com/dieghernan/chulapa/blob/main/docs/_pages/demo_searchminisearch.html": "6b54b589e74096f7a3651f5f5f6e3358e9bab6b4f82209dc6d8171ddcb42c2c7",
       "https://github.com/dieghernan/chulapa/blob/main/docs/_pages/search.md": "563a9fed83e280f7eb854a08774ec8495827fe9e7c68c217d2ab8862ca695418",
       "https://github.com/dieghernan/chulapa/blob/main/docs/blog/index.html": "563a9fed83e280f7eb854a08774ec8495827fe9e7c68c217d2ab8862ca695418",
-      "https://github.com/dieghernan/chulapa/tree/main/_includes/components": "111b17af1436d30e238b2e062060bf53c3eb5cd370901e2f90ffc738acd6e9ce",
-      "https://github.com/dieghernan/chulapa/tree/main/_includes/snippets": "111b17af1436d30e238b2e062060bf53c3eb5cd370901e2f90ffc738acd6e9ce",
-      "https://github.com/dieghernan/chulapa/tree/main/_layouts": "111b17af1436d30e238b2e062060bf53c3eb5cd370901e2f90ffc738acd6e9ce",
-      "https://jekyllrb.com/docs/configuration/front-matter-defaults/": "111b17af1436d30e238b2e062060bf53c3eb5cd370901e2f90ffc738acd6e9ce",
+      "https://github.com/dieghernan/chulapa/tree/main/_includes/components": "6b54b589e74096f7a3651f5f5f6e3358e9bab6b4f82209dc6d8171ddcb42c2c7",
+      "https://github.com/dieghernan/chulapa/tree/main/_includes/snippets": "6b54b589e74096f7a3651f5f5f6e3358e9bab6b4f82209dc6d8171ddcb42c2c7",
+      "https://github.com/dieghernan/chulapa/tree/main/_layouts": "6b54b589e74096f7a3651f5f5f6e3358e9bab6b4f82209dc6d8171ddcb42c2c7",
+      "https://jekyllrb.com/docs/configuration/front-matter-defaults/": "6b54b589e74096f7a3651f5f5f6e3358e9bab6b4f82209dc6d8171ddcb42c2c7",
       "https://jekyllrb.com/docs/pagination/": "563a9fed83e280f7eb854a08774ec8495827fe9e7c68c217d2ab8862ca695418",
-      "https://jekyllrb.com/docs/posts/": "111b17af1436d30e238b2e062060bf53c3eb5cd370901e2f90ffc738acd6e9ce",
-      "https://jekyllrb.com/docs/static-files/": "111b17af1436d30e238b2e062060bf53c3eb5cd370901e2f90ffc738acd6e9ce",
-      "https://jekyllrb.com/docs/variables/": "111b17af1436d30e238b2e062060bf53c3eb5cd370901e2f90ffc738acd6e9ce",
+      "https://jekyllrb.com/docs/posts/": "6b54b589e74096f7a3651f5f5f6e3358e9bab6b4f82209dc6d8171ddcb42c2c7",
+      "https://jekyllrb.com/docs/static-files/": "6b54b589e74096f7a3651f5f5f6e3358e9bab6b4f82209dc6d8171ddcb42c2c7",
+      "https://jekyllrb.com/docs/variables/": "6b54b589e74096f7a3651f5f5f6e3358e9bab6b4f82209dc6d8171ddcb42c2c7",
       "https://mermaid.js.org/config/usage.html": "563a9fed83e280f7eb854a08774ec8495827fe9e7c68c217d2ab8862ca695418",
-      "https://ogp.me/": "111b17af1436d30e238b2e062060bf53c3eb5cd370901e2f90ffc738acd6e9ce",
-      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "111b17af1436d30e238b2e062060bf53c3eb5cd370901e2f90ffc738acd6e9ce",
-      "https://quarto.org/docs/authoring/create-citeable-articles.html": "111b17af1436d30e238b2e062060bf53c3eb5cd370901e2f90ffc738acd6e9ce",
-      "https://quarto.org/docs/reference/metadata/citation.html": "111b17af1436d30e238b2e062060bf53c3eb5cd370901e2f90ffc738acd6e9ce",
-      "https://scholar.google.com/intl/en/scholar/inclusion.html": "111b17af1436d30e238b2e062060bf53c3eb5cd370901e2f90ffc738acd6e9ce",
-      "https://search.google.com/test/rich-results": "111b17af1436d30e238b2e062060bf53c3eb5cd370901e2f90ffc738acd6e9ce",
-      "https://shopify.github.io/liquid/filters/date/": "111b17af1436d30e238b2e062060bf53c3eb5cd370901e2f90ffc738acd6e9ce",
-      "https://www.youtube.com/watch?v=1hXYuWTWVww": "111b17af1436d30e238b2e062060bf53c3eb5cd370901e2f90ffc738acd6e9ce"
+      "https://ogp.me/": "6b54b589e74096f7a3651f5f5f6e3358e9bab6b4f82209dc6d8171ddcb42c2c7",
+      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "6b54b589e74096f7a3651f5f5f6e3358e9bab6b4f82209dc6d8171ddcb42c2c7",
+      "https://quarto.org/docs/authoring/create-citeable-articles.html": "6b54b589e74096f7a3651f5f5f6e3358e9bab6b4f82209dc6d8171ddcb42c2c7",
+      "https://quarto.org/docs/reference/metadata/citation.html": "6b54b589e74096f7a3651f5f5f6e3358e9bab6b4f82209dc6d8171ddcb42c2c7",
+      "https://scholar.google.com/intl/en/scholar/inclusion.html": "6b54b589e74096f7a3651f5f5f6e3358e9bab6b4f82209dc6d8171ddcb42c2c7",
+      "https://search.google.com/test/rich-results": "6b54b589e74096f7a3651f5f5f6e3358e9bab6b4f82209dc6d8171ddcb42c2c7",
+      "https://shopify.github.io/liquid/filters/date/": "6b54b589e74096f7a3651f5f5f6e3358e9bab6b4f82209dc6d8171ddcb42c2c7",
+      "https://www.youtube.com/watch?v=1hXYuWTWVww": "6b54b589e74096f7a3651f5f5f6e3358e9bab6b4f82209dc6d8171ddcb42c2c7"
     },
     "https://dieghernan.github.io/chulapa/docs/05-faq": {
       "https://dieghernan.github.io/chulapa2/": "73fd28e2998d2e142cb9a627064a0dcca78febe7278c82a38930690ca8ac7ff1",
@@ -216,15 +216,15 @@
     },
     "https://dieghernan.github.io/chulapa/docs/06-accessibility-performance": {},
     "https://dieghernan.github.io/chulapa/docs/07-migration": {
-      "https://github.com/dieghernan/chulapa-101/blob/main/.github/workflows/build-chulapa-gh-pages.yml": "79b15997c6466b54ec7af8e98f9e1e77bd34471f55210ae3681bcaf164a73376",
-      "https://github.com/dieghernan/chulapa/blob/main/examples/personal-blog/Gemfile": "79b15997c6466b54ec7af8e98f9e1e77bd34471f55210ae3681bcaf164a73376"
+      "https://github.com/dieghernan/chulapa-101/blob/main/.github/workflows/build-chulapa-gh-pages.yml": "3278a30a4e514a72b78482fd1756e46dd41fa3fbfe62590d847905299f215c35",
+      "https://github.com/dieghernan/chulapa/blob/main/examples/personal-blog/Gemfile": "3278a30a4e514a72b78482fd1756e46dd41fa3fbfe62590d847905299f215c35"
     },
     "https://dieghernan.github.io/chulapa/docs/08-starter-examples": {
-      "https://github.com/dieghernan/chulapa-101": "f06dffa867af74edb8b114f882a73a6088a715c5c48e5c84c2767cee3b78611a",
-      "https://github.com/dieghernan/chulapa/tree/main/examples/personal-blog": "f06dffa867af74edb8b114f882a73a6088a715c5c48e5c84c2767cee3b78611a",
-      "https://github.com/dieghernan/chulapa/tree/main/examples/portfolio": "f06dffa867af74edb8b114f882a73a6088a715c5c48e5c84c2767cee3b78611a",
-      "https://github.com/dieghernan/chulapa/tree/main/examples/project": "f06dffa867af74edb8b114f882a73a6088a715c5c48e5c84c2767cee3b78611a",
-      "https://github.com/dieghernan/chulapa/tree/main/examples/technical-blog": "f06dffa867af74edb8b114f882a73a6088a715c5c48e5c84c2767cee3b78611a"
+      "https://github.com/dieghernan/chulapa-101": "be4a079e39779b9bd587b43d28ba4396e7a7723f27148f487a5a32e4f3b31bbb",
+      "https://github.com/dieghernan/chulapa/tree/main/examples/personal-blog": "be4a079e39779b9bd587b43d28ba4396e7a7723f27148f487a5a32e4f3b31bbb",
+      "https://github.com/dieghernan/chulapa/tree/main/examples/portfolio": "be4a079e39779b9bd587b43d28ba4396e7a7723f27148f487a5a32e4f3b31bbb",
+      "https://github.com/dieghernan/chulapa/tree/main/examples/project": "be4a079e39779b9bd587b43d28ba4396e7a7723f27148f487a5a32e4f3b31bbb",
+      "https://github.com/dieghernan/chulapa/tree/main/examples/technical-blog": "be4a079e39779b9bd587b43d28ba4396e7a7723f27148f487a5a32e4f3b31bbb"
     },
     "https://dieghernan.github.io/chulapa/docs/09-run-starter": {},
     "https://dieghernan.github.io/chulapa/docs/10-edit-menu": {},
@@ -253,8 +253,8 @@
       "https://analytics.google.com/": "ab0a745f3bc7a0207f6e2fd22d39fb4a27d2436d82981f28b59bf66b68ae3cd3"
     },
     "https://dieghernan.github.io/chulapa/docs/20-remote-theme": {
-      "https://github.com/dieghernan/chulapa-101/blob/main/.github/workflows/build-chulapa-gh-pages.yml": "282045840a2140766093684595d54adf66ca4ed842c1264837382e6d1627b819",
-      "https://github.com/dieghernan/chulapa/blob/main/examples/personal-blog/Gemfile": "282045840a2140766093684595d54adf66ca4ed842c1264837382e6d1627b819",
+      "https://github.com/dieghernan/chulapa-101/blob/main/.github/workflows/build-chulapa-gh-pages.yml": "4c172d753a4621a1e76da7d5d9b5aaa83bd6931a9a8c5fb5fb973b343d03dc03",
+      "https://github.com/dieghernan/chulapa/blob/main/examples/personal-blog/Gemfile": "4c172d753a4621a1e76da7d5d9b5aaa83bd6931a9a8c5fb5fb973b343d03dc03",
       "https://github.com/dieghernan/chulapa/releases": "282045840a2140766093684595d54adf66ca4ed842c1264837382e6d1627b819"
     },
     "https://dieghernan.github.io/chulapa/docs/21-gem-theme": {
