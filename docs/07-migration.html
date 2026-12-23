@@ -299,7 +299,7 @@ paths and CSS to the new theme. For site-wide additions, prefer the supported
 <a href="./45-custom-hooks">custom hooks reference</a>
 over copying a complete theme layout.</p><h2 id="2-switch-to-a-pinned-remote-theme" aria-label="2. Switch to a pinned remote theme">2. Switch to a pinned remote theme<a href="#2-switch-to-a-pinned-remote-theme" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to 2. Switch to a pinned remote theme</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>In <code class="language-plaintext highlighter-rouge">_config.yml</code>, remove the old <code class="language-plaintext highlighter-rouge">theme</code> and replace any existing <code class="language-plaintext highlighter-rouge">remote_theme</code>:</p>
-<div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="na">remote_theme</span><span class="pi">:</span> <span class="s">dieghernan/chulapa@v2.3.0</span>
+<div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="na">remote_theme</span><span class="pi">:</span> <span class="s">dieghernan/chulapa@v2.4.0</span>
 </code></pre></div></div>
 <p>Add these entries to your existing <code class="language-plaintext highlighter-rouge">plugins</code> list, keeping unrelated plugins:</p>
 <div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="na">plugins</span><span class="pi">:</span>
@@ -453,8 +453,6 @@ is ready, then check the publishing run in <strong>Actions</strong>.</li>
  <li>Open the address in <strong>Settings &gt; Pages</strong> and repeat the checklist’s live checks.
 Analytics may load only in production; verify it there.</li>
 </ol><h2 id="upgrade-to-v240" aria-label="Upgrade to v2.4.0">Upgrade to v2.4.0<a href="#upgrade-to-v240" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Upgrade to v2.4.0</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
-<p>Use the published version in the installation instructions above until the
-v2.4.0 tag or gem is available.</p>
 <p>When upgrading from v2.3.0, check these changes in v2.4.0:</p>
 <ul>
  <li><strong>Local search.</strong> MiniSearch, Fuse.js and Lunr.js share one index and one
@@ -524,7 +522,7 @@ built-in feeds</a>.</li>
 <ul class="task-list">
  <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" disabled="disabled" />Save a backup or migration branch and record important URLs.</li>
  <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" disabled="disabled" />Review local layouts, includes and assets for old theme overrides.</li>
- <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" disabled="disabled" />Set <code class="language-plaintext highlighter-rouge">remote_theme: dieghernan/chulapa@v2.3.0</code> and remove conflicting theme settings.</li>
+ <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" disabled="disabled" />Set <code class="language-plaintext highlighter-rouge">remote_theme: dieghernan/chulapa@v2.4.0</code> and remove conflicting theme settings.</li>
  <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" disabled="disabled" />Install and enable both remote-theme and include-cache plugins.</li>
  <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" disabled="disabled" />Translate layouts and front matter, including <code class="language-plaintext highlighter-rouge">_config.yml</code> defaults.</li>
  <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" disabled="disabled" />Replace old theme-specific includes and classes used in content.</li>
