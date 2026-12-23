@@ -35,7 +35,7 @@ jobs:
           echo "file=chulapa-jekyll-${version}.gem" >> "$GITHUB_OUTPUT"
 
       - name: Configure RubyGems.org trusted publishing
-        uses: rubygems/configure-rubygems-credentials@v1
+        uses: rubygems/configure-rubygems-credentials@v2.2.0
 
       - name: Push to RubyGems.org
         run: gem push "${{ steps.build.outputs.file }}"

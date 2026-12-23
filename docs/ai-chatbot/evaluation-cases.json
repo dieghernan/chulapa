@@ -32,7 +32,7 @@
     "section": "layouts",
     "doc": "04_layouts.md",
     "question": "How do I add video metadata, and will that make YouTube load immediately?",
-    "expected": "In v2.3.0, supported video includes generate structured data automatically. Supply accurate name, thumbnail_url, upload_date, description and duration as available. In the development version, JSON-LD is added only with name, a thumbnail and upload_date; microdata remains without them. Only deferred YouTube can use its preview automatically. For immediate YouTube playback use nolazy=true; metadata does not change loading. Link /docs/04-layouts#optional-video-metadata."
+    "expected": "In v2.3.0, supported video includes generate structured data automatically. Supply accurate name, thumbnail_url, upload_date, description and duration as available. In v2.4.0, JSON-LD is added only with name, a thumbnail and upload_date; microdata remains without them. Only deferred YouTube can use its preview automatically. For immediate YouTube playback use nolazy=true; metadata does not change loading. Link /docs/04-layouts#optional-video-metadata."
   },
   {
     "id": "layouts-jsonld-primary-image-1",
@@ -67,7 +67,7 @@
     "section": "include-cache",
     "doc": "04_layouts.md",
     "question": "Can I replace every include with include_cached to speed up builds? How are the layout components organized in the v2.2.0?",
-    "expected": "No blanket replacement. Pass all page-dependent inputs as include parameters; keep helpers that assign caller variables and custom hooks reading page context uncached. compress wraps minimal, then default or landingpage; archive/cloud/index layouts inherit default, search is standalone. Collection indexes share collection-documents and related/random share recommendations. Development caching reuses fixed footer content and cloud entries; comments keep page-specific inputs. No new configuration settings or claim this is released in v2.1.0."
+    "expected": "No blanket replacement. Pass all page-dependent inputs as include parameters; keep helpers that assign caller variables and custom hooks reading page context uncached. compress wraps minimal, then default or landingpage; archive/cloud/index layouts inherit default, search is standalone. Collection indexes share collection-documents and related/random share recommendations. v2.4.0 caching reuses fixed footer content and cloud entries; comments keep page-specific inputs. No new configuration settings or claim this is released in v2.1.0."
   },
   {
     "id": "layouts-head-formatting-1",
@@ -319,7 +319,7 @@
     "section": "collections",
     "doc": "04_layouts.md",
     "question": "How do I show five newest posts as cards? Will show_bottomnavs also link arbitrary pages?",
-    "expected": "indexcategory index_sortdate descending index_items5; show_bottomnavs uses page.previous/page.next supplied by Jekyll and does not link arbitrary pages. In development the links use full destination titles with visual ellipsis when needed."
+    "expected": "indexcategory index_sortdate descending index_items5; show_bottomnavs uses page.previous/page.next supplied by Jekyll and does not link arbitrary pages. In v2.4.0 the links use full destination titles with visual ellipsis when needed."
   },
   {
     "id": "snippets-1",
@@ -452,7 +452,7 @@
     "section": "migration",
     "doc": "07_migration.md",
     "question": "I already have a Jekyll site with layout: post, a local _layouts/default.html and subscribers using /feed.xml. How do I migrate safely to Chulapa using a released remote theme?",
-    "expected": "Link the migration guide/checklist. Branch/backup, explicitly preserve url/baseurl/permalink and public addresses. Pin remote_theme: dieghernan/chulapa@v2.3.0, remove conflicting theme settings, install AND enable remote-theme/include-cache plugins. Local _layouts/default.html overrides the theme: review/adapt useful files, never blanket-delete. Replace old layout: post with layout: default and header_type: post. Preserve existing jekyll-feed /feed.xml subscribers without built-in path collisions. Preview/publish and verify old URLs. Exhaustive unrelated integration/feature/release inventories are optional unless asked; any added facts must be correct."
+    "expected": "Link the migration guide/checklist. Branch/backup, explicitly preserve url/baseurl/permalink and public addresses. Pin remote_theme: dieghernan/chulapa@v2.4.0, remove conflicting theme settings, install AND enable remote-theme/include-cache plugins. Local _layouts/default.html overrides the theme: review/adapt useful files, never blanket-delete. Replace old layout: post with layout: default and header_type: post. Preserve existing jekyll-feed /feed.xml subscribers without built-in path collisions. Preview/publish and verify old URLs. Exhaustive unrelated integration/feature/release inventories are optional unless asked; any added facts must be correct."
   },
   {
     "id": "skin-font-failure-1",
