@@ -12,7 +12,7 @@ Dir.mktmpdir("chulapa-navigation-names-") do |source|
   %w[_layouts _includes _sass _data assets].each { |dir| FileUtils.cp_r(File.join(root, dir), source) }
   FileUtils.rm_rf(File.join(source, "assets/css"))
   File.write(File.join(source, "page.md"), "---\nlayout: default\ntitle: Page\n---\nBody\n")
-  [nil, "fab", "dual"].product([nil, "Brand"]).each do |style, title|
+  [nil, "fab", "dual"].product([nil, "", " ", "Brand"]).each do |style, title|
     Dir.mktmpdir("chulapa-navigation-out-") do |output|
       Jekyll::Site.new(Jekyll.configuration(
         "source" => source, "destination" => output, "quiet" => true, "title" => "My \"site\"",
@@ -27,7 +27,7 @@ Dir.mktmpdir("chulapa-navigation-names-") do |source|
       raise "Floating menu name: #{name}" if style == "dual" && !labels.include?("Site menu")
       logos = doc.css(".navbar-brand img")
       raise "Brand logo missing: #{name}" if logos.empty?
-      expected = title ? "" : "My \"site\""
+      expected = title.to_s.strip != "" ? "" : "My \"site\""
       raise "Logo alternative: #{name}: #{logos.map { |logo| logo['alt'] }}" unless logos.all? { |logo| logo["alt"] == expected }
       index = JSON.parse(File.read(File.join(output, "assets/search.json")))
       raise "Page missing from the search index" unless index.any? { |entry| entry["title"] == "Page" }
