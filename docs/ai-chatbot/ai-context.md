@@ -42,9 +42,16 @@ Source: https://dieghernan.github.io/chulapa/docs/21-gem-theme
 Add gem "chulapa-jekyll" to Gemfile; bundle install; set theme: chulapa-jekyll in _config.yml; remove remote_theme and unused remote-theme plugin/dependency. Enable jekyll-include-cache in plugins. bundle update chulapa-jekyll updates theme/dependencies within existing constraints. Preview with bundle exec jekyll serve. Local matching files override theme files; review/merge them during upgrades. Unknown include_cached: install/enable jekyll-include-cache and restart build.
 ## Migrating an existing Jekyll site
 Source: https://dieghernan.github.io/chulapa/docs/07-migration
-Branch/backup, record URLs; preserve url/baseurl, permalink and domain. Pin remote_theme: dieghernan/chulapa@v2.3.0, remove old theme conflicts and install/enable remote-theme/include-cache. Review local _layouts/, _includes/ and assets/ overrides; retain useful customizations, prefer hooks over copied layouts.
-Review page front matter and config defaults: explicit page layouts win; ordinary posts/pages use default with header_type post/base. Old theme options are not translated. Use author mapping (author.name), exact skin name; rebuild navbar/footer links. Preserve search page/path with matching search.provider and search.landing_page/permalink; existing comment mappings and analytics must not be duplicated. Preserve existing /feed.xml with jekyll-feed if needed, avoiding built-in /atom.xml and /rss.xml collisions.
-Guide: migrations, Actions, troubleshooting and v2.3.0 checks for icons, scripts, Fuse and feeds. Verify old URLs, metadata and mobile/keyboard behavior. Mermaid/PhotoSwipe/GoatCounter require v2.2.0+.
+Branch/backup; record URLs. Preserve url/baseurl/permalink/domain. Pin remote_theme: dieghernan/chulapa@v2.3.0; remove conflicting theme settings. Install jekyll-remote-theme and jekyll-include-cache in Gemfile AND enable both in existing plugins; bundle install. Local _layouts/, _includes/ and assets/ override theme paths: _layouts/default.html wins; adapt useful files, prefer hooks, no blanket deletion. Old layout: post is NOT a built-in layout; replace it in existing posts:
+```yaml
+layout: default
+header_type: post
+```
+Pages use default/base; explicit page values beat defaults.
+Adapt author.name/exact skin name, navbar/footer, matching search provider/page/permalink, existing comment IDs and duplicate analytics. Keep jekyll-feed /feed.xml for subscribers, separate from built-in /atom.xml and /rss.xml; built-in feeds need dates/include_on_feed: true. Mermaid/PhotoSwipe/GoatCounter need v2.2.0+. Guide has checklist, Actions setup, common problems and v2.3.0 checks for icons, scripts, Fuse and feeds. Keep/adapt working deployment; restart local Jekyll after config edits; preview/publish/check old URLs, metadata, mobile/keyboard.
+## Migration field mappings
+Source: https://dieghernan.github.io/chulapa/docs/07-migration#layouts-and-page-front-matter
+Lookup tables inside the migration guide; patterns, not automatic conversions. Old layout: page uses layout: default + header_type: base. Old image/cover uses header_img + suitable header_type. Old toc: true uses show_toc: true. Page comments: true uses show_comments: true plus configured provider/comment-capable layout. Page search: false uses include_on_search: false (local indexes only). Algolia: algolia.files_to_exclude plus reupload, not that flag; Google indexing independent. Explicit page front matter wins over defaults. No new options.
 ## chulapa2, the successor (alpha)
 Source: https://dieghernan.github.io/chulapa/docs/05-faq
 Separate Bootstrap 6 theme, alpha preview; breaking changes possible. Chulapa stays stable and gets fixes; no need to move. Needs Jekyll 4.3+, GitHub Actions; update BS4/jQuery code. Guide: https://dieghernan.github.io/chulapa2/docs/migrating-from-chulapa
@@ -102,8 +109,12 @@ url: origin; baseurl: /repository or ""; repository: owner/repo; locale: HTML la
 Source: https://dieghernan.github.io/chulapa/docs/02-config
 v2.3.0 JSON-LD: site author URL=home via url/baseurl, no About. Guest: author.url, sorted HTTP(S) links, else page-local ID. sameAs: profiles; no inherited guest avatar/location. Publisher separate.
 Publisher setup: https://dieghernan.github.io/chulapa/docs/60-person-publisher
-Since v2.1.0 publisher.type: Person or Organization; default/fallback is Organization. Set type: Person explicitly in the existing mapping; preserve fields. name/url identify editor; Person uses image/site avatar, ignores logo; Organization uses logo. Paths: url/baseurl. Guests independent; check public JSON-LD. No rich guarantees.
-Font Awesome default: 7 in v2.3.0, 6 in v2.2.0. fa_version: 6/5; fa_v4_support adds hosted v4 shims. fa_kit_code uses kit version and compatibility. Legacy fa5_kit_code wins.
+Since v2.1.0 publisher.type: Person or Organization; default/fallback is Organization. Set type: Person explicitly in the existing mapping; preserve other fields. name/url identify it. Organization uses logo; Person uses image (fallback site author.avatar), ignores logo. Paths use url/baseurl. Guest authors independent. Change only this field inside existing publisher (keep name/url/image):
+```yaml
+  type: Person
+```
+Restart local Jekyll if used; publish/check JSON-LD publisher on home/post and image/url with baseurl. No search guarantee.
+Font Awesome default: 7 in v2.3.0, 6 in v2.2.0. fa_version: 6/5; fa_v4_support adds hosted v4 shims. fa_kit_code uses kit version and compatibility. Legacy fa5_kit_code wins: remove on migration.
 ## Google Analytics 4
 Source: https://dieghernan.github.io/chulapa/docs/19-google-analytics
 Source: https://dieghernan.github.io/chulapa/docs/02-config#google-analytics
@@ -113,7 +124,7 @@ Source: https://dieghernan.github.io/chulapa/docs/18-goatcounter
 Source: https://dieghernan.github.io/chulapa/docs/02-config#goatcounter-analytics
 Set goatcounter: "https://YOUR-CODE.goatcounter.com/count" to the full public HTTPS counting endpoint, not code/dashboard alone. Self-hosted https://stats.example.org/count also works; do not add site's baseurl. Separate GoatCounter account/site required, no API key/plugin. Async https://gc.zgo.at/count.js loads only for nonempty HTTPS endpoint in JEKYLL_ENV=production; normal local preview does not load it, upstream ignores localhost.
 Use built-in config, not duplicate custom scripts. Clear gtag_id/analytics_id for GoatCounter-only; otherwise both services count. Publish; visit live page and allow dashboard reporting time. For missing visits check environment, endpoint, blockers and CSP allowances for script/counting address. No visible visitor counter/custom events.
-Same-domain canonical path is preferred (www/non-www equivalent); cross-domain canonicals ignored in favor of browser path. Existing canonical includes baseurl; no extra canonical tag needed. Not in v2.1.0.
+GoatCounter tracking only, not canonical metadata: same-domain canonical path is preferred (www/non-www equivalent); cross-domain canonicals ignored for counting in favor of browser path. Existing canonical includes baseurl; no extra canonical tag needed. Not in v2.1.0.
 ## Appearance reference
 Source: https://dieghernan.github.io/chulapa/docs/03-theming
 chulapa-skin.skin: exact case-sensitive filename without .scss; unknown names fail Sass import. Default none; auto selects generated-palette skin. chulapa-skin.highlight defaults to default; Rouge supplies syntax highlighting. vars maps Sass names/expressions without $ or semicolons.
@@ -212,6 +223,7 @@ Source: https://dieghernan.github.io/chulapa/docs/04-layouts#options
 mathjax: true works in default, minimal and landingpage via the shared head. minimal lacks only author panels/TOCs. Page front matter: show_toc: true adds in-page TOC; show_sidetoc: true adds sidebar. For sidebar h2–h5 set show_sidetoc: true, h_min: 2, h_max: 5 in page front matter, NOT config root. Defaults 2/4. kramdown.toc_levels does not control theme TOCs. Only headings with IDs appear: Markdown generates IDs; HTML needs explicit IDs.
 v2.2.0: automatic active section for in-page/sidebar/kramdown TOCs with JS, aria-current="location"; only included/rendered headings (skip hidden/closed). No new YAML or focus/Tab changes; anchors work without JS.
 ## More layouts and content navigation
+Source: https://dieghernan.github.io/chulapa/docs/04-layouts#options
 Source: https://dieghernan.github.io/chulapa/docs/04-layouts#landing-page
 Source: https://dieghernan.github.io/chulapa/docs/04-layouts#minimal
 Source: https://dieghernan.github.io/chulapa/docs/04-layouts#archive
@@ -222,6 +234,15 @@ archive: collection docs by date; include_collection: posts,demo (no underscores
 indexcategory: document cards; index_sort default name, descending; index_sort_asc: true ascending; index_items default 10.
 v2.3.0: show_author:false keeps hidden h-card p-author and listing authors. Visible cards wrap names; details go below on mobile. Atom profiles: own author.url or first HTTP(S) link. Guests never inherit site identity. Unnamed guests: Guest author; missing site name: Unknown author. RSS: dc:creator for known names. /docs/56-publish-feeds.
 Flags: show_author, show_date (published/modified), show_categories/show_tags, show_breadcrumb (skip blank URLs). show_sociallinks: X/Bluesky (FA5 text); Facebook/WhatsApp/LinkedIn from 576px. show_bottomnavs: page.previous/page.next. Dev links use CSS ellipsis.
+Merge in page front matter; keep layout/title/lists:
+```yaml
+show_breadcrumb: true
+breadcrumb_list:
+  - {label: Home, url: /}
+project_links:
+  - {url: "https://github.com/a/b", icon: fab fa-github, label: GitHub}
+```
+project_links: page, not _config.yml root.
 Defaults: scope.path:"", scope.type:posts, values.layout:default. Front matter wins; boolean false, not "false".
 ## Related and random article cards
 Source: https://dieghernan.github.io/chulapa/docs/04-layouts#options
@@ -232,8 +253,15 @@ Sources: https://dieghernan.github.io/chulapa/docs/02-config#search-engines
 https://dieghernan.github.io/chulapa/docs/12-fusejs-search
 https://dieghernan.github.io/chulapa/docs/36-google-search
 https://dieghernan.github.io/chulapa/docs/37-algolia-search
-search.provider: fusejs, minisearch (v2.4.0), lunr, simplesearch, algolia or google. Recommend minisearch or fusejs; lunr is fixes-only (switch by changing provider). Create/reuse page with layout: search, title: Search and permalink matching search.landing_page (default /search); provider alone creates no page. Fuse example search: { provider: fusejs, landing_page: /search }, no account/API/plugin; Chulapa 101 already configured. Avoid duplicate output/baseurl prefixes. v2.3.0 classic/desktop dual Search needs navbar.nav or theme selector; v2.4.0 shows it with the provider alone. Open the landing URL with baseurl.
-Local indexes build-time; include_on_search: false is DOCUMENT FRONT MATTER (or defaults.values), NEVER nested under search; excludes pages; search.maxwords default 30 content words/document. Legacy lunr_maxwords, simplesearch_maxwords, fusejs_maxwords take precedence over shared maxwords. search.show_attrib: false hides local attribution; search.algolia_logo is separate (check plan requirements).
+search.provider: fusejs, minisearch (v2.4.0), lunr, simplesearch, algolia or google. Recommend minisearch or fusejs; lunr is fixes-only (switch by changing provider). Create/reuse page with layout: search, title: Search and permalink matching search.landing_page (default /search); provider alone creates no page. Local engines need no account/key/plugin; Chulapa 101 has Fuse. /find under baseurl /my-blog:
+```yaml
+# _config.yml
+search:
+  provider: fusejs
+  landing_page: /find
+```
+Page front matter: layout: search, title: Search, permalink: /find. Public path /my-blog/find; NEVER /my-blog/find in landing_page/permalink. v2.3.0 classic/desktop dual Search link needs navbar.nav or theme selector; v2.4.0 shows it with the provider alone.
+Local indexes combine site.pages and site.documents at build time; include_on_search: false: document front matter/defaults.values, NEVER inside search; excludes pages; search.maxwords default 30 content words/document. Legacy lunr_maxwords, simplesearch_maxwords, fusejs_maxwords take precedence over shared maxwords. search.show_attrib: false hides local attribution; search.algolia_logo is separate (check plan requirements).
 Algolia uses an uploaded index; include_on_search only ranks; exclude with algolia.files_to_exclude. Docs use Algolia; upload recipe below. Google: google_cse_id for a configured engine; build/local exclusions do not control its crawler.
 Dev: MiniSearch/Fuse/Lunr share /assets/search.json (no dates/series panel; skips untitled or robots: noindex pages) and assets/js/chulapa_search.js; library loads from jsDelivr with SRI on first search (network; retries). MiniSearch/Fuse: every word must match, prefix, typo from 5 letters, accents ignored; Lunr: any word. Search page: max 50, ?q= links; other boxes (404): 8 + See all results. Copied pages: search/local.html mode="page" + chulapa_search.js.
 v2.3.0: Fuse 7.5 modules; scores/order may change. Copied adapters: type="module", no fuse.min.js tag; not file://.
@@ -282,7 +310,14 @@ navbar:
 footer.links: label, icon (complete Font Awesome class, e.g. "fas fa-envelope", not "envelope"), url (plain email without mailto: allowed). footer.copyright: custom HTML/text. Merge existing lists, retain other links/brand/style/expand/copyright. Menu entry does not create page; use paths without baseurl, publish and follow destinations.
 ## SEO controls
 Source: https://dieghernan.github.io/chulapa/docs/65-search-visibility
-Guide: /docs/65-search-visibility; cards are optional. robots noindex, sitemap: false and local-search exclusions are independent, never privacy. og_image social; header_img visible; schema_image article JSON-LD.
+Guide discovery: /docs/65-search-visibility; cards are alternatives, no setup recipe. robots controls crawlers; sitemap: false controls sitemap; neither changes local search or provides privacy. og_image social; header_img visible; schema_image article JSON-LD.
+For search exclusion merge into existing page front matter; preserve layout/title/permalink:
+```yaml
+robots: "noindex, follow"
+sitemap: false
+include_on_search: false
+```
+sitemap: false applies to jekyll-sitemap and v2.3.0 /sitemap.txt; include_on_search: false excludes local indexes (MiniSearch/Fuse/Lunr/Simple). Algolia: set algolia.files_to_exclude for the source file in existing _config.yml and reupload the index; local flag is not exclusion. Google Custom Search uses external indexing. Page remains public; no instant removal. Let crawlers read noindex; do not block in robots.txt. Publish/rebuild; check page loads, HTML robots, sitemap absence and local results; verify Algolia uploaded records.
 ## Page metadata and article images
 v2.3.0 /sitemap.txt: output collections + HTML canonical URLs; sitemap: false excludes, noindex does not. No dedup/assets/plugin needed. XML uses actual URLs. Verify/submit public URL.
 Source: https://dieghernan.github.io/chulapa/docs/04-layouts#seo-metadata
@@ -290,11 +325,25 @@ Source: https://dieghernan.github.io/chulapa/docs/04-layouts#social-locales-and-
 Source: https://dieghernan.github.io/chulapa/docs/04-layouts#article-images
 Source: https://dieghernan.github.io/chulapa/docs/64-post-sharing
 Source: https://dieghernan.github.io/chulapa/docs/62-canonical-article
-canonical_url: HTTP(S) or /site-path; metadata/feed links, no redirect. jekyll-sitemap uses actual URL; sitemap: false excludes copy. Keep per-page pagination canonicals.
-seo_title replaces complete browser/structured title; og_title social title; title visible heading. Description fallback: page description, excerpt, home-page site description, content. og_image_alt/width/height/type describe supplied image, not inspected; page-specific images do not inherit site image metadata.
+canonical_url: original HTTP(S) URL or /site-path; external originals supported. No redirect; updates canonical/og:url/JSON-LD/feed, not sitemap. jekyll-sitemap lists COPY URL, not canonical target; sitemap: false excludes COPY, not original. Merge into the copy's existing front matter, preserving layout/permalink/content:
+```yaml
+canonical_url: https://example.com/original-article/
+sitemap: false
+```
+Keep pagination canonicals. Publish; inspect canonical/og:url/JSON-LD/feed and COPY URL absence from sitemap. GoatCounter counting rules do NOT apply to canonical metadata.
+seo_title replaces complete browser/structured title; inspect HTML <title>, not a seo_title tag; og_title social title; title visible heading. Description fallback: page description, excerpt, home-page site description, content. og_image_alt, og_image_width, og_image_height, og_image_type describe supplied image, not inspected; page-specific images do not inherit site image metadata.
 locale sets HTML language; zh-Hant needs separate og_locale: zh_TW. og_locale_alternate lists real translated locales; [] clears inherited alternates; no translations/hreflang generation. og_type: article enables article metadata for another collection. og_article_author/og_article_section override author URL/first category; guest authors without URL do not inherit site's URL.
 v2.3.0: archive/card/tag/category JSON-LD lists report count; custom lists need markup. dateModified requires last_modified_at, never date. Source: https://dieghernan.github.io/chulapa/docs/02-config#seo.
 schema_image: URL/list for post BlogPosting, fallback page og_image then header_img. Relative images use url/baseurl; no cropping/validation or visible/social image changes.
+Sharing-image task: upload/use real assets/img/article.jpg; merge into existing post front matter (plain paths, no Liquid in YAML):
+```yaml
+description: An evening walk in Madrid.
+og_title: An evening walk
+og_image: /assets/img/article.jpg
+og_image_alt: A street in Madrid at night
+schema_image: /assets/img/article.jpg
+```
+Preserve title/layout/permalink; do not add header_img for metadata-only tasks or insert a body image. Theme resolves paths using url/baseurl. Publish image/post; inspect og:title, description, og:image, og:image:alt and BlogPosting image array; open image URLs with baseurl; check unchanged heading. No crops or guaranteed previews/ranking; sharing previews can be cached.
 ## Alerts, captions and footnotes
 Source: https://dieghernan.github.io/chulapa/docs/49-add-alert
 Source: https://dieghernan.github.io/chulapa/docs/50-add-caption
@@ -324,8 +373,8 @@ Source: https://dieghernan.github.io/chulapa/docs/43-yaml-errors
 Read failed build filename/line and preceding edits; check indentation, quotes and duplicate sections. YAML Lint or bundle exec jekyll build checks syntax, not valid skin/provider names or field locations. Compare reference; rebuild. Skin previews do not save own site settings; use the skin task.
 ## Subscription feeds
 Source: https://dieghernan.github.io/chulapa/docs/56-publish-feeds
-Source: https://dieghernan.github.io/chulapa/docs/57-jekyll-feed
-For all posts, merge this default with existing defaults; date also required:
+Built-in /atom.xml and /rss.xml select ONLY posts/collection documents with boolean include_on_feed: true AND date. Standalone pages outside collections are NOT selected by layout/permalink/date/feed flags.
+Merge into existing posts scope values; preserve defaults; append only if scope missing:
 ```yaml
 defaults:
   - scope:
@@ -334,9 +383,12 @@ defaults:
     values:
       include_on_feed: true
 ```
-In v2.3.0, the same entries are available as JSON Feed 1.1 at `/feed.json`. Share `/subscribe/` for a browser preview with recent entries and links to Atom, RSS and JSON Feed. These addresses are relative to the site base URL.
-
-jekyll-feed /feed.xml coexists with built-in /atom.xml, /rss.xml; same-path outputs collide. Preserve subscribers; no YAML disable switch. include_on_feed selects posts/collection documents, not ordinary pages or plugin entries. Collections need output: true for linked articles to exist; feed opt-in does not publish them. Set collection dates explicitly; dev: an undated document joins feeds only with last_modified_at (its feed date; no publication date).
+v2.3.0 adds JSON Feed 1.1 at /feed.json and /subscribe/, a browser preview linking Atom, RSS and JSON Feed. Addresses are relative to baseurl.
+Exclude one post: include_on_feed: false in its front matter overrides true defaults; no plugin needed. Posts get filename dates; explicitly date collections for Jekyll 3/4 consistency. Dev: an undated document joins feeds only with last_modified_at (its feed date; no publication date).
+Collection 404: output: true inside that collection's existing _config.yml collections mapping; preserve settings. Feed opt-in does not publish articles; build/publish does. Opening the URL only verifies publication. Publish/check feeds with baseurl in a reader; follow recent links. Empty feed: check include_on_feed/date, specific defaults/latest build.
+## Feed coexistence
+Source: https://dieghernan.github.io/chulapa/docs/57-jekyll-feed
+Keep jekyll-feed /feed.xml address/dependency/plugin for subscribers; /atom.xml or /rss.xml collisions are unsafe; no theme YAML disable switch. include_on_feed controls theme feeds ONLY, never plugin selection. Standard head still advertises built-in Atom/RSS when plugin/footer uses /feed.xml.
 ## Check theme version
 Source: https://dieghernan.github.io/chulapa/docs/55-check-theme-version
 Remote: inspect remote_theme; tag=release, unpinned/branch can move. No exact commit check. Gem: chulapa-jekyll in Gemfile.lock. Published HTML source: search <!-- Chulapa Jekyll Theme - VERSION NUMBER HERE -->; marker gives version. Development markers say (development) or unreleased. Missing marker: inspect local _layouts/ and _includes/ overrides. It identifies neither unpinned commit nor local overrides; review overrides manually. Cite this guide, not custom-head/docs index.
@@ -349,7 +401,7 @@ Source: https://dieghernan.github.io/chulapa/docs/04-layouts#layout-structure-an
 Source: https://dieghernan.github.io/chulapa/docs/04-layouts#javascript-assets-and-local-overrides
 jekyll-include-cache required. Dev caches fixed footer/cloud entries; comments retain page-specific inputs in footer.html. Pass every page-dependent input to include_cached; use ordinary include for caller-assigning helpers (canonical URL/language) and hooks reading page context. Never blanket-replace includes.
 Hierarchy: compress -> minimal -> default/landingpage; archive/cloudtag/cloudcategory/indexcategory inherit default; search standalone. Development refactoring only: collection indexes share components/collection-documents; related/random share components/recommendations (internal renderers, not settings).
-Custom shells load components/scripts.html once: jQuery Slim 3.5.1/Popper 1.16.1/Bootstrap 4.6.2 (v2.3.0), fab/dual navigation. Minimal also loads chulapa_script.js. Dev uses .min.js for both shared scripts. Custom Lunr/Fuse adapters need assets/js/chulapa_search.js, library and store first. Review overrides.
+Custom shells load components/scripts.html once: jQuery Slim 3.5.1/Popper 1.16.1/Bootstrap 4.6.2 (v2.3.0), fab/dual chulapa_navigation.js once. Minimal also loads chulapa_script.js. Dev uses .min.js for both shared scripts. Custom Lunr/Fuse adapters need assets/js/chulapa_search.js, provider library and generated store before adapter. Review overrides.
 ## Markdown formatting
 Source: https://dieghernan.github.io/chulapa/docs/markdown-cheatsheet
 **bold**, _italic_, ~~strikethrough~~; blank-line paragraphs; #..###### headings; [label](URL), ![alt](URL), > blockquote; - bullets, 1. ordered list; backtick inline code, language-labelled fences (js/ruby/html/yaml). Pipe tables use separator rows; colons align columns. Sample kramdown GFM differs from some extensions requiring kramdown.input: Kramdown; check generated output.
@@ -383,13 +435,14 @@ locale sets HTML language and dev show_date language. Manual datetranslate accep
 {% include snippets/datetranslate.html date=formatted lang="es-ES" %}
 English/French/Spanish/German/Italian; others keep English (dev: as typed; de capitalized). Format controls order/punctuation. search.label/related_label/random_label configurable; some UI stays English.
 ## Additional navigation and community questions
-Published files stay public: robots.txt, robots noindex and sitemap: false are not access control. Privacy needs hosting authentication or not publishing.
-Header types: base, post, hero, image, splash (hero is not splash). project_links entries url/icon/label become header buttons. words_per_minute defaults 200. paginator_maxnum numbered window defaults 3, clamped 2..total; first/last/previous/next are separate.
-include_collection filters collections, not categories. For custom category cards:
+Source: https://dieghernan.github.io/chulapa/docs/02-config
+robots.txt/noindex/sitemap: false are not access control. Privacy needs hosting auth or not publishing.
+_config.yml root: words_per_minute default 200; paginator_maxnum default 3 (numbered window, clamp 2..total; does NOT enable pagination). First/last/previous/next separate. hero is not splash.
+include_collection filters collections, not categories; category cards:
 {% assign music_posts = site.categories.music %}
 {% include_cached components/indexcards.html cacheddocs=music_posts cachedlimit=5 %}
-Not a built-in category front-matter setting. Bootstrap HTML <button class="btn btn-primary">Example</button> works; Markdown button link [Docs](/docs/){: .btn .btn-primary} needs (URL).
-Missing include: bundle install, bundle exec jekyll serve, verify theme/remote_theme/plugins. An error alone is not a diagnosis; request config/versions if unresolved.
+Not a built-in category option. Bootstrap <button class="btn btn-primary">Example</button> works; Markdown button link [Docs](/docs/){: .btn .btn-primary} needs (URL).
+Missing include: bundle install; bundle exec jekyll serve; check theme/remote_theme/plugins; if unresolved ask config/version before diagnosis.
 ## Public RSS feed
 Source: https://dieghernan.github.io/chulapa/rss.xml
 Share this URL; latest entries are unknown and cannot be fetched.
@@ -470,7 +523,6 @@ include_missdates: true
 ```
 Five newest post cards need layout: indexcategory, include_collection: posts, index_sort: date, index_sort_asc: false, index_items: 5 in page front matter. Default sorting is name, not date.
 Sass switches including enable-rounded belong under chulapa-skin.vars, never _config.yml root. Fonts already loaded via googlefonts do not also require custom_head.html; loading alone still needs font-family-base/headings-font-family vars.
-include_on_feed controls theme feeds only, NOT jekyll-feed. Plugin /feed.xml can coexist; /atom.xml or /rss.xml collisions must be resolved, never recommend replacing them with include_on_feed.
 ## Algolia search
 Source: https://dieghernan.github.io/chulapa/docs/37-algolia-search
 Source: https://dieghernan.github.io/chulapa/docs/02-config#search-engines
