@@ -319,6 +319,31 @@ async function main() {
       await noScripts.close();
     }
     console.log("Passed all FAB skins and mobile dual navigation without JavaScript or CDN access");
+    for (const skin of ["chulapa", "gitdev", "lux"]) {
+      await load(skin);
+      // Stand in for Font Awesome, whose inline-block icons can wrap on their own.
+      await page.addStyleTag({ content: '.fas { display: inline-block; } .fas::before { content: "X"; }' });
+      const alone = await page.locator("#second-section").evaluate(heading => {
+        const icon = heading.querySelector(".chulapa-header-link > i");
+        const text = document.createRange();
+        const end = heading.firstChild.data.trimEnd().length;
+        text.setEnd(heading.firstChild, end);
+        // Below this width the last word and the icon cannot share a line.
+        heading.style.width = "600px";
+        text.setStart(heading.firstChild, heading.firstChild.data.lastIndexOf(" ", end - 1) + 1);
+        if (icon.getBoundingClientRect().width === 0) throw new Error("The icon has no width");
+        const narrowest = Math.ceil(icon.getBoundingClientRect().right - text.getBoundingClientRect().left) + 1;
+        text.setStart(heading.firstChild, end - 1);
+        const widths = [];
+        for (let width = narrowest; width <= 600; width += 2) {
+          heading.style.width = `${width}px`;
+          if (icon.getBoundingClientRect().top >= text.getBoundingClientRect().bottom) widths.push(width);
+        }
+        return widths;
+      });
+      assert.deepEqual(alone, [], `${skin}: the permalink icon wraps without the last word`);
+    }
+    console.log("Passed permalink icons that stay with the last word of their heading");
   } finally {
     await browser.close();
   }

@@ -1165,6 +1165,18 @@ h3,
 h4,
 h5,
 h6 {
+  // A word joiner ties the icon to the last word, so a heading that fills its
+  // line does not leave an empty line for it. Its empty alternative text keeps
+  // it out of the link's name.
+  .chulapa-header-link::before {
+    content: "\2060";
+    content: "\2060" / "";
+  }
+
+  .chulapa-header-link > .fas {
+    display: inline;
+  }
+
   .chulapa-header-link {
     opacity: 0;
     -webkit-transition: opacity 0.2s ease-in-out 0.1s;

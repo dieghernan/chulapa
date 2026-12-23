@@ -1,3 +1,9 @@
+## Unreleased
+
+### Fixed
+
+-   Keep the permalink icon of a heading on the same line as its last word, instead of leaving an empty line below headings that fill their line.
+
 ## v2.4.0 (2026-12-23)
 
 ### Added
