@@ -91,7 +91,7 @@ will still need changing even if you set a new post default.
 | `image` or `cover` for a header photograph | `header_img` with a suitable `header_type` | The old field is not translated; [header options](./04-layouts#options) specify the supported types. |
 | `toc: true` | `show_toc: true` | [TOC options](./04-layouts#options). |
 | Page `comments: true` | `show_comments: true` | Also needs the site provider and a comment-capable layout. |
-| Page `search: false` | `include_on_search: false` | Local Lunr/Fuse/Simple-Jekyll-Search indexes only; not an Algolia exclusion or Google crawler directive. |
+| Page `search: false` | `include_on_search: false` | Local MiniSearch/Fuse/Lunr/Simple-Jekyll-Search indexes only; not an Algolia exclusion or Google crawler directive. |
 | Post or collection document in built-in feeds | `include_on_feed: true` | Requires a date; set collection dates explicitly (in v2.4.0, an undated document needs `last_modified_at`) and `output: true` to publish linked collection articles. Standalone pages are not selected. [Feed constraints](./56-publish-feeds). |
 
 Keep `title`, `date`, `categories`, `tags` and existing public permalinks.

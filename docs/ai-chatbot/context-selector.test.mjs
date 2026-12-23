@@ -576,6 +576,8 @@ test('robots and empty-feed questions keep their own references in focused tasks
   const mapping = selectContext(context, 'What are the migration equivalents of layout: page and cover?');
   assert.match(mapping.text, /header_type: base/);
   assert.match(mapping.text, /header_img/);
+  const post = selectContext(context, 'What is the migration equivalent of layout: post?');
+  assert.match(post.text, /layout: post uses layout: default \+ header_type: post/);
 });
 
 test('options named in focused questions keep the section that documents them', () => {
