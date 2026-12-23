@@ -50,7 +50,7 @@ Dir.mktmpdir("chulapa-microdata-") do |source|
     ---
     ---
     {% include snippets/video.html provider="youtube" id="first-video" %}
-    {% include snippets/youtube.html id="second-video" video_res="hqdefault" %}
+    {% include snippets/youtube.html id="second-video" video_res="sddefault" %}
     {% include snippets/video.html provider="youtube" id="third-video" nolazy=true %}
     {% include snippets/video.html fileurl="/movie.mp4?a=1&b=2" %}
     {% include snippets/video.html provider="vimeo" id="123" %}
@@ -88,8 +88,8 @@ Dir.mktmpdir("chulapa-microdata-") do |source|
     check(videos.size == 8, "Video fixture count changed")
     check(videos.all? { |video| !video["itemprop"] }, "Video has an unscoped parent property")
     data = videos.map { |video| properties(video, "https://example.com#{baseurl}/") }
-    check(data[0] == { "thumbnailUrl" => ["https://img.youtube.com/vi/first-video/maxresdefault.jpg"], "embedUrl" => ["https://www.youtube-nocookie.com/embed/first-video"] }, "Deferred URLs not extracted before playback")
-    check(data[1]["thumbnailUrl"] == ["https://img.youtube.com/vi/second-video/hqdefault.jpg"], "Custom preview URL lost")
+    check(data[0] == { "thumbnailUrl" => ["https://img.youtube.com/vi/first-video/hqdefault.jpg"], "embedUrl" => ["https://www.youtube-nocookie.com/embed/first-video"] }, "Deferred URLs not extracted before playback")
+    check(data[1]["thumbnailUrl"] == ["https://img.youtube.com/vi/second-video/hqdefault.jpg"], "Preview size reached the metadata")
     check(data[2]["embedUrl"] == ["https://www.youtube-nocookie.com/embed/third-video"], "Iframe player URL lost")
     check(data[3]["contentUrl"] == ["https://example.com#{baseurl}/movie.mp4?a=1&b=2"], "File URL altered or gained playback fragment")
     expected_embeds = ["https://player.vimeo.com/video/123?dnt=true", "https://drive.google.com/file/d/456/preview", "https://player.bilibili.com/player.html?bvid=BV789&page=1&as_wide=1&high_quality=1&danmaku=0", "https://www.dailymotion.com/embed/video/abc"]
@@ -119,9 +119,9 @@ Dir.mktmpdir("chulapa-microdata-") do |source|
       check(item["uploadDate"] == ["2024-01-02T10:00:00+01:00"] && item["duration"] == ["PT1M30S"], "Date or duration altered: #{index}")
     end
     check(metadata[1]["name"] == ["Second video"] && metadata[1]["uploadDate"] == ["2024-02-03T12:00:00Z"], "Direct YouTube metadata lost")
-    check(metadata[1]["thumbnailUrl"] == ["https://img.youtube.com/vi/two/maxresdefault.jpg"], "Default thumbnail changed")
+    check(metadata[1]["thumbnailUrl"] == ["https://img.youtube.com/vi/two/hqdefault.jpg"], "Default thumbnail changed")
     check(metadata[8] == {"contentUrl" => ["https://example.com#{baseurl}/empty.mp4"]}, "Blank metadata emitted")
-    check(metadata[9]["thumbnailUrl"] == ["https://img.youtube.com/vi/blank/maxresdefault.jpg"], "Blank thumbnail suppresses YouTube fallback")
+    check(metadata[9]["thumbnailUrl"] == ["https://img.youtube.com/vi/blank/hqdefault.jpg"], "Blank thumbnail suppresses YouTube fallback")
     metadata_videos[0].at_css('.ch_ytdefer').inner_html = '<iframe src="https://www.youtube.com/embed/one"></iframe>'
     check(properties(metadata_videos[0], "https://example.com/") == metadata[0], "Video metadata lost after player insertion")
   end

@@ -17,12 +17,12 @@
 			<span class="navbar-toggler-icon m-auto" aria-hidden="true">&nbsp;</span>
 		</button>
 		<div class="navbar-chulapa-fab-background" aria-hidden="true">&nbsp;</div>
-		<nav class="navbar-chulapa-fab-nav" id="navi-menu" aria-label="primary-navigation" aria-hidden="true" inert>
+		<nav class="navbar-chulapa-fab-nav" id="navi-menu" aria-label="Primary navigation" aria-hidden="true" inert>
 			<ul class="navbar-nav text-center text-uppercase font-weight-light mt-0 mb-1 py-1">
 				<li class="nav-item">
 					<a class="nav-link px-3 navbar-brand mx-1 " href="{{ site.navbar.brand.url | default: "" | absolute_url }}">
 					{%- if site.navbar.brand.img -%}
-					<img src="{{- site.navbar.brand.img | absolute_url -}}" width="30" height="30" class="d-inline-block align-top rounded-lg text-center mr-1" alt="NavbarLogo">
+					<img src="{{- site.navbar.brand.img | absolute_url -}}" width="30" height="30" class="d-inline-block align-top rounded-lg text-center mr-1" alt="{% unless site.navbar.brand.title %}{{ site.title | strip_html | escape }}{% endunless %}">
 					{%- endif -%}
 					{{- site.navbar.brand.title -}}
 					</a>
@@ -67,12 +67,12 @@
 			<span class="navbar-toggler-icon m-auto" aria-hidden="true">&nbsp;</span>
 		</button>
 		<div class="navbar-chulapa-fab-background" aria-hidden="true">&nbsp;</div>
-		<nav class="navbar-chulapa-fab-nav" id="navi-menu" aria-label="alternative-navigation" aria-hidden="true" inert>
+		<nav class="navbar-chulapa-fab-nav" id="navi-menu" aria-label="Site menu" aria-hidden="true" inert>
 			<ul class="navbar-nav text-center text-uppercase font-weight-light mt-0 mb-1 py-1">
 				<li class="nav-item">
 					<a class="nav-link px-3 navbar-brand mx-1 " href="{{ site.navbar.brand.url | default: "" | absolute_url }}">
 					{%- if site.navbar.brand.img -%}
-					<img src="{{- site.navbar.brand.img | absolute_url -}}" width="30" height="30" class="d-inline-block align-top rounded-lg text-center mr-1" alt="NavbarLogo">
+					<img src="{{- site.navbar.brand.img | absolute_url -}}" width="30" height="30" class="d-inline-block align-top rounded-lg text-center mr-1" alt="{% unless site.navbar.brand.title %}{{ site.title | strip_html | escape }}{% endunless %}">
 					{%- endif -%}
 					{{- site.navbar.brand.title -}}
 					</a>
@@ -111,11 +111,11 @@
 		</nav>
 	</div>
 	
-	<nav class="navbar navbar-expand sticky-top navbar-chulapa d-none d-{{- disp -}}-block " aria-label="primary-navigation">
+	<nav class="navbar navbar-expand sticky-top navbar-chulapa d-none d-{{- disp -}}-block " aria-label="Primary navigation">
 	<div class="container-fluid mx-md-2">
 			<a class="navbar-brand text-uppercase font-weight-light" href="{{ site.navbar.brand.url | default: "/" | absolute_url }}">
 			{%- if site.navbar.brand.img -%}
-				<img src="{{ site.navbar.brand.img | absolute_url }}" width="30" height="30" class="d-inline-block align-top rounded-lg mr-1" alt="NavbarLogo">
+				<img src="{{ site.navbar.brand.img | absolute_url }}" width="30" height="30" class="d-inline-block align-top rounded-lg mr-1" alt="{% unless site.navbar.brand.title %}{{ site.title | strip_html | escape }}{% endunless %}">
 			{%- endif -%}{{- site.navbar.brand.title -}}</a>
 			{%- if site.navbar.nav or site.search.provider or dark_skin_enabled -%}
 				<ul class="navbar-nav ml-auto">

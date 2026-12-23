@@ -25,6 +25,15 @@ const dependencies = new Map([
       const node = document.querySelector(selector) || (selector === 'main h1' && document.querySelector('h1'));
       const box = node.getBoundingClientRect(); return {x: box.x, y: box.y, width: box.width};
     }));
+    // A word longer than the line must wrap instead of widening the page.
+    await page.setViewportSize({width: 375, height: 900});
+    await page.goto('http://after.localhost/project/example/2024/01/02/entry.html');
+    assert.ok(await page.evaluate(() => {
+      const text = document.createElement('p');
+      text.textContent = 'https://example.org/' + 'long'.repeat(60);
+      document.querySelector('#maincontent').append(text);
+      return document.documentElement.scrollWidth <= innerWidth;
+    }), 'A long URL widens the page');
     for (const width of [375, 575, 576, 1280]) {
       await page.setViewportSize({width, height: 900});
       await page.goto('http://after.localhost/project/indexcategory.html');

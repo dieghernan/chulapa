@@ -25,7 +25,7 @@ Dir.mktmpdir("chulapa-video-jsonld-") do |source|
     body += "<section id='#{key}'>{% include snippets/#{snippet}.html #{args} name=page.video_name description=page.video_description duration='PT1M30S' upload_date='2024-01-02T10:00:00+01:00' thumbnail_url='/thumb.jpg' %}</section>"
   end
   {"bare" => "provider='vimeo' id='bare'", "spaces" => "provider='youtube' id='spaces' name='  ' description=' ' duration=' ' upload_date=' '", "default-thumb" => "provider='youtube' id='thumb' video_res='hqdefault'", "eager-bare" => "provider='youtube' id='clip' nolazy=true", "unknown" => "provider='unknown' id='abc'", "missing" => "provider='vimeo'", "empty-file" => "fileurl=' ' provider='youtube' id='ignored'",
-    "complete-default-thumb" => "provider='youtube' id='thumb' video_res='hqdefault' name='Clip' upload_date='2024-01-02'",
+    "complete-default-thumb" => "provider='youtube' id='thumb' video_res='sddefault' name='Clip' upload_date='2024-01-02'",
     "no-thumb" => "provider='vimeo' id='nothumb' name='Clip' upload_date='2024-01-02'",
     "no-date" => "provider='vimeo' id='nodate' name='Clip' thumbnail_url='/thumb.jpg' upload_date=' '",
     "no-name" => "provider='vimeo' id='noname' name=' ' thumbnail_url='/thumb.jpg' upload_date='2024-01-02'"}.each do |key, args|

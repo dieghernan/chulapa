@@ -956,7 +956,7 @@ $chulapa-photo-text-halo: 0 0 0.125rem $black, 0 0 0.5rem $black, 0 0 1.5rem rgb
 
   .navbar-toggler {
     background-color: $navbar-chulapa-bg-color;
-    border-color: $navbar-chulapa-toggler-border-color;
+    border: 1px solid $navbar-chulapa-fab-toggler-border-color;
     height: 56px;
     width: 56px;
     position: fixed;
@@ -1046,9 +1046,14 @@ $chulapa-photo-text-halo: 0 0 0.125rem $black, 0 0 0.5rem $black, 0 0 1.5rem rgb
 
     &:hover,
     &:active {
-      background-position: 100%;
-      color: $navbar-chulapa-bg-color;
+      @include chulapa-fab-link-hover();
       transform: translateX(map-get($spacers, 2));
+    }
+
+    // Kept apart so browsers without :focus-visible still apply :hover. The
+    // link stays in place, so opening its menu by keyboard does not move it.
+    &:focus-visible {
+      @include chulapa-fab-link-hover();
     }
 
     &.disabled {
@@ -1058,8 +1063,15 @@ $chulapa-photo-text-halo: 0 0 0.125rem $black, 0 0 0.5rem $black, 0 0 1.5rem rgb
     &.active {
       color: $navbar-chulapa-active-color;
 
-      @include hover-focus() {
-        color: $navbar-chulapa-text-color;
+      // Skins can set the current link's color with !important, which would
+      // stay on top of the hover fill.
+      &:hover,
+      &:active {
+        color: $navbar-chulapa-fab-hover-text-color !important;
+      }
+
+      &:focus-visible {
+        color: $navbar-chulapa-fab-hover-text-color !important;
       }
     }
   }
@@ -1110,7 +1122,7 @@ $chulapa-photo-text-halo: 0 0 0.125rem $black, 0 0 0.5rem $black, 0 0 1.5rem rgb
     &::after {
       width: 2rem;
       height: 2px;
-      background-color: $navbar-chulapa-toggler-color;
+      background-color: $navbar-chulapa-fab-toggler-color;
       display: inline-block;
     }
 
@@ -1599,6 +1611,9 @@ textarea:focus-visible,
 
 // Long headings must reflow when text is enlarged, rather than widen the page.
 h1, h2, h3, h4, h5, h6 { overflow-wrap: anywhere; }
+
+// A word longer than the line, such as a URL, wraps instead of widening the page.
+main { overflow-wrap: break-word; }
 .chulapa-btn-sidebar,
 .bs-canvas .close { min-width: 44px; min-height: 44px; }
 .chulapa-carousel-toggle { max-width: calc(100% - 1rem); overflow-wrap: anywhere; }

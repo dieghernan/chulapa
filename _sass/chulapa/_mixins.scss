@@ -76,6 +76,12 @@
     }
 }
 
+// The fill that sweeps across a floating menu link, with text that contrasts it.
+@mixin chulapa-fab-link-hover {
+  background-position: 100%;
+  color: $navbar-chulapa-fab-hover-text-color;
+}
+
 // Share the selector appearance with the always-visible Bootstrap demo.
 @mixin chulapa-theme-selector-styles {
   // Keep the current mode as legible as the navbar's active controls.
@@ -119,6 +125,15 @@
   .chulapa-theme-selector.show .chulapa-theme-toggle,
   .chulapa-theme-selector.show .chulapa-theme-toggle i {
     color: $navbar-chulapa-active-color !important;
+  }
+
+  // Match the floating menu's other links over the hover fill.
+  .navbar-chulapa-fab-nav .chulapa-theme-selector .chulapa-theme-toggle:hover {
+    color: $navbar-chulapa-fab-hover-text-color !important;
+  }
+
+  .navbar-chulapa-fab-nav .chulapa-theme-selector .chulapa-theme-toggle:focus-visible {
+    color: $navbar-chulapa-fab-hover-text-color !important;
   }
 }
 

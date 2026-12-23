@@ -1,4 +1,4 @@
-{%- include snippets/video-schema-data.html provider="youtube" id=include.id thumbnail_url=include.thumbnail_url video_res=include.video_res deferred=true -%}
+{%- include snippets/video-schema-data.html provider="youtube" id=include.id thumbnail_url=include.thumbnail_url deferred=true -%}
 {%- if video_schema_url -%}
 {% assign video_id = video_schema_key %}
 {% assign video_res = include.video_res | default: "maxresdefault" %}
@@ -9,7 +9,7 @@
 {% include snippets/video-jsonld.html name=include.name thumbnail_url=include.thumbnail_url upload_date=include.upload_date description=include.description duration=include.duration %}
 {%- assign custom_thumbnail = include.thumbnail_url | strip -%}
 {%- if custom_thumbnail == empty -%}
-<link itemprop="thumbnailUrl" href="https://img.youtube.com/vi/{{ video_id | escape }}/{{ video_res | escape }}.jpg">
+<link itemprop="thumbnailUrl" href="https://img.youtube.com/vi/{{ video_id | escape }}/hqdefault.jpg">
 {%- endif -%}
 <link itemprop="embedUrl" href="https://www.youtube-nocookie.com/embed/{{ video_id | escape }}">
 <div data-src="{{ video_id | escape }}" data-title="{{ include.name | default: '' | strip | default: 'YouTube video' | escape }}" class="ch_ytdefer embed-responsive embed-responsive-16by9 my-2 chulapa-rounded-lg" style="background-image: url(https://img.youtube.com/vi/{{ video_id }}/{{ video_res }}.jpg); background-position: center; background-size: cover;">

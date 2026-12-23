@@ -12,6 +12,13 @@ $navbar-chulapa-toggler-color: $navbar-chulapa-text-color !default;
 $navbar-chulapa-toggler-color-bg: transparent !default;
 $navbar-chulapa-toggler-icon-bg: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='30' height='30' viewBox='0 0 30 30'><path stroke='#{$navbar-chulapa-toggler-color}' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/></svg>") !default;
 $navbar-chulapa-toggler-border-color: $navbar-chulapa-toggler-color !default;
+// Floating menu. The button's icon and border need 3:1 against its fill: toggler
+// colors that fall short, such as a transparent border, use the brand color.
+// Link text is picked against the hover fill.
+$navbar-chulapa-fab-brand-color: chulapa-readable-color($navbar-chulapa-brand-color, $navbar-chulapa-bg-color, 3.02);
+$navbar-chulapa-fab-toggler-color: if(contrast-ratio($navbar-chulapa-bg-color, $navbar-chulapa-toggler-color) >= 3, $navbar-chulapa-toggler-color, $navbar-chulapa-fab-brand-color);
+$navbar-chulapa-fab-toggler-border-color: if(contrast-ratio($navbar-chulapa-bg-color, $navbar-chulapa-toggler-border-color) >= 3, $navbar-chulapa-toggler-border-color, $navbar-chulapa-fab-toggler-color);
+$navbar-chulapa-fab-hover-text-color: chulapa-readable-color(color-contrast($navbar-chulapa-hover-color, $black, $white, 4.5), $navbar-chulapa-hover-color);
 
 
 //Footer
