@@ -92,6 +92,39 @@ generated palettes, fixed white text, translucent backgrounds or hover/focus
 states. Preserving a skin's identity can require accepting a contrast limitation
 or choosing different text colors for your site's components.
 
+### Known contrast limitations
+
+These skins come from other authors, and <span class="chulapa">Chulapa</span> keeps their palettes. The
+values below, measured in the development version, stay under the 4.5:1 minimum
+for normal text:
+
+| Skin | Text on the page background | Filled buttons |
+|:---|:---|:---|
+| `cerulean` | Links 2.77:1 | Primary 2.77:1, success 2.84:1, warning 3.88:1 |
+| `darkly` | Links on hover 2.68:1 | Danger 4.16:1 |
+| `litera` | Links 3.71:1 | All six colors, 1.95:1 to 3.96:1 |
+| `materia` | Links 3.12:1 | |
+| `minty` | Body text 3.54:1, links 2.08:1, on hover 3.01:1 | |
+| `pulse` | | Success 2.59:1, info 3.09:1, danger 3.63:1 |
+| `solar` | | Info 4.08:1 |
+| `united` | Links 3.65:1 | Primary 4.23:1 |
+| `universal` | Links 3.99:1, inline code 2.15:1 | Primary 3.99:1, info 3.04:1 |
+| `yeti` | Links 3.85:1 | Primary 3.85:1 |
+
+Muted text (`.text-muted`) also stays below 4.5:1 in many skins, down to 2.56:1
+in `flatly`. In `deeply`, table rows with a role class, such as
+`.table-warning`, put white text on a light fill, at 1.61:1 on the warning row.
+
+To fix page text on your site, set `link-color`, `link-hover-color`,
+`body-color` or `text-muted` in `vars`. For example, with `united`:
+
+```yaml
+chulapa-skin:
+  skin: united
+  vars:
+    link-color: "#b7410e"
+```
+
 ### Original Bootswatch skins (2.2.0)
 
 `cerulean`, `litera` and `pulse` retain Bootswatch 4.6.2's original palettes,
