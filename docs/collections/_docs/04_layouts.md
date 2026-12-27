@@ -122,7 +122,9 @@ project_links:
 
   In v2.4.0, only an `author` map sets the page's author. A
   plain string, such as `author: Ana`, or an empty map uses the site author for
-  the card, metadata, feeds and citation alike. To credit names that differ
+  the card, metadata, feeds and citation alike. In the development version, so
+  does a map without `name`, `url` or `links`, and the card keeps its
+  `location` and `avatar`. To credit names that differ
   from the byline in a citation, use `citation.author`.
 
   In v2.4.0, the card's profile links carry `rel="me"` only

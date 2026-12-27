@@ -1,8 +1,10 @@
 //Navbar
 $navbar-chulapa-bg-color: $primary !default;
-$navbar-chulapa-text-contrast: color-contrast($navbar-chulapa-bg-color, $black, $white);
-$navbar-chulapa-text-color: mix($navbar-chulapa-text-contrast, $navbar-chulapa-bg-color, 50%) !default;
-$navbar-chulapa-hover-color: mix($navbar-chulapa-text-contrast, $navbar-chulapa-bg-color, 75%) !default;
+// Derived links and hover text reach 4.5:1 on the navbar. Hover asks for more, so
+// it stays distinct from the link. Explicit skin or site colors are kept.
+$navbar-chulapa-text-contrast: color-contrast($navbar-chulapa-bg-color, $black, $white, 4.5);
+$navbar-chulapa-text-color: chulapa-readable-color(mix($navbar-chulapa-text-contrast, $navbar-chulapa-bg-color, 50%), $navbar-chulapa-bg-color) !default;
+$navbar-chulapa-hover-color: chulapa-readable-color(mix($navbar-chulapa-text-contrast, $navbar-chulapa-bg-color, 75%), $navbar-chulapa-bg-color, 5.5) !default;
 $navbar-chulapa-hover-bg-color: mix($navbar-chulapa-text-contrast, $navbar-chulapa-bg-color, 10%) !default;
 $navbar-chulapa-active-color: $navbar-chulapa-text-contrast !default;
 $navbar-chulapa-disabled-color: mix($navbar-chulapa-text-contrast, $navbar-chulapa-bg-color, 20%) !default;
@@ -18,7 +20,7 @@ $navbar-chulapa-toggler-border-color: $navbar-chulapa-toggler-color !default;
 $navbar-chulapa-fab-brand-color: chulapa-readable-color($navbar-chulapa-brand-color, $navbar-chulapa-bg-color, 3.02);
 $navbar-chulapa-fab-toggler-color: if(contrast-ratio($navbar-chulapa-bg-color, $navbar-chulapa-toggler-color) >= 3, $navbar-chulapa-toggler-color, $navbar-chulapa-fab-brand-color);
 $navbar-chulapa-fab-toggler-border-color: if(contrast-ratio($navbar-chulapa-bg-color, $navbar-chulapa-toggler-border-color) >= 3, $navbar-chulapa-toggler-border-color, $navbar-chulapa-fab-toggler-color);
-$navbar-chulapa-fab-hover-text-color: chulapa-readable-color(color-contrast($navbar-chulapa-hover-color, $black, $white, 4.5), $navbar-chulapa-hover-color);
+$navbar-chulapa-fab-hover-text-color: chulapa-readable-color(color-contrast($navbar-chulapa-hover-color, #000, #fff, 4.5), $navbar-chulapa-hover-color);
 
 
 //Footer

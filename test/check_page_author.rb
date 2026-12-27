@@ -1,6 +1,6 @@
 # Run from test/: bundle exec ruby check_page_author.rb
-# A page's own author is the documented `author` map. A plain string or an
-# empty map falls back to the site author, so the card,
+# A page's own author is the documented `author` map. A plain string, an empty
+# map or a map with only a location falls back to the site author, so the card,
 # head, JSON-LD, Microformats, feeds and citations name the same person.
 # Bibliographic names stay under `citation.author`.
 require "jekyll"
@@ -23,13 +23,14 @@ Dir.mktmpdir("chulapa-page-author-") do |source|
   posts = {
     "scalar" => {"author" => "Scalar Name"},
     "empty" => {"author" => {}},
+    "place" => {"author" => {"location" => "Usera, Madrid"}},
     "map" => {"author" => {"name" => "Guest Author", "url" => "https://guest.example/"}},
     "override" => {"author" => {"name" => "Guest Author"}, "citation" => {"author" => "Bibliographic Name"}}
   }
   posts.each_with_index do |(name, data), index|
     File.write(File.join(source, "_posts/2024-01-0#{index + 1}-#{name}.md"), base.merge("title" => name).merge(data).to_yaml + "---\nContent.\n")
   end
-  site_author = {"name" => "Site Author", "url" => "/about/", "links" => [{"url" => "https://x.com/site_author", "label" => "X"}]}
+  site_author = {"name" => "Site Author", "url" => "/about/", "location" => "Site Town", "links" => [{"url" => "https://x.com/site_author", "label" => "X"}]}
   config = Jekyll.configuration("source" => source, "destination" => File.join(source, "_site"), "url" => "https://example.com",
     "quiet" => true, "title" => "Site", "permalink" => "/:title/", "author" => site_author)
   Jekyll::Site.new(config).process
@@ -53,6 +54,8 @@ Dir.mktmpdir("chulapa-page-author-") do |source|
       "feed" => feed["items"].find { |item| item["title"] == name }&.dig("authors", 0, "name")
     }
     found.each { |where, value| check(value == expected, "#{name} #{where}: #{value.inspect}, expected #{expected}") }
+    place = doc.at_css(".chulapa-post-author .p-region")&.text&.strip
+    check(place == {"place" => "Usera, Madrid", "scalar" => "Site Town", "empty" => "Site Town"}[name], "#{name} card location: #{place.inspect}")
     creator = doc.at_css('head meta[name="twitter:creator"]')&.[]("content")
     check(creator == (guest ? nil : "@site_author"), "#{name} Twitter creator: #{creator.inspect}")
     cited = name == "override" ? "Bibliographic Name" : expected

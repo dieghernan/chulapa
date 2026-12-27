@@ -6,9 +6,10 @@
   {%- assign links = page_author.links  -%}
   {%- assign profile_url = page_author.url | strip -%}
 {%- else -%}
-  {%- assign avatar =  site.author.avatar -%}
+  {%- comment -%} A map that names nobody can still set the card's place and picture. {%- endcomment -%}
+  {%- assign avatar = page.author.avatar | default: site.author.avatar -%}
   {%- assign name =  site.author.name | default: site.github.owner_name -%}
-  {%- assign location = site.author.location -%}
+  {%- assign location = page.author.location | default: site.author.location -%}
   {%- assign links =  site.author.links -%}
   {%- assign profile_url = site.author.url | strip -%}
 {%- endif -%}

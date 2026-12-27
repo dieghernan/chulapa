@@ -441,7 +441,7 @@ For text that Chulapa's own components derive from the skin palette:
 CHULAPA_CHROMIUM=/usr/bin/chromium node test/check_shared_component_contrast_browser.js
 ```
 
-Renders the hero header without an image, a table header, a previous/next link
+Renders the navbar brand and link, the hero header without an image, a table header, a previous/next link
 and the footer for every skin at 390px and 1280px. It requires 4.5:1 for hero,
 table header and footer text, previous/next links in normal and hover states,
 and footer links in normal, hover and focus states. Explicit third-party skin

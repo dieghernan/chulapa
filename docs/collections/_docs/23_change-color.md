@@ -74,11 +74,17 @@ their backgrounds in every skin: the hero header without an image, the landing
 page, table headers, the hover and current states of pagination and
 previous/next links, and footer text and links. Footer text keeps its softened
 tone where it is readable and moves toward black or white only as needed.
+In the development version, navbar links, their hover color and the brand also
+reach 4.5:1. On mid-tone backgrounds, such as Bootstrap's blue, Litera, United
+or Yeti, the navbar text is dark instead of white.
 Bootstrap components keep each skin's own contrast settings.
 
 Colors that a skin or your `vars` set explicitly are kept. Cerulean's white hero
-text and Skeeblu's hero and footer colors therefore remain below 4.5:1. To fix
-them on your site, set `hero-chulapa-text-color` or `footer-chulapa-text-color`
+text and Skeeblu's hero and footer colors therefore remain below 4.5:1, as do
+the navbar links of Cerulean, Mickie, Minty and Skeeblu and Journal's navbar
+hover. For the navbar, set `navbar-chulapa-text-color`,
+`navbar-chulapa-hover-color` and `navbar-chulapa-brand-color` in `vars`. To fix
+the hero or footer on your site, set `hero-chulapa-text-color` or `footer-chulapa-text-color`
 and `footer-chulapa-link-color` in `vars`.
 
 Check text contrast on your actual page, particularly when using custom `vars`,

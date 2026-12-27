@@ -34,8 +34,8 @@ Precedence and inherited values: [How skins and overrides interact](./26-appeara
 | `vars` | Description |
 |:---|:---|
 | `navbar-chulapa-bg-color` | Navbar background color |
-| `navbar-chulapa-text-color` | Navbar text color |
-| `navbar-chulapa-hover-color` | Navbar text color on hover |
+| `navbar-chulapa-text-color` | Navbar text color. In the development version, the default reaches 4.5:1 against the navbar background |
+| `navbar-chulapa-hover-color` | Navbar text color on hover. In the development version, the default reaches 4.5:1 against the navbar background |
 | `navbar-chulapa-hover-bg-color` | Navbar link background color on hover |
 | `navbar-chulapa-active-color` | Navbar text color for active item |
 | `navbar-chulapa-disabled-color` | Navbar text color for disabled item |
