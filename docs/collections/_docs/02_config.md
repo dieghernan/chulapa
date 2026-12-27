@@ -142,8 +142,8 @@ Use an explicit URL to keep the identity stable if you change their social links
 - `twitter_site`: The Twitter/X username **without `@`** used for
   `twitter:site`. The separate `twitter:creator` value comes from a valid
   Twitter/X profile URL in `author.links`. In v2.4.0, a
-  nonempty page `author` map supplies its own links. A string or an empty map
-  uses the site author's links. Status and sharing URLs do not set a creator.
+  nonempty page `author` map supplies its own links. A string or an empty map,
+  or in the development version one without `name`, `url` or `links`, uses the site author's links. Status and sharing URLs do not set a creator.
 
 **Check your sharing metadata**: <span class="chulapa">Chulapa</span> generates Open Graph and Twitter/X card
 tags automatically. For setup and published checks, use

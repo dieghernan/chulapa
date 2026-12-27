@@ -1,4 +1,4 @@
-// Shared Chulapa components (hero, previous/next links, footer and table
+// Shared Chulapa components (navbar, hero, previous/next links, footer and table
 // headers) choose their own text colors, so every skin must reach 4.5:1 on
 // them. Explicit colors set by a third-party skin are kept for identity and
 // recorded in skin-contrast-identity.json as floors that must not degrade.
@@ -12,6 +12,8 @@ const floors = identity.sharedComponentExceptions ?? {};
 const report = process.argv.includes("--report");
 
 const markup = `
+<nav class="navbar navbar-expand navbar-chulapa"><a id="nav-brand" class="navbar-brand" href="#home">Brand</a>
+  <div class="navbar-nav"><a id="nav-link" class="nav-link" href="#about">About</a></div></nav>
 <header class="d-flex align-items-center hero-chulapa"><div class="container-lg py-4">
   <h1 id="hero-title">Hero title</h1><hr><p id="hero-subtitle" class="chulapa-subtitle">Subtitle</p>
 </div></header>
@@ -31,6 +33,8 @@ const markup = `
 
 // [id, states] pairs. Static text has no interaction state.
 const targets = [
+  ["nav-brand", ["normal"]],
+  ["nav-link", ["normal", "hover"]],
   ["hero-title", ["normal"]],
   ["hero-subtitle", ["normal"]],
   ["table-head", ["normal"]],

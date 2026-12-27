@@ -4,6 +4,14 @@
 
 -   Keep the permalink icon of a heading on the same line as its last word, instead of leaving an empty line below headings that fill their line.
 
+-   Give navbar links, their hover color and the brand at least 4.5:1 contrast by default. On mid-tone backgrounds, such as Bootstrap's blue without a skin, Litera, United or Yeti, the navbar text is now dark instead of white. Colors set by a skin or in `vars` are kept (#235).
+
+-   Use the site author's name when a page's `author` map sets only a `location` or an `avatar`, instead of showing an empty name (#235).
+
+-   Label the blog pagination "Blog pages" in the example templates, mark the current page with `aria-current="page"` and let the keyboard reach the **First** link. Sites that copied `blog/index.html` need to copy these changes (#235).
+
+-   Stop a Sass contrast warning when building the GitDev Dark skin (#235).
+
 ## v2.4.0 (2026-12-23)
 
 ### Added

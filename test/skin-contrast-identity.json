@@ -2540,6 +2540,14 @@
     "twitter"
   ],
   "sharedComponentExceptions": {
+    "cerulean/nav-brand/normal": 2.76,
+    "cerulean/nav-link/normal": 2.76,
+    "journal/nav-link/hover": 2.23,
+    "mickie/nav-link/normal": 2.94,
+    "minty/nav-link/normal": 1.81,
+    "minty/nav-link/hover": 1.47,
+    "skeeblu/nav-brand/normal": 2.38,
+    "skeeblu/nav-link/normal": 2.38,
     "cerulean/hero-title/normal": 2.76,
     "cerulean/hero-subtitle/normal": 2.76,
     "minty/post-nav/normal": 3.54,
