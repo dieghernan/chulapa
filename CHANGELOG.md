@@ -8,7 +8,7 @@
 
 -   Use the site author's name when a page's `author` map sets only a `location` or an `avatar`, instead of showing an empty name (#235).
 
--   Label the blog pagination "Blog pages" in the example templates. Sites that copied `blog/index.html` need to change its `aria-label` themselves (#235).
+-   Label the blog pagination "Blog pages" in the example templates, mark the current page with `aria-current="page"` and let the keyboard reach the **First** link. Sites that copied `blog/index.html` need to copy these changes (#235).
 
 -   Stop a Sass contrast warning when building the GitDev Dark skin (#235).
 
