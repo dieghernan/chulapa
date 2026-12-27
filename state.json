@@ -10,7 +10,7 @@
       "https://github.com/dieghernan/": "c835b018ff4d1121082ea36a07ed1e64d7f7b38d0a1d4a8af86c51dd1f1cc6e8"
     },
     "https://dieghernan.github.io/chulapa/blog/": {
-      "https://github.com/dieghernan/": "b61975f5bd70d10c4ba7f2a264d4a13623911bc3e0b2286d2a3144bb69545a09"
+      "https://github.com/dieghernan/": "2722a3c4e8c69ff31004d14bfc972a0f1c3b4acb7c888b658767a3f918b00ed9"
     },
     "https://dieghernan.github.io/chulapa/blog/20200515_welcome": {
       "https://beautifuljekyll.com/": "833dbb98b6c7a6f8cec9ffbda2b3a85ae234d5f3760e07cd9214509004a89db8",
@@ -65,7 +65,7 @@
       "https://rubygems.org/gems/chulapa-jekyll/versions/2.4.0": "4a2cbd8e80dcebe6b2c04314dfdbefff1dc424125987be34797f6a9a1518b3ad"
     },
     "https://dieghernan.github.io/chulapa/blog/page2/": {
-      "https://github.com/dieghernan/": "77a4d0e7ba67fbe431711bf31ceae223f9358592c9ebee58ac082bc8e7f0d5e3"
+      "https://github.com/dieghernan/": "fcff355a26666aa144b232079afa4b269501a3d6e14a64cfd7baefaf24b716fe"
     },
     "https://dieghernan.github.io/chulapa/categories": {
       "https://github.com/dieghernan/": "49843f60eba5f05a475b5d7654529f7582ed7e8af21c4d6b22621efc488ee560",
@@ -148,25 +148,25 @@
       "https://developers.google.com/custom-search": "db7584b54b21fb71dae963c84e4f62559d138c9f17275af5bec2b1563276d9fe",
       "https://disqus.com/": "db7584b54b21fb71dae963c84e4f62559d138c9f17275af5bec2b1563276d9fe",
       "https://docs.github.com/en/discussions": "db7584b54b21fb71dae963c84e4f62559d138c9f17275af5bec2b1563276d9fe",
-      "https://fontawesome.com/icons": "ad84742d5847c950d0faeedc542836653bc41d97df62592f4027476e67fb18f0",
-      "https://fontawesome.com/icons?d=gallery": "ad84742d5847c950d0faeedc542836653bc41d97df62592f4027476e67fb18f0",
-      "https://giscus.app/": "ad84742d5847c950d0faeedc542836653bc41d97df62592f4027476e67fb18f0",
-      "https://github.com/algolia/jekyll-algolia/blob/main/docs-src/src/options.md": "ad84742d5847c950d0faeedc542836653bc41d97df62592f4027476e67fb18f0",
+      "https://fontawesome.com/icons": "be45c64dbb2a7aa19fe01cc0da444e14f75556cbf1dcd6de85be8148de9bd48a",
+      "https://fontawesome.com/icons?d=gallery": "be45c64dbb2a7aa19fe01cc0da444e14f75556cbf1dcd6de85be8148de9bd48a",
+      "https://giscus.app/": "be45c64dbb2a7aa19fe01cc0da444e14f75556cbf1dcd6de85be8148de9bd48a",
+      "https://github.com/algolia/jekyll-algolia/blob/main/docs-src/src/options.md": "be45c64dbb2a7aa19fe01cc0da444e14f75556cbf1dcd6de85be8148de9bd48a",
       "https://github.com/christian-fei/Simple-Jekyll-Search": "db7584b54b21fb71dae963c84e4f62559d138c9f17275af5bec2b1563276d9fe",
-      "https://github.com/dieghernan/chulapa/blob/main/_config.yml": "ad84742d5847c950d0faeedc542836653bc41d97df62592f4027476e67fb18f0",
-      "https://github.com/dieghernan/chulapa/blob/main/docs/blog/index.html": "ad84742d5847c950d0faeedc542836653bc41d97df62592f4027476e67fb18f0",
+      "https://github.com/dieghernan/chulapa/blob/main/_config.yml": "be45c64dbb2a7aa19fe01cc0da444e14f75556cbf1dcd6de85be8148de9bd48a",
+      "https://github.com/dieghernan/chulapa/blob/main/docs/blog/index.html": "be45c64dbb2a7aa19fe01cc0da444e14f75556cbf1dcd6de85be8148de9bd48a",
       "https://github.com/djyde/cusdis": "db7584b54b21fb71dae963c84e4f62559d138c9f17275af5bec2b1563276d9fe",
-      "https://jch.penibelst.de/": "ad84742d5847c950d0faeedc542836653bc41d97df62592f4027476e67fb18f0",
-      "https://jekyllrb.com/docs/configuration/front-matter-defaults/": "ad84742d5847c950d0faeedc542836653bc41d97df62592f4027476e67fb18f0",
-      "https://jekyllrb.com/docs/configuration/options": "ad84742d5847c950d0faeedc542836653bc41d97df62592f4027476e67fb18f0",
-      "https://jekyllrb.com/docs/configuration/options/": "ad84742d5847c950d0faeedc542836653bc41d97df62592f4027476e67fb18f0",
-      "https://jekyllrb.com/docs/pagination/": "ad84742d5847c950d0faeedc542836653bc41d97df62592f4027476e67fb18f0",
-      "https://jekyllrb.com/docs/step-by-step/09-collections/": "ad84742d5847c950d0faeedc542836653bc41d97df62592f4027476e67fb18f0",
+      "https://jch.penibelst.de/": "be45c64dbb2a7aa19fe01cc0da444e14f75556cbf1dcd6de85be8148de9bd48a",
+      "https://jekyllrb.com/docs/configuration/front-matter-defaults/": "be45c64dbb2a7aa19fe01cc0da444e14f75556cbf1dcd6de85be8148de9bd48a",
+      "https://jekyllrb.com/docs/configuration/options": "be45c64dbb2a7aa19fe01cc0da444e14f75556cbf1dcd6de85be8148de9bd48a",
+      "https://jekyllrb.com/docs/configuration/options/": "be45c64dbb2a7aa19fe01cc0da444e14f75556cbf1dcd6de85be8148de9bd48a",
+      "https://jekyllrb.com/docs/pagination/": "be45c64dbb2a7aa19fe01cc0da444e14f75556cbf1dcd6de85be8148de9bd48a",
+      "https://jekyllrb.com/docs/step-by-step/09-collections/": "be45c64dbb2a7aa19fe01cc0da444e14f75556cbf1dcd6de85be8148de9bd48a",
       "https://lunrjs.com/": "db7584b54b21fb71dae963c84e4f62559d138c9f17275af5bec2b1563276d9fe",
       "https://welcomments.io/": "db7584b54b21fb71dae963c84e4f62559d138c9f17275af5bec2b1563276d9fe",
       "https://www.algolia.com/": "db7584b54b21fb71dae963c84e4f62559d138c9f17275af5bec2b1563276d9fe",
       "https://www.fusejs.io/": "db7584b54b21fb71dae963c84e4f62559d138c9f17275af5bec2b1563276d9fe",
-      "https://www.goatcounter.com/help/": "ad84742d5847c950d0faeedc542836653bc41d97df62592f4027476e67fb18f0"
+      "https://www.goatcounter.com/help/": "be45c64dbb2a7aa19fe01cc0da444e14f75556cbf1dcd6de85be8148de9bd48a"
     },
     "https://dieghernan.github.io/chulapa/docs/03-theming": {
       "https://getbootstrap.com/docs/4.5/getting-started/theming/": "c4bdc9b648d763dd5fec3fde3c996a89713f2101eed11d376833c191b09e004c",
@@ -174,43 +174,43 @@
       "https://github.com/dieghernan/chulapa/blob/main/_sass/bootstrap/_variables.scss": "a86dd952c879d4f2f309edef4f6bfd6e428f8a101545cbfb58783ca446ebb246"
     },
     "https://dieghernan.github.io/chulapa/docs/04-layouts": {
-      "https://apastyle.apa.org/style-grammar-guidelines/references/examples/blog-post-references": "28fab73b505493079d09738dfc242a5c68b1725c92aa158f0492a860e77e4207",
-      "https://apastyle.apa.org/style-grammar-guidelines/references/examples/webpage-website-references": "28fab73b505493079d09738dfc242a5c68b1725c92aa158f0492a860e77e4207",
-      "https://developer.spotify.com/documentation/embeds/tutorials/creating-an-embed": "28fab73b505493079d09738dfc242a5c68b1725c92aa158f0492a860e77e4207",
+      "https://apastyle.apa.org/style-grammar-guidelines/references/examples/blog-post-references": "cd4e4e14899887eab46a1bf40d5d2b19ea0168a482595b921561e1652a775c6f",
+      "https://apastyle.apa.org/style-grammar-guidelines/references/examples/webpage-website-references": "cd4e4e14899887eab46a1bf40d5d2b19ea0168a482595b921561e1652a775c6f",
+      "https://developer.spotify.com/documentation/embeds/tutorials/creating-an-embed": "cd4e4e14899887eab46a1bf40d5d2b19ea0168a482595b921561e1652a775c6f",
       "https://developers.google.com/search/docs/appearance/snippet": "563a9fed83e280f7eb854a08774ec8495827fe9e7c68c217d2ab8862ca695418",
       "https://developers.google.com/search/docs/appearance/structured-data/article": "563a9fed83e280f7eb854a08774ec8495827fe9e7c68c217d2ab8862ca695418",
-      "https://developers.google.com/search/docs/appearance/structured-data/breadcrumb": "28fab73b505493079d09738dfc242a5c68b1725c92aa158f0492a860e77e4207",
-      "https://developers.google.com/search/docs/appearance/structured-data/video": "28fab73b505493079d09738dfc242a5c68b1725c92aa158f0492a860e77e4207",
+      "https://developers.google.com/search/docs/appearance/structured-data/breadcrumb": "cd4e4e14899887eab46a1bf40d5d2b19ea0168a482595b921561e1652a775c6f",
+      "https://developers.google.com/search/docs/appearance/structured-data/video": "cd4e4e14899887eab46a1bf40d5d2b19ea0168a482595b921561e1652a775c6f",
       "https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls": "563a9fed83e280f7eb854a08774ec8495827fe9e7c68c217d2ab8862ca695418",
       "https://developers.google.com/search/docs/crawling-indexing/robots-meta-tag": "563a9fed83e280f7eb854a08774ec8495827fe9e7c68c217d2ab8862ca695418",
-      "https://dieghernan.github.io/202203_Corona-timelapse/": "28fab73b505493079d09738dfc242a5c68b1725c92aa158f0492a860e77e4207",
+      "https://dieghernan.github.io/202203_Corona-timelapse/": "cd4e4e14899887eab46a1bf40d5d2b19ea0168a482595b921561e1652a775c6f",
       "https://dieghernan.github.io/chulapa-101/": "563a9fed83e280f7eb854a08774ec8495827fe9e7c68c217d2ab8862ca695418",
       "https://getbootstrap.com/docs/4.5/components/card/": "563a9fed83e280f7eb854a08774ec8495827fe9e7c68c217d2ab8862ca695418",
       "https://github.com/algolia/jekyll-algolia/blob/main/docs-src/src/options.md": "563a9fed83e280f7eb854a08774ec8495827fe9e7c68c217d2ab8862ca695418",
-      "https://github.com/allejo/jekyll-toc": "28fab73b505493079d09738dfc242a5c68b1725c92aa158f0492a860e77e4207",
-      "https://github.com/dieghernan/chulapa-101/blob/main/index.html": "28fab73b505493079d09738dfc242a5c68b1725c92aa158f0492a860e77e4207",
-      "https://github.com/dieghernan/chulapa/blob/main/docs/_pages/demo_searchfusejs.html": "28fab73b505493079d09738dfc242a5c68b1725c92aa158f0492a860e77e4207",
-      "https://github.com/dieghernan/chulapa/blob/main/docs/_pages/demo_searchlunr.html": "28fab73b505493079d09738dfc242a5c68b1725c92aa158f0492a860e77e4207",
-      "https://github.com/dieghernan/chulapa/blob/main/docs/_pages/demo_searchminisearch.html": "28fab73b505493079d09738dfc242a5c68b1725c92aa158f0492a860e77e4207",
+      "https://github.com/allejo/jekyll-toc": "cd4e4e14899887eab46a1bf40d5d2b19ea0168a482595b921561e1652a775c6f",
+      "https://github.com/dieghernan/chulapa-101/blob/main/index.html": "cd4e4e14899887eab46a1bf40d5d2b19ea0168a482595b921561e1652a775c6f",
+      "https://github.com/dieghernan/chulapa/blob/main/docs/_pages/demo_searchfusejs.html": "cd4e4e14899887eab46a1bf40d5d2b19ea0168a482595b921561e1652a775c6f",
+      "https://github.com/dieghernan/chulapa/blob/main/docs/_pages/demo_searchlunr.html": "cd4e4e14899887eab46a1bf40d5d2b19ea0168a482595b921561e1652a775c6f",
+      "https://github.com/dieghernan/chulapa/blob/main/docs/_pages/demo_searchminisearch.html": "cd4e4e14899887eab46a1bf40d5d2b19ea0168a482595b921561e1652a775c6f",
       "https://github.com/dieghernan/chulapa/blob/main/docs/_pages/search.md": "563a9fed83e280f7eb854a08774ec8495827fe9e7c68c217d2ab8862ca695418",
       "https://github.com/dieghernan/chulapa/blob/main/docs/blog/index.html": "563a9fed83e280f7eb854a08774ec8495827fe9e7c68c217d2ab8862ca695418",
-      "https://github.com/dieghernan/chulapa/tree/main/_includes/components": "28fab73b505493079d09738dfc242a5c68b1725c92aa158f0492a860e77e4207",
-      "https://github.com/dieghernan/chulapa/tree/main/_includes/snippets": "28fab73b505493079d09738dfc242a5c68b1725c92aa158f0492a860e77e4207",
-      "https://github.com/dieghernan/chulapa/tree/main/_layouts": "28fab73b505493079d09738dfc242a5c68b1725c92aa158f0492a860e77e4207",
-      "https://jekyllrb.com/docs/configuration/front-matter-defaults/": "28fab73b505493079d09738dfc242a5c68b1725c92aa158f0492a860e77e4207",
+      "https://github.com/dieghernan/chulapa/tree/main/_includes/components": "cd4e4e14899887eab46a1bf40d5d2b19ea0168a482595b921561e1652a775c6f",
+      "https://github.com/dieghernan/chulapa/tree/main/_includes/snippets": "cd4e4e14899887eab46a1bf40d5d2b19ea0168a482595b921561e1652a775c6f",
+      "https://github.com/dieghernan/chulapa/tree/main/_layouts": "cd4e4e14899887eab46a1bf40d5d2b19ea0168a482595b921561e1652a775c6f",
+      "https://jekyllrb.com/docs/configuration/front-matter-defaults/": "cd4e4e14899887eab46a1bf40d5d2b19ea0168a482595b921561e1652a775c6f",
       "https://jekyllrb.com/docs/pagination/": "563a9fed83e280f7eb854a08774ec8495827fe9e7c68c217d2ab8862ca695418",
-      "https://jekyllrb.com/docs/posts/": "28fab73b505493079d09738dfc242a5c68b1725c92aa158f0492a860e77e4207",
-      "https://jekyllrb.com/docs/static-files/": "28fab73b505493079d09738dfc242a5c68b1725c92aa158f0492a860e77e4207",
-      "https://jekyllrb.com/docs/variables/": "28fab73b505493079d09738dfc242a5c68b1725c92aa158f0492a860e77e4207",
+      "https://jekyllrb.com/docs/posts/": "cd4e4e14899887eab46a1bf40d5d2b19ea0168a482595b921561e1652a775c6f",
+      "https://jekyllrb.com/docs/static-files/": "cd4e4e14899887eab46a1bf40d5d2b19ea0168a482595b921561e1652a775c6f",
+      "https://jekyllrb.com/docs/variables/": "cd4e4e14899887eab46a1bf40d5d2b19ea0168a482595b921561e1652a775c6f",
       "https://mermaid.js.org/config/usage.html": "563a9fed83e280f7eb854a08774ec8495827fe9e7c68c217d2ab8862ca695418",
-      "https://ogp.me/": "28fab73b505493079d09738dfc242a5c68b1725c92aa158f0492a860e77e4207",
-      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "28fab73b505493079d09738dfc242a5c68b1725c92aa158f0492a860e77e4207",
-      "https://quarto.org/docs/authoring/create-citeable-articles.html": "28fab73b505493079d09738dfc242a5c68b1725c92aa158f0492a860e77e4207",
-      "https://quarto.org/docs/reference/metadata/citation.html": "28fab73b505493079d09738dfc242a5c68b1725c92aa158f0492a860e77e4207",
-      "https://scholar.google.com/intl/en/scholar/inclusion.html": "28fab73b505493079d09738dfc242a5c68b1725c92aa158f0492a860e77e4207",
-      "https://search.google.com/test/rich-results": "28fab73b505493079d09738dfc242a5c68b1725c92aa158f0492a860e77e4207",
-      "https://shopify.github.io/liquid/filters/date/": "28fab73b505493079d09738dfc242a5c68b1725c92aa158f0492a860e77e4207",
-      "https://www.youtube.com/watch?v=1hXYuWTWVww": "28fab73b505493079d09738dfc242a5c68b1725c92aa158f0492a860e77e4207"
+      "https://ogp.me/": "cd4e4e14899887eab46a1bf40d5d2b19ea0168a482595b921561e1652a775c6f",
+      "https://open.spotify.com/album/5Dgqy4bBg09Rdw7CQM545s": "cd4e4e14899887eab46a1bf40d5d2b19ea0168a482595b921561e1652a775c6f",
+      "https://quarto.org/docs/authoring/create-citeable-articles.html": "cd4e4e14899887eab46a1bf40d5d2b19ea0168a482595b921561e1652a775c6f",
+      "https://quarto.org/docs/reference/metadata/citation.html": "cd4e4e14899887eab46a1bf40d5d2b19ea0168a482595b921561e1652a775c6f",
+      "https://scholar.google.com/intl/en/scholar/inclusion.html": "cd4e4e14899887eab46a1bf40d5d2b19ea0168a482595b921561e1652a775c6f",
+      "https://search.google.com/test/rich-results": "cd4e4e14899887eab46a1bf40d5d2b19ea0168a482595b921561e1652a775c6f",
+      "https://shopify.github.io/liquid/filters/date/": "cd4e4e14899887eab46a1bf40d5d2b19ea0168a482595b921561e1652a775c6f",
+      "https://www.youtube.com/watch?v=1hXYuWTWVww": "cd4e4e14899887eab46a1bf40d5d2b19ea0168a482595b921561e1652a775c6f"
     },
     "https://dieghernan.github.io/chulapa/docs/05-faq": {
       "https://dieghernan.github.io/chulapa2/": "73fd28e2998d2e142cb9a627064a0dcca78febe7278c82a38930690ca8ac7ff1",
@@ -362,13 +362,13 @@
     },
     "https://dieghernan.github.io/chulapa/docs/syntax-highlighting": {},
     "https://dieghernan.github.io/chulapa/docs/tags": {
-      "https://github.com/dieghernan/": "ee2c9bf933ff0ea0058a0ef6324829f949b3416e02291a8973e6f79f11ad63eb"
+      "https://github.com/dieghernan/": "6835901a634de3c15b114859a844a38ab6aa80a83dd82993304c3ce6e1bd661c"
     },
     "https://dieghernan.github.io/chulapa/docs/variable-dictionary": {
       "https://getbootstrap.com/docs/4.5/getting-started/theming/": "6b6ae71f69e85bb6b9d7975e0070532a7546e0c0a4da93050227290ae0a3fe71",
-      "https://getbootstrap.com/docs/4.6/getting-started/theming/": "12116cfeb400b06e0f60cbd7d6fba8692873aa68a1d97ca79fc27ed789eb844a",
-      "https://github.com/dieghernan/chulapa/blob/main/_sass/chulapa/_variables.scss": "12116cfeb400b06e0f60cbd7d6fba8692873aa68a1d97ca79fc27ed789eb844a",
-      "https://raw.githubusercontent.com/dieghernan/chulapa/main/_sass/bootstrap/_variables.scss": "12116cfeb400b06e0f60cbd7d6fba8692873aa68a1d97ca79fc27ed789eb844a"
+      "https://getbootstrap.com/docs/4.6/getting-started/theming/": "da30176c4f0080a3a6dbd980b24c9e7a099fce8d2d79751e4b3a6e94b67c19c7",
+      "https://github.com/dieghernan/chulapa/blob/main/_sass/chulapa/_variables.scss": "da30176c4f0080a3a6dbd980b24c9e7a099fce8d2d79751e4b3a6e94b67c19c7",
+      "https://raw.githubusercontent.com/dieghernan/chulapa/main/_sass/bootstrap/_variables.scss": "da30176c4f0080a3a6dbd980b24c9e7a099fce8d2d79751e4b3a6e94b67c19c7"
     },
     "https://dieghernan.github.io/chulapa/license": {
       "http://jch.penibelst.de/": "5b543a21435253eb755f13b1a55cba0b421b15a35c4e08c6d0bbc7b09edf505b",
