@@ -13,8 +13,8 @@
     <language>en-US</language>
     <copyright>(c) 2026, dieghernan</copyright>
     
-    <pubDate>Fri, 20 Nov 2026 00:00:00 +0100</pubDate>
-    <lastBuildDate>Fri, 25 Dec 2026 15:34:31 +0100</lastBuildDate>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 +0100</pubDate>
+    <lastBuildDate>Sun, 27 Dec 2026 08:42:17 +0100</lastBuildDate>
     <category>blog</category>
     <ttl>60</ttl>
     <atom:link href="https://dieghernan.github.io/chulapa/rss.xml" rel="self" type="application/rss+xml" />
@@ -25,6 +25,118 @@
       <description>A flexible, visual Jekyll theme for blogs, portfolios and personal sites.</description>
     </image>
     
+    <item>
+      <dc:creator>dieghernan</dc:creator>
+      <title>What’s new in Chulapa v2.4.0</title>
+      <description>Try MiniSearch, share a link to your search results and add a Spotify player to a post with &lt;span class=&quot;chulapa&quot;&gt;Chulapa&lt;/span&gt; v2.4.0.</description>
+      <content:encoded>&lt;p&gt;Better local search, Spotify embeds and a few fixes you can try right here&lt;/p&gt;&lt;p&gt;3 min.&lt;/p&gt;
+      &lt;div&gt;&lt;p&gt;&lt;span class=&quot;chulapa&quot;&gt;Chulapa&lt;/span&gt; v2.4.0 is out. If you have a minute,
+try &lt;a href=&quot;https://dieghernan.github.io/chulapa/demo/search_minisearch?q=chulapa%20madrid&quot;&gt;searching for &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;chulapa madrid&lt;/code&gt;&lt;/a&gt;. One of the results is
+&lt;a href=&quot;https://dieghernan.github.io/chulapa/blog/20261120_why-chulapa&quot;&gt;the post about the name of this blog&lt;/a&gt;. Scroll down to the end of
+that post and you’ll find a Spotify player. That’s two of the new features
+in one go.&lt;/p&gt;
+
+&lt;h2 id=&quot;search-your-site-with-minisearch&quot;&gt;Search your site with MiniSearch&lt;/h2&gt;
+
+&lt;p&gt;You can now send somebody the link to a search. Try changing the words
+in the search box, copy the new URL and open it in another tab. The page
+runs the search for you.&lt;/p&gt;
+
+&lt;p&gt;I’ve added MiniSearch to the local search options. Try the
+&lt;a href=&quot;https://dieghernan.github.io/chulapa/demo/search_fusejs?q=chulapa%20madrid&quot;&gt;same search with Fuse.js&lt;/a&gt; and see how the results compare. Both
+look for all the words you type. One can be in the title and the other
+in the text. Leave out the &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;i&lt;/code&gt; in &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;madrid&lt;/code&gt; and both will still find the post.&lt;/p&gt;
+
+&lt;p&gt;If you already have a local search page, change the provider in the
+existing &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;search&lt;/code&gt; section of &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;_config.yml&lt;/code&gt; and rebuild your site.&lt;/p&gt;
+
+&lt;div class=&quot;language-yaml highlighter-rouge&quot;&gt;&lt;div class=&quot;highlight&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;&lt;span class=&quot;na&quot;&gt;search&lt;/span&gt;&lt;span class=&quot;pi&quot;&gt;:&lt;/span&gt;
+  &lt;span class=&quot;na&quot;&gt;provider&lt;/span&gt;&lt;span class=&quot;pi&quot;&gt;:&lt;/span&gt; &lt;span class=&quot;s&quot;&gt;minisearch&lt;/span&gt;
+&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
+
+&lt;p&gt;I use Algolia for the main search on this site. The demos let you try the
+local providers on the same set of pages.
+&lt;a href=&quot;https://dieghernan.github.io/chulapa/docs/12-fusejs-search&quot;&gt;Set up local search&lt;/a&gt;&lt;/p&gt;
+
+&lt;h2 id=&quot;add-a-spotify-player-to-a-post&quot;&gt;Add a Spotify player to a post&lt;/h2&gt;
+
+&lt;p&gt;The song I included in the post about Madrid is
+&lt;em&gt;Madrid, Madrid, Madrid&lt;/em&gt; by Agustín Lara, sung by Lola
+Flores. Here’s how to add the same player to a Markdown file.&lt;/p&gt;
+
+&lt;div class=&quot;language-liquid highlighter-rouge&quot;&gt;&lt;div class=&quot;highlight&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;&lt;span class=&quot;cp&quot;&gt;{%&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;nt&quot;&gt;include&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;snippets/spotify.html&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;na&quot;&gt;id&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;=&lt;/span&gt;&lt;span class=&quot;s2&quot;&gt;&quot;5UIiMI6l7cRSXueD3P5LRF&quot;&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;na&quot;&gt;title&lt;/span&gt;&lt;span class=&quot;o&quot;&gt;=&lt;/span&gt;&lt;span class=&quot;s2&quot;&gt;&quot;Madrid, Madrid, Madrid by Agustín Lara, performed by Lola Flores on Spotify&quot;&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;cp&quot;&gt;%}&lt;/span&gt;
+&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
+
+&lt;iframe class=&quot;chulapa-spotify d-block w-100 border-0 my-3 chulapa-rounded-lg&quot; title=&quot;Madrid, Madrid, Madrid by Agustín Lara, performed by Lola Flores on Spotify&quot; src=&quot;https://open.spotify.com/embed/track/5UIiMI6l7cRSXueD3P5LRF&quot; height=&quot;152&quot; loading=&quot;lazy&quot; allow=&quot;autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture&quot;&gt;&lt;/iframe&gt;
+&lt;p class=&quot;chulapa-spotify-link&quot;&gt;&lt;a class=&quot;text-reset&quot; href=&quot;https://open.spotify.com/track/5UIiMI6l7cRSXueD3P5LRF&quot;&gt;Open Madrid, Madrid, Madrid by Agustín Lara, performed by Lola Flores on Spotify&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;To use another track, copy the part of its Spotify link after &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;/track/&lt;/code&gt;
+and before the &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;?&lt;/code&gt;, if there is one. Replace the &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;id&lt;/code&gt; and change the
+&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;title&lt;/code&gt; so it describes the recording. If you read the full post in a
+feed reader that removes the player, you still get a link to Spotify.&lt;/p&gt;
+
+&lt;p&gt;You can also embed &lt;a href=&quot;https://dieghernan.github.io/chulapa/docs/04-layouts#spotify-embeds&quot;&gt;an album or a playlist&lt;/a&gt;.&lt;/p&gt;
+
+&lt;h2 id=&quot;copy-code-without-the-line-numbers&quot;&gt;Copy code without the line numbers&lt;/h2&gt;
+
+&lt;p&gt;Try the copy button on this block and paste the result into your R console.
+Line 2 repeats the three steps twice.&lt;/p&gt;
+
+&lt;figure class=&quot;highlight&quot;&gt;&lt;pre&gt;&lt;code class=&quot;language-r&quot; data-lang=&quot;r&quot;&gt;&lt;table class=&quot;rouge-table&quot;&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td class=&quot;gutter gl&quot;&gt;&lt;pre class=&quot;lineno&quot;&gt;1
+2
+&lt;/pre&gt;&lt;/td&gt;&lt;td class=&quot;code&quot;&gt;&lt;pre&gt;&lt;span class=&quot;n&quot;&gt;steps&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;o&quot;&gt;&amp;lt;-&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;nf&quot;&gt;c&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;s2&quot;&gt;&quot;left&quot;&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;s2&quot;&gt;&quot;right&quot;&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;s2&quot;&gt;&quot;turn&quot;&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;)&lt;/span&gt;
+&lt;span class=&quot;hll&quot;&gt;&lt;span class=&quot;nf&quot;&gt;rep&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;steps&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt;&lt;span class=&quot;w&quot;&gt; &lt;/span&gt;&lt;span class=&quot;m&quot;&gt;2&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;)&lt;/span&gt;
+&lt;/span&gt;
+&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/figure&gt;
+
+&lt;p&gt;You should get the two lines of R code without the line numbers. I’ve
+also fixed the borders around the numbers and the background of marked
+lines like the second one above.
+&lt;a href=&quot;https://dieghernan.github.io/chulapa/docs/25-code-highlighting#number-or-mark-lines&quot;&gt;Number or mark lines&lt;/a&gt;&lt;/p&gt;
+
+&lt;h2 id=&quot;update-an-existing-site&quot;&gt;Update an existing site&lt;/h2&gt;
+
+&lt;p&gt;If you use the remote theme, update the line in &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;_config.yml&lt;/code&gt;.&lt;/p&gt;
+
+&lt;div class=&quot;language-yaml highlighter-rouge&quot;&gt;&lt;div class=&quot;highlight&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;&lt;span class=&quot;na&quot;&gt;remote_theme&lt;/span&gt;&lt;span class=&quot;pi&quot;&gt;:&lt;/span&gt; &lt;span class=&quot;s&quot;&gt;dieghernan/chulapa@v2.4.0&lt;/span&gt;
+&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
+
+&lt;p&gt;If you use the gem, update the entry in your &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;Gemfile&lt;/code&gt; and run
+&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;bundle update chulapa-jekyll&lt;/code&gt;.&lt;/p&gt;
+
+&lt;div class=&quot;language-ruby highlighter-rouge&quot;&gt;&lt;div class=&quot;highlight&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;&lt;span class=&quot;n&quot;&gt;gem&lt;/span&gt; &lt;span class=&quot;s2&quot;&gt;&quot;chulapa-jekyll&quot;&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;,&lt;/span&gt; &lt;span class=&quot;s2&quot;&gt;&quot;~&amp;gt; 2.4.0&quot;&lt;/span&gt;
+&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
+
+&lt;p&gt;If you use Fuse.js, try a few searches you know well. The results and
+their order may change. If you copied the search page into your site,
+check it against the &lt;a href=&quot;https://dieghernan.github.io/chulapa/docs/12-fusejs-search#copied-search-pages&quot;&gt;current example&lt;/a&gt;.&lt;/p&gt;
+
+&lt;p&gt;If you use collections, check the dates in your archive. Jekyll assigns the build
+date to documents without a date. An old page could end up under the
+current year every time you rebuilt the site. By default,
+&lt;span class=&quot;chulapa&quot;&gt;Chulapa&lt;/span&gt; now leaves those documents out of
+the archive. They appear in the feeds only if you set &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;last_modified_at&lt;/code&gt;.
+If you know the publication date, add it as &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;date&lt;/code&gt; in the front matter.&lt;/p&gt;
+
+&lt;p&gt;&lt;a href=&quot;https://dieghernan.github.io/chulapa/docs/07-migration#upgrade-to-v240&quot;&gt;Upgrade to v2.4.0&lt;/a&gt; ·
+&lt;a href=&quot;https://github.com/dieghernan/chulapa/releases/tag/v2.4.0&quot;&gt;GitHub release&lt;/a&gt; ·
+&lt;a href=&quot;https://rubygems.org/gems/chulapa-jekyll/versions/2.4.0&quot;&gt;RubyGems&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;em&gt;The record on the cover is an AI-generated illustration.&lt;/em&gt;&lt;/p&gt;
+
+&lt;/div&gt;</content:encoded>
+      <link>https://dieghernan.github.io/chulapa/blog/20261227_chulapa-v2-4-0</link>
+      <category>posts</category>
+      <category>jekyll</category>
+      <category>news</category>
+      <category>release</category>
+      <media:title type="plain">What’s new in Chulapa v2.4.0</media:title>
+      <media:content url="https://dieghernan.github.io/chulapa/assets/img/site/chulapa-v2-4-0.jpg" medium="image" />
+      <media:thumbnail url="https://dieghernan.github.io/chulapa/assets/img/site/chulapa-v2-4-0.jpg" />
+      <guid isPermaLink="true">https://dieghernan.github.io/chulapa/blog/20261227_chulapa-v2-4-0</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0100</pubDate>
+      
+    </item>
     <item>
       <dc:creator>dieghernan</dc:creator>
       <title>Why this blog is called Chulapa</title>
