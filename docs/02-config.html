@@ -440,8 +440,8 @@ selection; see <a href="./04-layouts#article-images">Article images</a>. <strong
  <li><code class="language-plaintext highlighter-rouge">twitter_site</code>: The Twitter/X username <strong>without <code class="language-plaintext highlighter-rouge">@</code></strong> used for
 <code class="language-plaintext highlighter-rouge">twitter:site</code>. The separate <code class="language-plaintext highlighter-rouge">twitter:creator</code> value comes from a valid
 Twitter/X profile URL in <code class="language-plaintext highlighter-rouge">author.links</code>. In v2.4.0, a
-nonempty page <code class="language-plaintext highlighter-rouge">author</code> map supplies its own links. A string or an empty map
-uses the site author’s links. Status and sharing URLs do not set a creator.</li>
+nonempty page <code class="language-plaintext highlighter-rouge">author</code> map supplies its own links. A string or an empty map,
+or in the development version one without <code class="language-plaintext highlighter-rouge">name</code>, <code class="language-plaintext highlighter-rouge">url</code> or <code class="language-plaintext highlighter-rouge">links</code>, uses the site author’s links. Status and sharing URLs do not set a creator.</li>
 </ul>
 <p><strong>Check your sharing metadata</strong>: <span class="chulapa">Chulapa</span> generates Open Graph and Twitter/X card
 tags automatically. For setup and published checks, use

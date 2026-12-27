@@ -281,7 +281,7 @@
 		</p>
 		<nav class="navbar-nav px-3 my-auto" aria-label="Sidebar table of contents">
 		 <p class="mb-2"><a class="nav-link font-weight-bold lead" href="#">Change a color</a></p>
-			<ul class="nav flex-column" id="sidetoc"><li class="nav-item nav d-block"><a href="#edit-the-color" class="nav-link">Edit the color</a></li><li class="nav-item nav d-block"><a href="#publish-and-check" class="nav-link">Publish and check</a></li><li class="nav-item nav d-block"><a href="#palette-contrast-220" class="nav-link">Palette contrast (2.2.0)</a><ul><li class="nav-item nav d-block"><a href="#shared-component-text" class="nav-link">Shared component text</a></li><li class="nav-item nav d-block"><a href="#original-bootswatch-skins-220" class="nav-link">Original Bootswatch skins (2.2.0)</a></li></ul></li></ul>
+			<ul class="nav flex-column" id="sidetoc"><li class="nav-item nav d-block"><a href="#edit-the-color" class="nav-link">Edit the color</a></li><li class="nav-item nav d-block"><a href="#publish-and-check" class="nav-link">Publish and check</a></li><li class="nav-item nav d-block"><a href="#palette-contrast-220" class="nav-link">Palette contrast (2.2.0)</a><ul><li class="nav-item nav d-block"><a href="#shared-component-text" class="nav-link">Shared component text</a></li><li class="nav-item nav d-block"><a href="#known-contrast-limitations" class="nav-link">Known contrast limitations</a></li><li class="nav-item nav d-block"><a href="#original-bootswatch-skins-220" class="nav-link">Original Bootswatch skins (2.2.0)</a></li></ul></li></ul>
 		</nav>   
 	</div>
 			<div class="e-content"><!-- chulapa-search-skip -->
@@ -352,15 +352,95 @@ their backgrounds in every skin: the hero header without an image, the landing
 page, table headers, the hover and current states of pagination and
 previous/next links, and footer text and links. Footer text keeps its softened
 tone where it is readable and moves toward black or white only as needed.
+In the development version, navbar links, their hover color and the brand also
+reach 4.5:1. On mid-tone backgrounds, such as Bootstrap’s blue, Litera, United
+or Yeti, the navbar text is dark instead of white.
 Bootstrap components keep each skin’s own contrast settings.</p>
 <p>Colors that a skin or your <code class="language-plaintext highlighter-rouge">vars</code> set explicitly are kept. Cerulean’s white hero
-text and Skeeblu’s hero and footer colors therefore remain below 4.5:1. To fix
-them on your site, set <code class="language-plaintext highlighter-rouge">hero-chulapa-text-color</code> or <code class="language-plaintext highlighter-rouge">footer-chulapa-text-color</code>
+text and Skeeblu’s hero and footer colors therefore remain below 4.5:1, as do
+the navbar links of Cerulean, Mickie, Minty and Skeeblu and Journal’s navbar
+hover. For the navbar, set <code class="language-plaintext highlighter-rouge">navbar-chulapa-text-color</code>,
+<code class="language-plaintext highlighter-rouge">navbar-chulapa-hover-color</code> and <code class="language-plaintext highlighter-rouge">navbar-chulapa-brand-color</code> in <code class="language-plaintext highlighter-rouge">vars</code>. To fix
+the hero or footer on your site, set <code class="language-plaintext highlighter-rouge">hero-chulapa-text-color</code> or <code class="language-plaintext highlighter-rouge">footer-chulapa-text-color</code>
 and <code class="language-plaintext highlighter-rouge">footer-chulapa-link-color</code> in <code class="language-plaintext highlighter-rouge">vars</code>.</p>
 <p>Check text contrast on your actual page, particularly when using custom <code class="language-plaintext highlighter-rouge">vars</code>,
 generated palettes, fixed white text, translucent backgrounds or hover/focus
 states. Preserving a skin’s identity can require accepting a contrast limitation
-or choosing different text colors for your site’s components.</p><h3 id="original-bootswatch-skins-220" aria-label="Original Bootswatch skins (2.2.0)">Original Bootswatch skins (2.2.0)<a href="#original-bootswatch-skins-220" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Original Bootswatch skins (2.2.0)</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h3>
+or choosing different text colors for your site’s components.</p><h3 id="known-contrast-limitations" aria-label="Known contrast limitations">Known contrast limitations<a href="#known-contrast-limitations" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Known contrast limitations</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h3>
+<p>These skins come from other authors, and <span class="chulapa">Chulapa</span> keeps their palettes. The
+values below, measured in the development version, stay under the 4.5:1 minimum
+for normal text:</p>
+<div class="table-responsive"><table>
+<thead>
+   <tr>
+     <th style="text-align: left">Skin</th>
+     <th style="text-align: left">Text on the page background</th>
+     <th style="text-align: left">Filled buttons</th>
+   </tr>
+ </thead>
+ <tbody>
+   <tr>
+     <td style="text-align: left"><code class="language-plaintext highlighter-rouge">cerulean</code></td>
+     <td style="text-align: left">Links 2.77:1</td>
+     <td style="text-align: left">Primary 2.77:1, success 2.84:1, warning 3.88:1</td>
+   </tr>
+   <tr>
+     <td style="text-align: left"><code class="language-plaintext highlighter-rouge">darkly</code></td>
+     <td style="text-align: left">Links on hover 2.68:1</td>
+     <td style="text-align: left">Danger 4.16:1</td>
+   </tr>
+   <tr>
+     <td style="text-align: left"><code class="language-plaintext highlighter-rouge">litera</code></td>
+     <td style="text-align: left">Links 3.71:1</td>
+     <td style="text-align: left">All six colors, 1.95:1 to 3.96:1</td>
+   </tr>
+   <tr>
+     <td style="text-align: left"><code class="language-plaintext highlighter-rouge">materia</code></td>
+     <td style="text-align: left">Links 3.12:1</td>
+     <td style="text-align: left"> </td>
+   </tr>
+   <tr>
+     <td style="text-align: left"><code class="language-plaintext highlighter-rouge">minty</code></td>
+     <td style="text-align: left">Body text 3.54:1, links 2.08:1, on hover 3.01:1</td>
+     <td style="text-align: left"> </td>
+   </tr>
+   <tr>
+     <td style="text-align: left"><code class="language-plaintext highlighter-rouge">pulse</code></td>
+     <td style="text-align: left"> </td>
+     <td style="text-align: left">Success 2.59:1, info 3.09:1, danger 3.63:1</td>
+   </tr>
+   <tr>
+     <td style="text-align: left"><code class="language-plaintext highlighter-rouge">solar</code></td>
+     <td style="text-align: left"> </td>
+     <td style="text-align: left">Info 4.08:1</td>
+   </tr>
+   <tr>
+     <td style="text-align: left"><code class="language-plaintext highlighter-rouge">united</code></td>
+     <td style="text-align: left">Links 3.65:1</td>
+     <td style="text-align: left">Primary 4.23:1</td>
+   </tr>
+   <tr>
+     <td style="text-align: left"><code class="language-plaintext highlighter-rouge">universal</code></td>
+     <td style="text-align: left">Links 3.99:1, inline code 2.15:1</td>
+     <td style="text-align: left">Primary 3.99:1, info 3.04:1</td>
+   </tr>
+   <tr>
+     <td style="text-align: left"><code class="language-plaintext highlighter-rouge">yeti</code></td>
+     <td style="text-align: left">Links 3.85:1</td>
+     <td style="text-align: left">Primary 3.85:1</td>
+   </tr>
+ </tbody>
+</table></div>
+<p>Muted text (<code class="language-plaintext highlighter-rouge">.text-muted</code>) also stays below 4.5:1 in many skins, down to 2.56:1
+in <code class="language-plaintext highlighter-rouge">flatly</code>. In <code class="language-plaintext highlighter-rouge">deeply</code>, table rows with a role class, such as
+<code class="language-plaintext highlighter-rouge">.table-warning</code>, put white text on a light fill, at 1.61:1 on the warning row.</p>
+<p>To fix page text on your site, set <code class="language-plaintext highlighter-rouge">link-color</code>, <code class="language-plaintext highlighter-rouge">link-hover-color</code>,
+<code class="language-plaintext highlighter-rouge">body-color</code> or <code class="language-plaintext highlighter-rouge">text-muted</code> in <code class="language-plaintext highlighter-rouge">vars</code>. For example, with <code class="language-plaintext highlighter-rouge">united</code>:</p>
+<div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="na">chulapa-skin</span><span class="pi">:</span>
+  <span class="na">skin</span><span class="pi">:</span> <span class="s">united</span>
+  <span class="na">vars</span><span class="pi">:</span>
+    <span class="na">link-color</span><span class="pi">:</span> <span class="s2">"</span><span class="s">#b7410e"</span>
+</code></pre></div></div><h3 id="original-bootswatch-skins-220" aria-label="Original Bootswatch skins (2.2.0)">Original Bootswatch skins (2.2.0)<a href="#original-bootswatch-skins-220" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Original Bootswatch skins (2.2.0)</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h3>
 <p><code class="language-plaintext highlighter-rouge">cerulean</code>, <code class="language-plaintext highlighter-rouge">litera</code> and <code class="language-plaintext highlighter-rouge">pulse</code> retain Bootswatch 4.6.2’s original palettes,
 typography and component styles. Select one using the existing <code class="language-plaintext highlighter-rouge">chulapa-skin.skin</code>
 setting; no extra configuration is required. Existing <code class="language-plaintext highlighter-rouge">vars</code> still override skin
