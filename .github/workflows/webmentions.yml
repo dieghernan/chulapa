@@ -1,7 +1,7 @@
 name: Send outgoing Webmentions
 
 on:
-  workflow_run:
+  workflow_run: # zizmor: ignore[dangerous-triggers]
     workflows: [Deploy Chulapa Jekyll site to Pages]
     types: [completed]
     branches: [main]

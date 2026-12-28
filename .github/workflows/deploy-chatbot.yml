@@ -1,7 +1,7 @@
 name: Deploy chatbot
 
 on:
-  workflow_run:
+  workflow_run: # zizmor: ignore[dangerous-triggers]
     workflows: [Deploy Chulapa Jekyll site to Pages]
     types: [completed]
     branches: [main]

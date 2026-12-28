@@ -1,7 +1,7 @@
 name: IndexNow
 
 on:
-  workflow_run:
+  workflow_run: # zizmor: ignore[dangerous-triggers]
     workflows: ["Deploy Chulapa Jekyll site to Pages"]
     types: [completed]
     branches: [main]
@@ -25,7 +25,8 @@ jobs:
     name: Submit changed URLs to IndexNow
     if: >-
       github.event_name == 'workflow_dispatch' ||
-      github.event.workflow_run.conclusion == 'success'
+      (github.event.workflow_run.conclusion == 'success' &&
+       github.event.workflow_run.head_repository.full_name == github.repository)
     runs-on: ubuntu-latest
     env:
       INDEXNOW_SITE: https://dieghernan.github.io/chulapa
