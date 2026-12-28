@@ -12,6 +12,8 @@
 
 -   Stop a Sass contrast warning when building the GitDev Dark skin (#235).
 
+-   Color HTML entities, such as `&amp;`, in code blocks with the `cobalt2`, `cran`, `night-owl`, `oksolar`, `panda`, `selenized`, `skeletor` and `stackoverflow` highlighters, which styled the exception token by mistake.
+
 ## v2.4.0 (2026-12-23)
 
 ### Added

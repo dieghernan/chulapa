@@ -188,7 +188,7 @@ $variable_other:     $variable !default; //Other variables, like $some_variables
   // Scope: entity.name
   .nc {color:$entity_name;} //Name.Class
   .nd {color:$entity_name;} //Name.Decorator
-  .ne {color:$entity_name;} //Name.Entity
+  .ni {color:$entity_name;} //Name.Entity
   .nf {color:$entity_name;} //Name.Function
   .py {color:$entity_name;} //Name.Property
 
