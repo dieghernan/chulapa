@@ -74,9 +74,10 @@ for (i in seq_along(sassf)) {
 
 sassf |>
   basename() |>
-  str_remove_all(".scss") %>%
-  paste0("'", ., "'", collapse = ",")
+  str_remove_all(".scss") |>
+  sQuote(FALSE) |>
+  paste(collapse = ",")
 sassf |>
   basename() |>
-  str_remove_all(".scss") %>%
+  str_remove_all(".scss") |>
   clipr::write_clip()
