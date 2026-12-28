@@ -18,7 +18,7 @@ file.path("./docs/assets/css/highlighter") |>
   list.files(full.names = TRUE) |>
   unlink()
 
-for (i in seq_len(length(sassf))) {
+for (i in seq_along(sassf)) {
   f <- sassf[i]
   enc <- guess_encoding(f)$encoding[1]
 
@@ -28,7 +28,7 @@ for (i in seq_len(length(sassf))) {
   }
 }
 
-for (i in seq_len(length(sassf))) {
+for (i in seq_along(sassf)) {
   f <- sassf[i]
   enc <- guess_encoding(f)$encoding[1]
 
@@ -43,7 +43,7 @@ for (i in seq_len(length(sassf))) {
   }
 }
 
-for (i in seq_len(length(sassf))) {
+for (i in seq_along(sassf)) {
   f <- sassf[i]
   enc <- guess_encoding(f)$encoding[1]
 
@@ -53,7 +53,7 @@ for (i in seq_len(length(sassf))) {
   }
 }
 
-for (i in seq_len(length(sassf))) {
+for (i in seq_along(sassf)) {
   f <- sassf[i]
   enc <- guess_encoding(f)$encoding[1]
 
