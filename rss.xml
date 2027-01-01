@@ -11,10 +11,10 @@
     <link>https://dieghernan.github.io/chulapa</link>
     <description>A flexible, visual Jekyll theme for blogs, portfolios and personal sites.</description>
     <language>en-US</language>
-    <copyright>(c) 2026, dieghernan</copyright>
+    <copyright>(c) 2027, dieghernan</copyright>
     
-    <pubDate>Sun, 27 Dec 2026 00:00:00 +0100</pubDate>
-    <lastBuildDate>Wed, 30 Dec 2026 15:55:18 +0100</lastBuildDate>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 +0100</pubDate>
+    <lastBuildDate>Fri, 01 Jan 2027 16:39:22 +0100</lastBuildDate>
     <category>blog</category>
     <ttl>60</ttl>
     <atom:link href="https://dieghernan.github.io/chulapa/rss.xml" rel="self" type="application/rss+xml" />
@@ -25,6 +25,104 @@
       <description>A flexible, visual Jekyll theme for blogs, portfolios and personal sites.</description>
     </image>
     
+    <item>
+      <dc:creator>dieghernan</dc:creator>
+      <title>A first look at chulapa2</title>
+      <description>I’ve moved my personal blog and a map of Spanish postal areas to &lt;span class=&quot;chulapa&quot;&gt;chulapa2&lt;/span&gt;. Here’s what to try on a copy of your site and when I’d stick with &lt;span class=&quot;chulapa&quot;&gt;Chulapa&lt;/span&gt;.</description>
+      <content:encoded>&lt;p&gt;Two of my sites have already moved. What about yours?&lt;/p&gt;&lt;p&gt;3 min.&lt;/p&gt;
+      &lt;div&gt;&lt;p&gt;Happy New Year!&lt;/p&gt;
+
+&lt;p&gt;If you’ve visited &lt;a href=&quot;https://dieghernan.github.io/&quot;&gt;One World&lt;/a&gt; lately,
+you’ve already seen &lt;span class=&quot;chulapa&quot;&gt;chulapa2&lt;/span&gt;. I’ve also moved
+&lt;a href=&quot;https://dieghernan.github.io/codigospostales/&quot;&gt;Códigos postales de España&lt;/a&gt;,
+where you can look up a postal code on a map and download the data.
+This blog still runs on &lt;span class=&quot;chulapa&quot;&gt;Chulapa&lt;/span&gt;.&lt;/p&gt;
+
+&lt;p&gt;So, should you move your site too?&lt;/p&gt;
+
+&lt;p&gt;If you depend on it, I’d leave it where it is for the time being.
+&lt;span class=&quot;chulapa&quot;&gt;Chulapa&lt;/span&gt; is stable and I’m still fixing bugs.
+&lt;a href=&quot;https://dieghernan.github.io/chulapa2/&quot;&gt;&lt;span class=&quot;chulapa&quot;&gt;chulapa2&lt;/span&gt;&lt;/a&gt;
+is a separate Jekyll theme built on Bootstrap 6. Both the theme and
+Bootstrap 6 are in alpha, so settings, layouts and styles can still change.&lt;/p&gt;
+
+&lt;h2 id=&quot;pick-a-color&quot;&gt;Pick a color&lt;/h2&gt;
+
+&lt;p&gt;When I wrote &lt;a href=&quot;https://dieghernan.github.io/chulapa/blog/20261120_why-chulapa&quot;&gt;about the name of this blog&lt;/a&gt;, I started with the
+letters on Madrid’s ceramic street signs. This time I’ll borrow the blue
+from the tile on the left.&lt;/p&gt;
+
+&lt;p&gt;You can try this from your browser. Follow the &lt;a href=&quot;https://dieghernan.github.io/chulapa2/docs/create-a-site&quot;&gt;first site guide&lt;/a&gt;
+to create a test site from the &lt;a href=&quot;https://github.com/dieghernan/chulapa2-101&quot;&gt;&lt;span class=&quot;chulapa&quot;&gt;chulapa2&lt;/span&gt; 101
+template&lt;/a&gt;. Once you’ve published it, open &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;_config.yml&lt;/code&gt; and
+replace the existing &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;chulapa-skin&lt;/code&gt; section with this one.&lt;/p&gt;
+
+&lt;div class=&quot;language-yaml highlighter-rouge&quot;&gt;&lt;div class=&quot;highlight&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;&lt;span class=&quot;na&quot;&gt;chulapa-skin&lt;/span&gt;&lt;span class=&quot;pi&quot;&gt;:&lt;/span&gt;
+  &lt;span class=&quot;na&quot;&gt;skin&lt;/span&gt;&lt;span class=&quot;pi&quot;&gt;:&lt;/span&gt; &lt;span class=&quot;s&quot;&gt;auto&lt;/span&gt;
+  &lt;span class=&quot;na&quot;&gt;use-dual-mode&lt;/span&gt;&lt;span class=&quot;pi&quot;&gt;:&lt;/span&gt; &lt;span class=&quot;kc&quot;&gt;true&lt;/span&gt;
+  &lt;span class=&quot;na&quot;&gt;vars&lt;/span&gt;&lt;span class=&quot;pi&quot;&gt;:&lt;/span&gt;
+    &lt;span class=&quot;na&quot;&gt;primary-base&lt;/span&gt;&lt;span class=&quot;pi&quot;&gt;:&lt;/span&gt; &lt;span class=&quot;s2&quot;&gt;&quot;&lt;/span&gt;&lt;span class=&quot;s&quot;&gt;#213b76&quot;&lt;/span&gt;
+&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
+
+&lt;p&gt;Commit the change and wait for GitHub Actions to finish. Open a post and
+switch between light and dark mode in the navigation bar. Have a look at
+the links, the text and the background. Now change just &lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;&quot;#213b76&quot;&lt;/code&gt; to
+&lt;code class=&quot;language-plaintext highlighter-rouge&quot;&gt;&quot;#a33e24&quot;&lt;/code&gt; for the red on the other tile and rebuild the site.&lt;/p&gt;
+
+&lt;p&gt;The &lt;a href=&quot;https://dieghernan.github.io/chulapa2/docs/auto-themer&quot;&gt;Auto Themer&lt;/a&gt; works out the rest of the palette from that one
+color. Keep the quotes around the color or YAML will read it as a comment.
+If you’d rather pick a ready-made combination, have a look at the
+&lt;a href=&quot;https://dieghernan.github.io/chulapa2/skins&quot;&gt;skins&lt;/a&gt;.&lt;/p&gt;
+
+&lt;h2 id=&quot;what-about-my-old-posts&quot;&gt;What about my old posts?&lt;/h2&gt;
+
+&lt;p&gt;On a copy of your site, I’d start with a post where you wrote some HTML
+yourself. For instance, I can write a link like this in Markdown and use
+Kramdown to turn it into a button.&lt;/p&gt;
+
+&lt;div class=&quot;language-markdown highlighter-rouge&quot;&gt;&lt;div class=&quot;highlight&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;&lt;span class=&quot;p&quot;&gt;[&lt;/span&gt;&lt;span class=&quot;nv&quot;&gt;One World&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;](&lt;/span&gt;&lt;span class=&quot;sx&quot;&gt;https://dieghernan.github.io/&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;)&lt;/span&gt;{: .btn .btn-primary }
+&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
+
+&lt;p&gt;Here’s how it looks on this blog.&lt;/p&gt;
+
+&lt;p&gt;&lt;a href=&quot;https://dieghernan.github.io/&quot; class=&quot;btn btn-primary&quot;&gt;One World&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;For the same button in &lt;span class=&quot;chulapa&quot;&gt;chulapa2&lt;/span&gt;, I’d write
+this instead.&lt;/p&gt;
+
+&lt;div class=&quot;language-markdown highlighter-rouge&quot;&gt;&lt;div class=&quot;highlight&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;&lt;span class=&quot;p&quot;&gt;[&lt;/span&gt;&lt;span class=&quot;nv&quot;&gt;One World&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;](&lt;/span&gt;&lt;span class=&quot;sx&quot;&gt;https://dieghernan.github.io/&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;)&lt;/span&gt;{: .btn .btn-solid .theme-primary }
+&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
+
+&lt;p&gt;The link stays the same. The classes I added to it came from Bootstrap 4,
+so those are the bits I’d look for in old posts, along with any custom
+Sass or JavaScript that uses jQuery.&lt;/p&gt;
+
+&lt;p&gt;You’ll need Jekyll 4.3 or later. If you publish on GitHub Pages, use
+GitHub Actions to build the site. The &lt;strong&gt;Deploy from a branch&lt;/strong&gt; option
+uses an older version of Jekyll. Follow the &lt;a href=&quot;https://dieghernan.github.io/chulapa2/docs/migrating-from-chulapa&quot;&gt;migration guide&lt;/a&gt;
+on your copy and &lt;a href=&quot;https://dieghernan.github.io/chulapa2/docs/install#pin-a-version&quot;&gt;pin a version&lt;/a&gt; so you can choose when to try the
+next alpha.&lt;/p&gt;
+
+&lt;p&gt;If you give it a go, I’d love to see what you’ve done with it. You can
+share a link in &lt;a href=&quot;https://github.com/dieghernan/chulapa/discussions&quot;&gt;GitHub Discussions&lt;/a&gt;. If you find a post
+that looks fine here and breaks in &lt;span class=&quot;chulapa&quot;&gt;chulapa2&lt;/span&gt;,
+please include the few lines of Markdown or HTML that reproduce it.&lt;/p&gt;
+
+&lt;p&gt;&lt;em&gt;The cover is an AI-generated illustration of two tiles showing the clock
+at Puerta del Sol in Madrid.&lt;/em&gt;&lt;/p&gt;
+
+&lt;/div&gt;</content:encoded>
+      <link>https://dieghernan.github.io/chulapa/blog/20270101_chulapa2</link>
+      <category>posts</category>
+      <category>jekyll</category>
+      <category>news</category>
+      <media:title type="plain">A first look at chulapa2</media:title>
+      <media:content url="https://dieghernan.github.io/chulapa/assets/img/site/chulapa2-new-year.jpg" medium="image" />
+      <media:thumbnail url="https://dieghernan.github.io/chulapa/assets/img/site/chulapa2-new-year.jpg" />
+      <guid isPermaLink="true">https://dieghernan.github.io/chulapa/blog/20270101_chulapa2</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0100</pubDate>
+      
+    </item>
     <item>
       <dc:creator>dieghernan</dc:creator>
       <title>What’s new in Chulapa v2.4.0</title>

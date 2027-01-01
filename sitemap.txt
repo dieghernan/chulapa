@@ -94,6 +94,7 @@ https://dieghernan.github.io/chulapa/demo/15-kitchen-sink
 https://dieghernan.github.io/chulapa/blog/20261120_chulapa-v2-3-0
 https://dieghernan.github.io/chulapa/blog/20261120_why-chulapa
 https://dieghernan.github.io/chulapa/blog/20261227_chulapa-v2-4-0
+https://dieghernan.github.io/chulapa/blog/20270101_chulapa2
 https://dieghernan.github.io/chulapa/skins/current
 https://dieghernan.github.io/chulapa/skins/deeply
 https://dieghernan.github.io/chulapa/skins/hootstrap
@@ -163,3 +164,4 @@ https://dieghernan.github.io/chulapa/skins
 https://dieghernan.github.io/chulapa/tags
 https://dieghernan.github.io/chulapa/tutorials/
 https://dieghernan.github.io/chulapa/blog/page2/
+https://dieghernan.github.io/chulapa/blog/page3/
